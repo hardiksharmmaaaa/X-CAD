@@ -1,0 +1,108 @@
+# X-CLAD v2 Configuration
+# ========================
+
+pipeline:
+  model:
+    # Options: "black-forest-labs/FLUX.1-Fill-dev",
+    #          "stabilityai/stable-diffusion-3.5-large",
+    #          "diffusers/stable-diffusion-xl-1.0-inpainting-0.1"
+    model_id: "black-forest-labs/FLUX.1-Fill-dev"
+    dtype: "bfloat16"  # float16, bfloat16, float32
+    device: "cuda"
+    enable_cpu_offload: true
+    lora_weights: null   # path to LoRA weights or null
+
+  inpaint:
+    strength: 0.6
+    guidance_scale: 7.5
+    num_inference_steps: 40
+    max_sequence_length: 512   # FLUX-specific
+    negative_prompt: "natural photo, color photograph, blurry, low quality, deformed, grayscale washed out"
+
+  car:  # Cross-Attention Refinement
+    enabled: true
+    sam_model_type: "vit_h"   # vit_h, vit_l, vit_b
+    median_point_samples: 10
+    refinement_threshold: 0.4
+
+  bom:  # Background Occlusion Modeling
+    enabled: true
+    occlusion_probability: 0.5
+    occlude_at_step_ratio: 0.85   # fraction of total steps before occluding
+    fusion_alpha: 0.7             # blend weight for occluder
+
+  style_match:
+    enabled: true
+    feather_px: 25
+    crop_padding_mult: 2.0   # padding = feather_px * this
+    noise_scale: 0.02
+    noise_clip_min: 1.0
+    noise_clip_max: 6.0
+
+  composite:
+    feather_px: 25
+
+dataset:
+  background_dir: null        # set in scripts or override
+  output_dir: null
+  output_format: "png"        # png, jpg
+  save_annotations: true
+  annotation_format: "yolo"   # yolo, coco, csv
+
+generation:
+  num_samples: 1000
+  batch_size: 1               # limited by VRAM for diffusion models
+  strengths: [0.4, 0.5, 0.6, 0.7, 0.8]
+  prompt_template: "airport security X-ray baggage scan, clearly visible {threat}, pseudo-color X-ray, dual-energy material, organic orange, inorganic blue, dense metal black"
+  threats:
+    knife:
+      prompts: ["knife", "folding knife", "kitchen knife", "hunting knife", "box cutter"]
+      weight: 1.0
+    bomb:
+      prompts: ["bomb with wires", "explosive device", "improvised explosive device", "pipe bomb"]
+      weight: 1.0
+    gun:
+      prompts: ["handgun", "pistol", "revolver", "firearm"]
+      weight: 1.0
+    scissors:
+      prompts: ["scissors", "metal scissors", "large scissors"]
+      weight: 0.5
+    tool:
+      prompts: ["hammer", "wrench", "crowbar", "screwdriver", "multi-tool"]
+      weight: 0.5
+
+  bbox_strategy:
+    min_size_ratio: 0.05
+    max_size_ratio: 0.35
+    placement: "random"       # random, center, clutter-biased
+    occlusion_ratio: 0.4      # fraction of samples with intentional overlap
+
+training:
+  lora:
+    rank: 64
+    alpha: 128
+    dropout: 0.1
+    target_modules: ["to_q", "to_k", "to_v", "to_out.0"]  # FLUX defaults
+    learning_rate: 1.0e-4
+    batch_size: 2
+    gradient_accumulation_steps: 4
+    num_epochs: 10
+    mixed_precision: "bf16"
+    save_steps: 500
+    logging_steps: 25
+    max_grad_norm: 1.0
+    optimizer: "adamw"
+    lr_scheduler: "cosine"
+    warmup_steps: 100
+
+evaluation:
+  fid:
+    device: "cuda"
+    batch_size: 32
+    dims: 2048
+  detection:
+    model: "yolov8m.pt"
+    conf_threshold: 0.25
+    iou_threshold: 0.45
+    epochs: 50
+    image_size: 640
