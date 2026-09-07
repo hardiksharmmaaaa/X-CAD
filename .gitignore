@@ -1,2 +1,9 @@
 __pycache__/
 *.py[cod]
+
+# Project 4 datasets and generated training artifacts are local-only.
+# Keep documentation and manifest schemas in Git, but never raw/restricted data.
+project4_pseudo_colorization/data/raw/**
+project4_pseudo_colorization/data/interim/**
+project4_pseudo_colorization/data/processed/**
+project4_pseudo_colorization/artifacts/**

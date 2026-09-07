@@ -1,22 +1,14 @@
-"""Numerical and geometry tests for 3d2gray.py."""
+"""Numerical and geometry tests for the projection engine."""
 
 from __future__ import annotations
 
-import importlib.util
-import sys
 from pathlib import Path
 
 import numpy as np
 import pytest
 import SimpleITK as sitk
 
-
-MODULE_PATH = Path(__file__).resolve().parents[1] / "3d2gray.py"
-SPEC = importlib.util.spec_from_file_location("projection_module", MODULE_PATH)
-assert SPEC and SPEC.loader
-projection = importlib.util.module_from_spec(SPEC)
-sys.modules[SPEC.name] = projection
-SPEC.loader.exec_module(projection)
+from project4 import projection
 
 
 def _volume(image: sitk.Image, intensity_kind: str) -> object:
