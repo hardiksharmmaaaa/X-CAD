@@ -1,6 +1,9 @@
-# Notebook and data analysis
+# CT method and initial-run analysis
 
-The supplied data supports 2D projections from both TIFF volumes. The completed first run contains **12 projections and 12 colorized counterparts**, six views per volume, in `outputs/initial_run`. Open `Step2_Data_Projections_Colorization.ipynb` to view the results and rerun with different settings. The notebook has been executed and includes its figures.
+This is the report for the original CT experiment. The notebooks mentioned in its history are now in the workspace cleanup archive. Use the current commands below and the project README to run the reorganized code.
+
+
+The original two-volume run contains **12 projections and 12 colorized counterparts**, six views per volume, in `outputs/initial_run`. Open the overview PNGs in that folder to see its results. Run `python run.py project --data Data/CT_input` to process a selected CT-only folder with the current code.
 
 ## What the original notebook did
 
@@ -14,7 +17,7 @@ The supplied data exposed three practical issues:
 2. They contain float16 samples, which the installed Pillow reader cannot open. The tifffile reader opens them correctly.
 3. The default zero foreground threshold includes large amounts of low-level background. The values include negative reconstruction/background values, and their physical units are not specified.
 
-Step 1 now supports singleton dimensions, defaults to the actual scissors TIFF, and points to Step 2 for the complete batch/color workflow. Its embedded script is synchronized with `ct_tiff_projections.py`.
+Step 1 now supports singleton dimensions, defaults to the actual scissors TIFF, and points to Step 2 for the complete batch/color workflow. Its embedded script is synchronized with `colorization/ct_projection.py`.
 
 ## Data inventory
 
@@ -62,9 +65,9 @@ Exponential attenuation is the standard narrow-beam monoenergetic model describe
 
 ## Files and use
 
-- `Step2_Data_Projections_Colorization.ipynb`: executed workflow, inventory, reference samples, results, and controls. The default reuses the completed initial run. Set `GENERATE_NEW = True` to apply new settings in a fresh output directory.
-- `data_projection_colorization.py`: batch inspection, projection, CT-value proxy calculation, colorization, and overview export.
-- `ct_tiff_projections.py`: reusable TIFF loader and original numerical projection engine with singleton support.
+- The executed Step 2 notebook is preserved in the cleanup archive as a historical record. Current runs use `run.py project`.
+- `colorization/ct_colorization.py`: batch inspection, projection, CT-value proxy calculation, colorization, and overview export.
+- `colorization/ct_projection.py`: reusable TIFF loader and original numerical projection engine with singleton support.
 - `outputs/initial_run/Threats_Volumes__Scissors/overview.png`: all scissors grayscale/color pairs.
 - `outputs/initial_run/Threats_Volumes__Wrenches/overview.png`: all wrenches grayscale/color pairs.
 - `analysis/verification.json`: numerical checks for all 12 generated views.
@@ -74,14 +77,14 @@ For each view, the main NPZ stores `line_integral`, `transmission`, and threshol
 From the project directory:
 
 ```powershell
-python data_projection_colorization.py
-python -m unittest test_projection_workflow -v
+python run.py project --data Data/CT_input
+python -m unittest discover -s tests -p test_projection_workflow.py -v
 ```
 
 The first command creates a fresh timestamped folder. Example with fixed exposure and fewer views:
 
 ```powershell
-python data_projection_colorization.py --scale 0.03033235365771758 --threshold 0.1 --views 0,0,0 0,45,0 0,90,0
+python run.py project --data Data/CT_input --scale 0.03033235365771758 --threshold 0.1 --views 0,0,0 0,45,0 0,90,0
 ```
 
 Supply `--spacing DZ DY DX` only when confirmed values are available. The projection scale remains relative even when physical spacing is supplied. Use `--proxy-anchors LOW MID HIGH` to change the heuristic hue mapping. Existing nonempty output directories are protected against overwrites.

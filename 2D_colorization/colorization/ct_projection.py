@@ -2,7 +2,7 @@
 """TIFF CT volume -> parallel-beam line integrals, transmission, and silhouettes.
 
 Python >= 3.10. Required: numpy, scipy, pillow. Recommended: tifffile, imagecodecs.
-Run with --input PATH --inspect first. See ANALYSIS.md for calibration limitations.
+Run python run.py ct --input PATH --inspect first. See docs/CT_Analysis.md for limitations.
 No trained model, TensorFlow, baggage images, or GPU is required.
 """
 from __future__ import annotations
@@ -15,11 +15,6 @@ import re
 import sys
 import warnings
 from pathlib import Path
-
-# Optional project-local dependencies installed without modifying global Python.
-_local_deps = Path(__file__).resolve().parent / ".project_deps"
-if _local_deps.is_dir():
-    sys.path.insert(0, str(_local_deps))
 
 import numpy as np
 from PIL import Image
@@ -297,7 +292,7 @@ def save_projection(output_dir, stem, integral, transmission, mask, metadata, ga
 
 
 def parser():
-    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p = argparse.ArgumentParser(prog='run.py ct', description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--input", required=True, help="One CT TIFF or one directory of CT slices")
     p.add_argument("--inspect", action="store_true", help="Inspect values/layout without projecting")
     p.add_argument("--axes", choices=["".join(v) for v in itertools.permutations("ZYX")])
@@ -396,7 +391,3 @@ def main(argv=None):
     except (ValueError, OSError, MemoryError) as exc:
         print(f"Error: {exc}", file=sys.stderr)
         return 2
-
-
-if __name__ == "__main__":
-    sys.exit(main())

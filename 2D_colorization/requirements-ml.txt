@@ -1,0 +1,6 @@
+# Existing tested environment: qwen_VL (Python3.9, torch2.5.1+cu118).
+# Use that environment without reinstalling. For a new machine, select the
+# appropriate PyTorch build for its GPU using PyTorch's official instructions.
+torch>=2.5,<3
+numpy>=1.23
+Pillow>=9

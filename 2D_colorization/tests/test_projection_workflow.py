@@ -1,13 +1,12 @@
 """Small analytic checks for projection geometry, TIFF layout, and false color."""
-import sys
 import tempfile
 import unittest
 from pathlib import Path
-sys.path.insert(0, str(Path(__file__).resolve().parent / '.project_deps'))
+from colorization import PROJECT_ROOT
 import numpy as np
 import tifffile
-from ct_tiff_projections import load_volume, project
-from data_projection_colorization import colorize
+from colorization.ct_projection import load_volume, project
+from colorization.ct_colorization import colorize
 
 
 class ProjectionChecks(unittest.TestCase):
