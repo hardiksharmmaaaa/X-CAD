@@ -1,0 +1,16 @@
+{
+  "checked_utc": "2026-09-15T09:48:38.146411+00:00",
+  "passed": true,
+  "checks": {
+    "52_image_cli_run_and_156_exact_pixel_comparisons": true,
+    "ct_projection_and_color_cli_on_disposable_volume": true,
+    "word_manual_structure_and_new_commands": true,
+    "all_425_existing_data_and_result_files_unchanged_size_and_mtime": true,
+    "core_tests_passed": 10,
+    "material_tests_passed_in_pytorch_environment": 9
+  },
+  "backup": "C:\\Users\\Hardik Sharma\\Desktop\\2D_Colorization\\archive\\before_cleanup_20260915T091243.zip",
+  "entry_point": "run.py",
+  "document_visual_qa": "Unavailable: LibreOffice and renderer dependencies absent",
+  "temporary_test_outputs_retained": false
+}

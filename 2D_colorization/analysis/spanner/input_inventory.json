@@ -1,0 +1,3248 @@
+{
+  "source": "C:\\Users\\Hardik Sharma\\Desktop\\2D_Colorization\\2D_colorization\\Data\\Images-spanner",
+  "file_count": 52,
+  "counts_by_folder": {
+    ".": 3,
+    "RIGHT": 25,
+    "TOP": 24
+  },
+  "total_bytes": 7881048,
+  "all_single_page_rgb_uint8": true,
+  "spatial_volume_count": 0,
+  "other_files": [],
+  "limitations": [
+    "Root images are surface-render screenshots; TOP and RIGHT appear to be CT slice-viewer screenshots.",
+    "Viewer annotations, axis widgets and lower-right locator insets are part of the stored RGB pixels.",
+    "The RGB channels are color samples, not a depth dimension.",
+    "TOP and RIGHT screenshot sequences must not be stacked as raw calibrated CT slices.",
+    "96 DPI TIFF metadata describes image display. TOP/RIGHT have visible position and scale labels, but no machine-readable CT voxel spacing, slice geometry, or acquisition-angle tags.",
+    "Surface shading and screenshot windowed intensities are not original CT values, X-ray attenuation, or material composition.",
+    "New physical projections require the original CT volume or 3D geometry and viewing configuration."
+  ],
+  "files": [
+    {
+      "path": "Spanner 1.tif",
+      "bytes": 172764,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        951,
+        1562,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "p95": 0.0,
+        "p99": 213.0,
+        "p100": 255.0
+      },
+      "black_pixels": 1426890,
+      "black_fraction": 0.960569842917557,
+      "nonblack_pixels": 58572,
+      "nongray_pixels": 467,
+      "nongray_fraction": 0.0003143803072714078,
+      "corners_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "3D surface-render screenshot"
+    },
+    {
+      "path": "Spanner 2.tif",
+      "bytes": 98680,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        951,
+        1562,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "p100": 255.0
+      },
+      "black_pixels": 1470695,
+      "black_fraction": 0.9900589850161094,
+      "nonblack_pixels": 14767,
+      "nongray_pixels": 406,
+      "nongray_fraction": 0.0002733156418676479,
+      "corners_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "3D surface-render screenshot"
+    },
+    {
+      "path": "Spanner 3.tif",
+      "bytes": 94230,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        951,
+        1562,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "p100": 255.0
+      },
+      "black_pixels": 1472307,
+      "black_fraction": 0.9911441692887465,
+      "nonblack_pixels": 13155,
+      "nongray_pixels": 372,
+      "nongray_fraction": 0.0002504271398393227,
+      "corners_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "3D surface-render screenshot"
+    },
+    {
+      "path": "RIGHT/Right00.tif",
+      "bytes": 105160,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        952,
+        1548,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 48.0,
+        "p100": 255.0
+      },
+      "black_pixels": 229770,
+      "black_fraction": 0.1559141098299785,
+      "nonblack_pixels": 1243926,
+      "nongray_pixels": 3120,
+      "nongray_fraction": 0.002117125920135496,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "RIGHT/Right01.tif",
+      "bytes": 114468,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        952,
+        1548,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 48.0,
+        "p100": 255.0
+      },
+      "black_pixels": 223146,
+      "black_fraction": 0.15141928864569085,
+      "nonblack_pixels": 1250550,
+      "nongray_pixels": 3113,
+      "nongray_fraction": 0.002112375958135192,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "RIGHT/Right02.tif",
+      "bytes": 127386,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        952,
+        1548,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 48.0,
+        "p100": 255.0
+      },
+      "black_pixels": 215253,
+      "black_fraction": 0.14606336720734805,
+      "nonblack_pixels": 1258443,
+      "nongray_pixels": 3096,
+      "nongray_fraction": 0.0021008403361344537,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "RIGHT/Right03.tif",
+      "bytes": 142410,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        952,
+        1548,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 48.0,
+        "p100": 255.0
+      },
+      "black_pixels": 207100,
+      "black_fraction": 0.14053101860899397,
+      "nonblack_pixels": 1266596,
+      "nongray_pixels": 3067,
+      "nongray_fraction": 0.0020811619221331942,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "RIGHT/Right04.tif",
+      "bytes": 160340,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        952,
+        1548,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 100.0,
+        "p100": 255.0
+      },
+      "black_pixels": 198103,
+      "black_fraction": 0.13442596030660325,
+      "nonblack_pixels": 1275593,
+      "nongray_pixels": 3008,
+      "nongray_fraction": 0.002041126528130632,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "RIGHT/Right05.tif",
+      "bytes": 174474,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        952,
+        1548,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 148.0,
+        "p100": 255.0
+      },
+      "black_pixels": 190354,
+      "black_fraction": 0.12916775237226674,
+      "nonblack_pixels": 1283342,
+      "nongray_pixels": 2959,
+      "nongray_fraction": 0.0020078767941285043,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "RIGHT/Right06.tif",
+      "bytes": 186628,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        952,
+        1548,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 137.0,
+        "p100": 255.0
+      },
+      "black_pixels": 184068,
+      "black_fraction": 0.12490228649599375,
+      "nonblack_pixels": 1289628,
+      "nongray_pixels": 2901,
+      "nongray_fraction": 0.0019685199661259854,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "RIGHT/Right07.tif",
+      "bytes": 191300,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        952,
+        1548,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 143.0,
+        "p100": 255.0
+      },
+      "black_pixels": 179420,
+      "black_fraction": 0.1217483117277919,
+      "nonblack_pixels": 1294276,
+      "nongray_pixels": 2865,
+      "nongray_fraction": 0.0019440915901244218,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "RIGHT/Right08.tif",
+      "bytes": 195070,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        952,
+        1548,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 135.0,
+        "p100": 255.0
+      },
+      "black_pixels": 175584,
+      "black_fraction": 0.11914533255162531,
+      "nonblack_pixels": 1298112,
+      "nongray_pixels": 2827,
+      "nongray_fraction": 0.0019183060821227715,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "RIGHT/Right09.tif",
+      "bytes": 197696,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        952,
+        1548,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 130.0,
+        "p100": 255.0
+      },
+      "black_pixels": 172921,
+      "black_fraction": 0.11733831129350965,
+      "nonblack_pixels": 1300775,
+      "nongray_pixels": 2799,
+      "nongray_fraction": 0.0018993062341215556,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "RIGHT/Right10.tif",
+      "bytes": 200284,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        952,
+        1548,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 128.0,
+        "p100": 255.0
+      },
+      "black_pixels": 171011,
+      "black_fraction": 0.11604225023342671,
+      "nonblack_pixels": 1302685,
+      "nongray_pixels": 2767,
+      "nongray_fraction": 0.001877592122120166,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "RIGHT/Right11.tif",
+      "bytes": 201652,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        952,
+        1548,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 127.0,
+        "p100": 255.0
+      },
+      "black_pixels": 169991,
+      "black_fraction": 0.1153501129133824,
+      "nonblack_pixels": 1303705,
+      "nongray_pixels": 2741,
+      "nongray_fraction": 0.0018599494061190367,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "RIGHT/Right12.tif",
+      "bytes": 202000,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        952,
+        1548,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 126.0,
+        "p100": 255.0
+      },
+      "black_pixels": 169679,
+      "black_fraction": 0.11513840032136886,
+      "nonblack_pixels": 1304017,
+      "nongray_pixels": 2715,
+      "nongray_fraction": 0.0018423066901179076,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "RIGHT/Right13.tif",
+      "bytes": 201678,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        952,
+        1548,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 126.0,
+        "p100": 255.0
+      },
+      "black_pixels": 169893,
+      "black_fraction": 0.11528361344537816,
+      "nonblack_pixels": 1303803,
+      "nongray_pixels": 2692,
+      "nongray_fraction": 0.0018266996721169088,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "RIGHT/Right14.tif",
+      "bytes": 201266,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        952,
+        1548,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 127.0,
+        "p100": 255.0
+      },
+      "black_pixels": 170560,
+      "black_fraction": 0.11573621696740712,
+      "nonblack_pixels": 1303136,
+      "nongray_pixels": 2666,
+      "nongray_fraction": 0.0018090569561157797,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "RIGHT/Right15.tif",
+      "bytes": 199420,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        952,
+        1548,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 130.0,
+        "p100": 255.0
+      },
+      "black_pixels": 171990,
+      "black_fraction": 0.11670656634746922,
+      "nonblack_pixels": 1301706,
+      "nongray_pixels": 2635,
+      "nongray_fraction": 0.0017880214101144334,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "RIGHT/Right16.tif",
+      "bytes": 197054,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        952,
+        1548,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 135.0,
+        "p100": 255.0
+      },
+      "black_pixels": 174386,
+      "black_fraction": 0.11833241048357328,
+      "nonblack_pixels": 1299310,
+      "nongray_pixels": 2614,
+      "nongray_fraction": 0.0017737715241135214,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "RIGHT/Right17.tif",
+      "bytes": 193318,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        952,
+        1548,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 144.0,
+        "p100": 255.0
+      },
+      "black_pixels": 177829,
+      "black_fraction": 0.1206687132217228,
+      "nonblack_pixels": 1295867,
+      "nongray_pixels": 2594,
+      "nongray_fraction": 0.0017602002041126527,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "RIGHT/Right18.tif",
+      "bytes": 188780,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        952,
+        1548,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 138.0,
+        "p100": 255.0
+      },
+      "black_pixels": 182111,
+      "black_fraction": 0.12357433283390876,
+      "nonblack_pixels": 1291585,
+      "nongray_pixels": 2570,
+      "nongray_fraction": 0.0017439146201116106,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "RIGHT/Right19.tif",
+      "bytes": 175660,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        952,
+        1548,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 147.0,
+        "p100": 255.0
+      },
+      "black_pixels": 188521,
+      "black_fraction": 0.12792394089418713,
+      "nonblack_pixels": 1285175,
+      "nongray_pixels": 2551,
+      "nongray_fraction": 0.0017310218661107854,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "RIGHT/Right20.tif",
+      "bytes": 163182,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        952,
+        1548,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 113.0,
+        "p100": 255.0
+      },
+      "black_pixels": 195618,
+      "black_fraction": 0.13273972379649535,
+      "nonblack_pixels": 1278078,
+      "nongray_pixels": 2533,
+      "nongray_fraction": 0.0017188076781100036,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "RIGHT/Right21.tif",
+      "bytes": 148486,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        952,
+        1548,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 86.0,
+        "p100": 255.0
+      },
+      "black_pixels": 201718,
+      "black_fraction": 0.13687897639676025,
+      "nonblack_pixels": 1271978,
+      "nongray_pixels": 2514,
+      "nongray_fraction": 0.0017059149241091785,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "RIGHT/Right22.tif",
+      "bytes": 135236,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        952,
+        1548,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 84.0,
+        "p100": 255.0
+      },
+      "black_pixels": 208830,
+      "black_fraction": 0.14170493778906912,
+      "nonblack_pixels": 1264866,
+      "nongray_pixels": 2498,
+      "nongray_fraction": 0.0016950578681084838,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "RIGHT/Right23.tif",
+      "bytes": 122950,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        952,
+        1548,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 61.0,
+        "p100": 255.0
+      },
+      "black_pixels": 216880,
+      "black_fraction": 0.1471673940894187,
+      "nonblack_pixels": 1256816,
+      "nongray_pixels": 2483,
+      "nongray_fraction": 0.0016848793781078322,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "RIGHT/Right24.tif",
+      "bytes": 113828,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        952,
+        1548,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 48.0,
+        "p100": 255.0
+      },
+      "black_pixels": 223717,
+      "black_fraction": 0.15180674983171563,
+      "nonblack_pixels": 1249979,
+      "nongray_pixels": 2459,
+      "nongray_fraction": 0.00166859379410679,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "TOP/Top00.tif",
+      "bytes": 89180,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        951,
+        1546,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 48.0,
+        "p100": 255.0
+      },
+      "black_pixels": 363912,
+      "black_fraction": 0.24751776233365028,
+      "nonblack_pixels": 1106334,
+      "nongray_pixels": 1191,
+      "nongray_fraction": 0.0008100685191457756,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "TOP/Top01.tif",
+      "bytes": 139656,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        951,
+        1546,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 133.0,
+        "p100": 255.0
+      },
+      "black_pixels": 330443,
+      "black_fraction": 0.22475354464490976,
+      "nonblack_pixels": 1139803,
+      "nongray_pixels": 1158,
+      "nongray_fraction": 0.0007876232956933737,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "TOP/Top02.tif",
+      "bytes": 173202,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        951,
+        1546,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 121.0,
+        "p100": 255.0
+      },
+      "black_pixels": 308388,
+      "black_fraction": 0.20975265363755452,
+      "nonblack_pixels": 1161858,
+      "nongray_pixels": 1116,
+      "nongray_fraction": 0.0007590566476630441,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "TOP/Top03.tif",
+      "bytes": 215654,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        951,
+        1546,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 60.0,
+        "p99": 101.0,
+        "p100": 255.0
+      },
+      "black_pixels": 275832,
+      "black_fraction": 0.18760942046433046,
+      "nonblack_pixels": 1194414,
+      "nongray_pixels": 1096,
+      "nongray_fraction": 0.0007454534819343158,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "TOP/Top04.tif",
+      "bytes": 142390,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        951,
+        1546,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 118.0,
+        "p100": 255.0
+      },
+      "black_pixels": 352334,
+      "black_fraction": 0.23964288969328942,
+      "nonblack_pixels": 1117912,
+      "nongray_pixels": 1136,
+      "nongray_fraction": 0.0007726598133917725,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "TOP/Top05.tif",
+      "bytes": 133104,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        951,
+        1546,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 121.0,
+        "p100": 255.0
+      },
+      "black_pixels": 368664,
+      "black_fraction": 0.25074987451079617,
+      "nonblack_pixels": 1101582,
+      "nongray_pixels": 1183,
+      "nongray_fraction": 0.0008046272528542842,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "TOP/Top06.tif",
+      "bytes": 133256,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        951,
+        1546,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 120.0,
+        "p100": 255.0
+      },
+      "black_pixels": 376646,
+      "black_fraction": 0.25617889795313165,
+      "nonblack_pixels": 1093600,
+      "nongray_pixels": 1220,
+      "nongray_fraction": 0.0008297931094524318,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "TOP/Top07.tif",
+      "bytes": 129870,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        951,
+        1546,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 122.0,
+        "p100": 255.0
+      },
+      "black_pixels": 386487,
+      "black_fraction": 0.26287233564995244,
+      "nonblack_pixels": 1083759,
+      "nongray_pixels": 1237,
+      "nongray_fraction": 0.0008413558003218509,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "TOP/Top08.tif",
+      "bytes": 131598,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        951,
+        1546,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 122.0,
+        "p100": 255.0
+      },
+      "black_pixels": 393703,
+      "black_fraction": 0.26778035784487764,
+      "nonblack_pixels": 1076543,
+      "nongray_pixels": 1250,
+      "nongray_fraction": 0.0008501978580455244,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "TOP/Top09.tif",
+      "bytes": 131412,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        951,
+        1546,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 122.0,
+        "p100": 255.0
+      },
+      "black_pixels": 401342,
+      "black_fraction": 0.27297608699496545,
+      "nonblack_pixels": 1068904,
+      "nongray_pixels": 1251,
+      "nongray_fraction": 0.0008508780163319607,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "TOP/Top10.tif",
+      "bytes": 131210,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        951,
+        1546,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 121.0,
+        "p100": 255.0
+      },
+      "black_pixels": 407659,
+      "black_fraction": 0.27727264689038433,
+      "nonblack_pixels": 1062587,
+      "nongray_pixels": 1267,
+      "nongray_fraction": 0.0008617605489149435,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "TOP/Top11.tif",
+      "bytes": 131424,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        951,
+        1546,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 121.0,
+        "p100": 255.0
+      },
+      "black_pixels": 409853,
+      "black_fraction": 0.27876491417082583,
+      "nonblack_pixels": 1060393,
+      "nongray_pixels": 1272,
+      "nongray_fraction": 0.0008651613403471256,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "TOP/Top12.tif",
+      "bytes": 131440,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        951,
+        1546,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 120.0,
+        "p100": 255.0
+      },
+      "black_pixels": 407737,
+      "black_fraction": 0.2773256992367264,
+      "nonblack_pixels": 1062509,
+      "nongray_pixels": 1281,
+      "nongray_fraction": 0.0008712827649250533,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "TOP/Top13.tif",
+      "bytes": 131460,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        951,
+        1546,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 120.0,
+        "p100": 255.0
+      },
+      "black_pixels": 401043,
+      "black_fraction": 0.272772719667321,
+      "nonblack_pixels": 1069203,
+      "nongray_pixels": 1282,
+      "nongray_fraction": 0.0008719629232114898,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "TOP/Top14.tif",
+      "bytes": 131990,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        951,
+        1546,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 121.0,
+        "p100": 255.0
+      },
+      "black_pixels": 393301,
+      "black_fraction": 0.26750693421373023,
+      "nonblack_pixels": 1076945,
+      "nongray_pixels": 1291,
+      "nongray_fraction": 0.0008780843477894176,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "TOP/Top15.tif",
+      "bytes": 132540,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        951,
+        1546,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 121.0,
+        "p100": 255.0
+      },
+      "black_pixels": 385423,
+      "black_fraction": 0.2621486472331841,
+      "nonblack_pixels": 1084823,
+      "nongray_pixels": 1289,
+      "nongray_fraction": 0.0008767240312165447,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "TOP/Top16.tif",
+      "bytes": 132320,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        951,
+        1546,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 121.0,
+        "p100": 255.0
+      },
+      "black_pixels": 377820,
+      "black_fraction": 0.256977403781408,
+      "nonblack_pixels": 1092426,
+      "nongray_pixels": 1284,
+      "nongray_fraction": 0.0008733232397843626,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "TOP/Top17.tif",
+      "bytes": 130998,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        951,
+        1546,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 120.0,
+        "p100": 255.0
+      },
+      "black_pixels": 370502,
+      "black_fraction": 0.2520000054412663,
+      "nonblack_pixels": 1099744,
+      "nongray_pixels": 1285,
+      "nongray_fraction": 0.000874003398070799,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "TOP/Top18.tif",
+      "bytes": 133856,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        951,
+        1546,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 118.0,
+        "p100": 255.0
+      },
+      "black_pixels": 360870,
+      "black_fraction": 0.2454487208263107,
+      "nonblack_pixels": 1109376,
+      "nongray_pixels": 1286,
+      "nongray_fraction": 0.0008746835563572355,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "TOP/Top19.tif",
+      "bytes": 134224,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        951,
+        1546,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 118.0,
+        "p100": 255.0
+      },
+      "black_pixels": 352767,
+      "black_fraction": 0.23993739823131638,
+      "nonblack_pixels": 1117479,
+      "nongray_pixels": 1279,
+      "nongray_fraction": 0.0008699224483521805,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "TOP/Top20.tif",
+      "bytes": 134814,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        951,
+        1546,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 118.0,
+        "p100": 255.0
+      },
+      "black_pixels": 343445,
+      "black_fraction": 0.2335969626851561,
+      "nonblack_pixels": 1126801,
+      "nongray_pixels": 1296,
+      "nongray_fraction": 0.0008814851392215996,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "TOP/Top21.tif",
+      "bytes": 137500,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        951,
+        1546,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 121.0,
+        "p100": 255.0
+      },
+      "black_pixels": 327819,
+      "black_fraction": 0.22296880930130059,
+      "nonblack_pixels": 1142427,
+      "nongray_pixels": 1261,
+      "nongray_fraction": 0.000857679599196325,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "TOP/Top22.tif",
+      "bytes": 125602,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        951,
+        1546,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 125.0,
+        "p100": 255.0
+      },
+      "black_pixels": 329207,
+      "black_fraction": 0.22391286900287435,
+      "nonblack_pixels": 1141039,
+      "nongray_pixels": 1227,
+      "nongray_fraction": 0.0008345542174574867,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    },
+    {
+      "path": "TOP/Top23.tif",
+      "bytes": 136948,
+      "pages": 1,
+      "series": 1,
+      "shape_hwc": [
+        951,
+        1546,
+        3
+      ],
+      "axes": "YXS",
+      "dtype": "uint8",
+      "photometric": "RGB",
+      "samples_per_pixel": 3,
+      "compression": "PACKBITS",
+      "metadata": {
+        "XResolution": "(96, 1)",
+        "YResolution": "(96, 1)",
+        "ResolutionUnit": "RESUNIT.INCH"
+      },
+      "rgb_min": 0,
+      "rgb_max": 255,
+      "grayscale_min": 0,
+      "grayscale_max": 255,
+      "grayscale_percentiles": {
+        "p0": 0.0,
+        "p1": 0.0,
+        "p50": 48.0,
+        "p90": 48.0,
+        "p95": 48.0,
+        "p99": 108.0,
+        "p100": 255.0
+      },
+      "black_pixels": 315715,
+      "black_fraction": 0.2147361734022742,
+      "nonblack_pixels": 1154531,
+      "nongray_pixels": 1191,
+      "nongray_fraction": 0.0008100685191457756,
+      "corners_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "interpretation": "CT viewer slice screenshot with canvas, labels, scale bar and 3D locator inset"
+    }
+  ]
+}

@@ -1,0 +1,2659 @@
+{
+  "verified_utc": "2026-09-15T08:47:33.504351+00:00",
+  "output_directory": "C:\\Users\\Hardik Sharma\\Desktop\\2D_Colorization\\2D_colorization\\outputs\\spanner_colorized",
+  "checks": {
+    "manifest_completed": true,
+    "manifest_reports_no_new_3d_projections": true,
+    "all_52_inputs_covered_exactly_once": true,
+    "manifest_count_matches": true,
+    "three_contact_sheets_exist": true,
+    "expected_212_output_files": true
+  },
+  "passed": true,
+  "images_verified": 52,
+  "image_count_by_group": {
+    "RIGHT": 25,
+    ".": 3,
+    "TOP": 24
+  },
+  "source_integrity_scope": "Dimensions and byte counts match pre-run audit; SHA256 hashes recorded now for future comparison.",
+  "pixel_reproducibility_scope": "Every stored grayscale/color/mask pixel regenerated from original input with manifest settings and compared exactly.",
+  "segmentation_scope": "All masks nonempty, known UI zones excluded, ring holes remain background, and disconnected slice foreground is retained by the gray-panel method. Tiny input foreground fragments can remain; extraction is a screenshot-specific heuristic.",
+  "synthetic_test_command": "python -m unittest test_colorize_rendered_views -v",
+  "synthetic_test_result": "6 tests passed",
+  "files": [
+    {
+      "source": "RIGHT/Right00.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "15003c4953f271bd1bc40659d132e78e13b9aebd2ae6c5717e91f0b987d01932",
+      "output_sha256": {
+        "grayscale": "57e318e52cb2b64c541bbbd92aa25e13cdcfaedd8b812127fedbf2e4ba028676",
+        "color": "3b0ef05bf7c48e2e215769b70aac0fd51b6cdaa03879185a835d048d329c5316",
+        "mask": "a7afc48afbb65196d699b620ea121145c71d5d2b2dd3d80170ea4752d66ef841",
+        "metadata": "600797166b5933d6237bfc7b1fa0e4a56b946d94508bda885e764e62baab3deb"
+      },
+      "foreground_pixels": 3968,
+      "mask_component_count": 7,
+      "components": [
+        {
+          "area": 125,
+          "bbox_xyxy_exclusive": [
+            804,
+            106,
+            820,
+            125
+          ]
+        },
+        {
+          "area": 2720,
+          "bbox_xyxy_exclusive": [
+            711,
+            113,
+            810,
+            172
+          ]
+        },
+        {
+          "area": 1,
+          "bbox_xyxy_exclusive": [
+            733,
+            144,
+            734,
+            145
+          ]
+        },
+        {
+          "area": 1,
+          "bbox_xyxy_exclusive": [
+            766,
+            168,
+            767,
+            169
+          ]
+        },
+        {
+          "area": 2,
+          "bbox_xyxy_exclusive": [
+            778,
+            169,
+            779,
+            171
+          ]
+        },
+        {
+          "area": 1,
+          "bbox_xyxy_exclusive": [
+            768,
+            170,
+            769,
+            171
+          ]
+        },
+        {
+          "area": 1118,
+          "bbox_xyxy_exclusive": [
+            721,
+            817,
+            805,
+            856
+          ]
+        }
+      ]
+    },
+    {
+      "source": "RIGHT/Right01.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "a4fae052abf06394a2cb3ef19428bc2f863de71cf0ca0a13d7ec5b32dd0c6bcc",
+      "output_sha256": {
+        "grayscale": "db325b19b848c1b004c3465d35399493de016531d696512606f3509b2e6cb7e8",
+        "color": "03fd804a8770d0f94ed9ce3d6336e59b47ea3892d0d7f15a1cd84a82854cf32f",
+        "mask": "3b8b9f01f1a5fcd93d4e53f72f87bc9ba9dc40cc60990fa24828738525166d4e",
+        "metadata": "636ed77390db6db6e0b3934094a999885422cf3c8fd80819515e279f76464f02"
+      },
+      "foreground_pixels": 7184,
+      "mask_component_count": 11,
+      "components": [
+        {
+          "area": 4366,
+          "bbox_xyxy_exclusive": [
+            707,
+            87,
+            823,
+            177
+          ]
+        },
+        {
+          "area": 1,
+          "bbox_xyxy_exclusive": [
+            761,
+            174,
+            762,
+            175
+          ]
+        },
+        {
+          "area": 3,
+          "bbox_xyxy_exclusive": [
+            765,
+            810,
+            768,
+            812
+          ]
+        },
+        {
+          "area": 1,
+          "bbox_xyxy_exclusive": [
+            762,
+            811,
+            763,
+            812
+          ]
+        },
+        {
+          "area": 2545,
+          "bbox_xyxy_exclusive": [
+            717,
+            813,
+            812,
+            907
+          ]
+        },
+        {
+          "area": 91,
+          "bbox_xyxy_exclusive": [
+            775,
+            841,
+            792,
+            849
+          ]
+        },
+        {
+          "area": 67,
+          "bbox_xyxy_exclusive": [
+            791,
+            858,
+            801,
+            868
+          ]
+        },
+        {
+          "area": 35,
+          "bbox_xyxy_exclusive": [
+            795,
+            887,
+            802,
+            898
+          ]
+        },
+        {
+          "area": 32,
+          "bbox_xyxy_exclusive": [
+            776,
+            902,
+            786,
+            909
+          ]
+        },
+        {
+          "area": 1,
+          "bbox_xyxy_exclusive": [
+            758,
+            903,
+            759,
+            904
+          ]
+        },
+        {
+          "area": 42,
+          "bbox_xyxy_exclusive": [
+            754,
+            907,
+            766,
+            912
+          ]
+        }
+      ]
+    },
+    {
+      "source": "RIGHT/Right02.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "1d53cc99c891567f0d529428be7d89d9bb624f744f75aa08b76a6b8c08f91f78",
+      "output_sha256": {
+        "grayscale": "9fd9c54fac941334ae9516b34340a9ae285c2211c7dd1d47c05436ee38a0f0e2",
+        "color": "32c55b65072994bf8bf93511c98e8a713cf57b70a938961458e63eee165a6853",
+        "mask": "aca4a01feba72b6f67f99badd92b3976153f3bd325430ec4f61a5989d77f6ca2",
+        "metadata": "a4873c6120b302a4b3e7eeebfc59b9e1f4f0ddd5d83af4dd847369b5bd24822a"
+      },
+      "foreground_pixels": 12114,
+      "mask_component_count": 10,
+      "components": [
+        {
+          "area": 5690,
+          "bbox_xyxy_exclusive": [
+            703,
+            76,
+            825,
+            183
+          ]
+        },
+        {
+          "area": 5,
+          "bbox_xyxy_exclusive": [
+            761,
+            587,
+            764,
+            591
+          ]
+        },
+        {
+          "area": 1,
+          "bbox_xyxy_exclusive": [
+            761,
+            596,
+            762,
+            597
+          ]
+        },
+        {
+          "area": 2,
+          "bbox_xyxy_exclusive": [
+            762,
+            597,
+            764,
+            599
+          ]
+        },
+        {
+          "area": 521,
+          "bbox_xyxy_exclusive": [
+            758,
+            602,
+            767,
+            682
+          ]
+        },
+        {
+          "area": 5890,
+          "bbox_xyxy_exclusive": [
+            711,
+            695,
+            816,
+            917
+          ]
+        },
+        {
+          "area": 2,
+          "bbox_xyxy_exclusive": [
+            760,
+            697,
+            761,
+            699
+          ]
+        },
+        {
+          "area": 1,
+          "bbox_xyxy_exclusive": [
+            760,
+            700,
+            761,
+            701
+          ]
+        },
+        {
+          "area": 1,
+          "bbox_xyxy_exclusive": [
+            770,
+            780,
+            771,
+            781
+          ]
+        },
+        {
+          "area": 1,
+          "bbox_xyxy_exclusive": [
+            754,
+            800,
+            755,
+            801
+          ]
+        }
+      ]
+    },
+    {
+      "source": "RIGHT/Right03.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "de566db797ebd6412c6ae4f7ce2e64b746f822a91ef7698ec1f852bce19a045c",
+      "output_sha256": {
+        "grayscale": "6e65f6f423323257ef900f69ad11b9398f03d004dba3d5c6f9aed9c0ee6ac7ff",
+        "color": "99493df093b3bf4553db67e27acbd0147ecb10cc01cefe43f1fbde15a30a424f",
+        "mask": "52f96a0bdf3d69e1dec4c56e71d8642b3088a55226fd1cee83af24b4e7719bc6",
+        "metadata": "1e10c2bde431513878492c6d0fe1cddb1390ec8eac0ec16f1d255a807405314b"
+      },
+      "foreground_pixels": 20773,
+      "mask_component_count": 2,
+      "components": [
+        {
+          "area": 7438,
+          "bbox_xyxy_exclusive": [
+            701,
+            65,
+            830,
+            192
+          ]
+        },
+        {
+          "area": 13335,
+          "bbox_xyxy_exclusive": [
+            708,
+            356,
+            818,
+            920
+          ]
+        }
+      ]
+    },
+    {
+      "source": "RIGHT/Right04.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "f0a9b4a6d171dc9305bb950c487a585bd2ef23123008cec912f2d19aeb7c8cf0",
+      "output_sha256": {
+        "grayscale": "0ff3fcd1bc9259ebf0433203a10b31a50a96fc54737e981faf5224331e427d94",
+        "color": "f75cb1ab299465513cfed89855b8ab5c9246e0c0d247683b8f915cbf14647cd2",
+        "mask": "8c03b86afb543251f5b7d1435611410f1294fcd0fc16eaad4b622a148767db42",
+        "metadata": "87356bb540d93dbc4b737c05f82a0806510f928663ac6cc9163b4914eccc0479"
+      },
+      "foreground_pixels": 33003,
+      "mask_component_count": 3,
+      "components": [
+        {
+          "area": 11176,
+          "bbox_xyxy_exclusive": [
+            698,
+            55,
+            835,
+            304
+          ]
+        },
+        {
+          "area": 1,
+          "bbox_xyxy_exclusive": [
+            802,
+            74,
+            803,
+            75
+          ]
+        },
+        {
+          "area": 21826,
+          "bbox_xyxy_exclusive": [
+            707,
+            304,
+            819,
+            922
+          ]
+        }
+      ]
+    },
+    {
+      "source": "RIGHT/Right05.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "f923d752eecc1188fd65da6e620485b7eaf3cef58a71210d26fd84db42f54a47",
+      "output_sha256": {
+        "grayscale": "cc429e0e2f4304f6ce515979c18463aa9c5d9c62e359308b48b09de67a6403c5",
+        "color": "0ebde39d0714eb536503ef2a5f31ccf5db5a13c0bcf1ea70028cf38fb1869ea7",
+        "mask": "a6b4d396ea61f64d7f49bdd25aed7a1b96b1d4eac70a4a5addf048f77d6337be",
+        "metadata": "aa5aafcfab9213dc13c91b787a7beb1445c589664a5df00bce3fcc7dbdcd6c60"
+      },
+      "foreground_pixels": 44000,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 44000,
+          "bbox_xyxy_exclusive": [
+            692,
+            47,
+            837,
+            923
+          ]
+        }
+      ]
+    },
+    {
+      "source": "RIGHT/Right06.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "d42654c45c6c58a2e5f9fbe7f045fec1ea5be36b58f41d8b7cf4d771a56f680e",
+      "output_sha256": {
+        "grayscale": "202655de1897b5b22dd60716736b22d837068f99da4915c332d3997e18e959d8",
+        "color": "4e1ec51c730d04fe22e0b4aad3311a9603dc6995f69bde3131b633bf9e789765",
+        "mask": "688442786cb96c5cc3a61da0d5cfa99cd7cdc496a84038396413a2cd523e63ba",
+        "metadata": "ca432d702a32ec12302d1862db70e86023ad23b7393bbb9efba495699f7ffcef"
+      },
+      "foreground_pixels": 51489,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 51489,
+          "bbox_xyxy_exclusive": [
+            689,
+            43,
+            838,
+            924
+          ]
+        }
+      ]
+    },
+    {
+      "source": "RIGHT/Right07.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "ccd7ff09ea772ad4962bc620d281220e0ea005dd46a90a04e8e56ca0b154a375",
+      "output_sha256": {
+        "grayscale": "ff296ebfe3421a50d3b8a65af2e491cfa0393c43f77b08527fc6ea67ca115891",
+        "color": "6fac64c0c388b9a0454014c2edc4257b202543aa9b19eb4ca4c9af37f97df7f5",
+        "mask": "ee5f7dfcf626ef3129d6c784173cffbee131c2da691b38a2240a0fab5a2cfcec",
+        "metadata": "092a53ab24fcffdcf4f5dfc5c2f367043a290a45e688f174a953a102f506793b"
+      },
+      "foreground_pixels": 57020,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 57020,
+          "bbox_xyxy_exclusive": [
+            688,
+            40,
+            839,
+            925
+          ]
+        }
+      ]
+    },
+    {
+      "source": "RIGHT/Right08.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "a859bc54e4bacc6e0ca95241dc1180476a972228302f4d2a6e2d92426f5f3da3",
+      "output_sha256": {
+        "grayscale": "00d1dc844cce4cf254eb9314e3622b6fefdfd87b406f14a1e2d021558d578410",
+        "color": "1ab81d6e5b4023f2e4965d1319957b258adb072c73cae5d3b2dcd4984b31dd0e",
+        "mask": "752b30823968ae0ae7eddcc51c7ae8376e51169133aa8c7b2cbf53322559f239",
+        "metadata": "01f3a768999fa547f66245aac7dc35e57170c4595245d01679d505168c0c8992"
+      },
+      "foreground_pixels": 60995,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 60995,
+          "bbox_xyxy_exclusive": [
+            687,
+            38,
+            840,
+            926
+          ]
+        }
+      ]
+    },
+    {
+      "source": "RIGHT/Right09.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "68c823f492918f73ee0b5c68719fb90a40ee12f84f35a09262f3694b394e4abf",
+      "output_sha256": {
+        "grayscale": "be1409af51573270a5d460beb6608c03a69596d9756a34ee2a3337255b06bd41",
+        "color": "d15c736e75efd19b1f90d8e17614776f9387f7303ce62e17b868d12eec7dfdd9",
+        "mask": "8ed4f2fe2d585058ac22b5872e184ac9e5e029ba2f2a4e9ba5be9bb987d3767a",
+        "metadata": "3eaf0b71dac64eff4d90e43ae36d104a0df2501431b6a94cdb202a44951d1741"
+      },
+      "foreground_pixels": 63586,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 63586,
+          "bbox_xyxy_exclusive": [
+            686,
+            37,
+            840,
+            928
+          ]
+        }
+      ]
+    },
+    {
+      "source": "RIGHT/Right10.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "bc6c93c11e1dbfd30ad2c4ac65f257bb5b461fae596b4f9f0963771a20119ebf",
+      "output_sha256": {
+        "grayscale": "9f356cbb02d2c71aff3ec95456623079c6dc9c1a18066cc77cf891b06e097905",
+        "color": "b13cc470d0a7649c55d6b4476746febf0b41b789530555cbfcce3f64bdac34fa",
+        "mask": "e17180e694f5ec6cc6cf14b73981e23eb1a6aa597b4a6d2257f41341ae5ac7e0",
+        "metadata": "8f0ae135c4323a74c7131f768ba4429251694dd42bb3333771e0e619811832f3"
+      },
+      "foreground_pixels": 65337,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 65337,
+          "bbox_xyxy_exclusive": [
+            685,
+            36,
+            841,
+            928
+          ]
+        }
+      ]
+    },
+    {
+      "source": "RIGHT/Right11.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "72a38ce69ae5525b271da5c4f730d109d29068d29ade08bb30264ce73ad1dec2",
+      "output_sha256": {
+        "grayscale": "d438e07d0d22be3692198e44b08b7fa88e7ae9ee8f60d09fbdd5b148bcbdf02e",
+        "color": "0c81833bf5c914d4b1022b6c1bf872bbc109c83df8f0b0002bea0be0112fe137",
+        "mask": "3b6f4c2876b18f1b9cbf7e05ccbded71a0c1763f77ca091a1e396dc54c715cb0",
+        "metadata": "d29d495399f60976c1d88a67f3076f720f22dca11d5e7d02e8251eec1b63cd4d"
+      },
+      "foreground_pixels": 66380,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 66380,
+          "bbox_xyxy_exclusive": [
+            685,
+            35,
+            841,
+            929
+          ]
+        }
+      ]
+    },
+    {
+      "source": "RIGHT/Right12.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "5bcffccc1a94a5beeac0282969ae619613064af9e48d51ae2cd4347e2a75d626",
+      "output_sha256": {
+        "grayscale": "3ec442042d420d3528fef0f066577f2519e14b8f8e4d8259e0167e9664aee740",
+        "color": "1245dbc7525482b7db47f0875693abba67bc756b81bfa031c3472438e729b832",
+        "mask": "675d8c6d9cce3d8588028e68ddaaf2ce1459091ef0204eed9899343525a062db",
+        "metadata": "e4f5c12444b9821ef040316769bec9a4df5277ff9bc143f125c665107f83bfac"
+      },
+      "foreground_pixels": 66670,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 66670,
+          "bbox_xyxy_exclusive": [
+            684,
+            35,
+            841,
+            929
+          ]
+        }
+      ]
+    },
+    {
+      "source": "RIGHT/Right13.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "3239525868c788e9e11dd65e13aca2f3071783efab70ba238665a8c04f3198f1",
+      "output_sha256": {
+        "grayscale": "066f939ad5102de9c394bbe99fee1269b46eb1250e6642bf3877e833cf574007",
+        "color": "43180c460486ceb8c8609c9f30b167a248ca4c2c595d90fd939acb325fd699a7",
+        "mask": "ce73a570af20852ac50392b4f06cce6e0ff0b461d13363c8d4162f7419f05f3d",
+        "metadata": "9013fade4c3772b343b0c61c8878f52d36def1ca0888fe358b037aba677b4447"
+      },
+      "foreground_pixels": 66385,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 66385,
+          "bbox_xyxy_exclusive": [
+            684,
+            35,
+            841,
+            929
+          ]
+        }
+      ]
+    },
+    {
+      "source": "RIGHT/Right14.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "bf0cd4fe2cdd319f93e957c3370ef1bc976e5ce300439f3d20c0283954f8952c",
+      "output_sha256": {
+        "grayscale": "cd246d1ed37cb5521ab3c5538f79f22ead1fc9819e7b80d3ae234a9277fa4bb2",
+        "color": "c294e47680a00a017a10e8bb41337f504c990404dd46e1bada27518fe49bb973",
+        "mask": "20bd49fcaf68bd8665704f6e452426ddf4a987ceb5e6ce4b48176d5e6e7eeb0d",
+        "metadata": "e038c3194dd19aa1f6db4106d2108cdac92d37014ccab552aebb6b970039c4a3"
+      },
+      "foreground_pixels": 65755,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 65755,
+          "bbox_xyxy_exclusive": [
+            684,
+            35,
+            841,
+            929
+          ]
+        }
+      ]
+    },
+    {
+      "source": "RIGHT/Right15.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "57e414712e528ae42ff0d15b0b75f85d6f55afdbd4ede6216e56a0636f975d08",
+      "output_sha256": {
+        "grayscale": "9cac700f13be8e89146ea80c1964f44da6dce25dfd7f9efcd67537027c716304",
+        "color": "c790b540901af081385bb98d74ce04835f8856b2fb441baa52871bd5647fec09",
+        "mask": "5dec9ad495c59516912bb948a2f1ee81546eea39a62fd1240aa4735fe8afb5d9",
+        "metadata": "898014ee1ff9dfceffc00fd3c68c5549ba270293527ab1635125952afd4afa99"
+      },
+      "foreground_pixels": 64467,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 64467,
+          "bbox_xyxy_exclusive": [
+            684,
+            35,
+            841,
+            929
+          ]
+        }
+      ]
+    },
+    {
+      "source": "RIGHT/Right16.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "7e419deee2c436d55b3c22af00cb0461eade943b08f4e4dedee9287d8761f3e1",
+      "output_sha256": {
+        "grayscale": "4ba8e00671b48a3c23347650aa58ca7d669586582ced4ea135dbb276ede1a2da",
+        "color": "caea45a4d7dc8c5c08cbdc5ecd2ecb672d7c0b36e3d7d845f424d6a2a1cd3ef1",
+        "mask": "744143ba0b778ef6d748c829df50011c4368bffc46279db9ff3a659d6459a814",
+        "metadata": "0fab8cbd954e7c832a409aa365bf32eae5c0770d2d70be48b3748fbef2ac7701"
+      },
+      "foreground_pixels": 62139,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 62139,
+          "bbox_xyxy_exclusive": [
+            685,
+            36,
+            841,
+            929
+          ]
+        }
+      ]
+    },
+    {
+      "source": "RIGHT/Right17.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "c9e26b5044935c016a0893951c017201e3a5cc5663b23c3225d1f6f7c92f4088",
+      "output_sha256": {
+        "grayscale": "ba50dfefc6472fed4330732959cd64b256d66a1f2bac61cda94854e41f90a1ca",
+        "color": "f6289033187b915485ac5bd5ecdac26d01a039f4ca6d5de0629514d3dc1db2f7",
+        "mask": "7a30e25c6c74659e04e763fbdb187440353b69a24801c9963c71eb9578a965a9",
+        "metadata": "76fae498f0ebdac50d829d9f5fe4854fd21b679a11423ce61148de8de242c8e4"
+      },
+      "foreground_pixels": 58429,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 58429,
+          "bbox_xyxy_exclusive": [
+            685,
+            37,
+            840,
+            928
+          ]
+        }
+      ]
+    },
+    {
+      "source": "RIGHT/Right18.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "96a4cb34b596403309fdf4c3b7d32f6bf4b5524f94045ac887cd1bf83406f811",
+      "output_sha256": {
+        "grayscale": "eadd8716b4c6de19baef65625479821b493dca2655ac77d961ec5bb4e763d295",
+        "color": "dd35860e7624c8127fa0820c122a083acac8792d294e1c169cf15b83d51943f4",
+        "mask": "ed6ae1004fdd223b8c940bdd9b7b60f25d47e563526bc0a34db77149fc87f830",
+        "metadata": "4816531092a87e85e674b600aa0a9ca2bc12d13cc19d559733da32b2b14a2d17"
+      },
+      "foreground_pixels": 53507,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 53507,
+          "bbox_xyxy_exclusive": [
+            686,
+            38,
+            840,
+            928
+          ]
+        }
+      ]
+    },
+    {
+      "source": "RIGHT/Right19.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "f1b286bc3d60e97e8b1b6f42967ee268c42fa06e4b6f2024c5ee84d4f3468475",
+      "output_sha256": {
+        "grayscale": "36a41bf74dfa54d5212728bcc19d72fbebed40bc5b5f0bae2ca3f209a3f2ae96",
+        "color": "023631a95dfe6079b42738a4a21793dbaa54d12523201fbeb409e175110764ff",
+        "mask": "a157b8edbfcc6e2f5ef5dc158a3ac4ef4e3ae709dcb6b1a457c08b57b056c919",
+        "metadata": "c437727f6b86307c1c5bf721ba636d0d1b586cd7addcede0c8534976c904ceb3"
+      },
+      "foreground_pixels": 46223,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 46223,
+          "bbox_xyxy_exclusive": [
+            687,
+            39,
+            839,
+            928
+          ]
+        }
+      ]
+    },
+    {
+      "source": "RIGHT/Right20.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "e9809e8305bd468e39dd0f71edaf2eaa3ed42a69d593f82156851ba2b8c0e315",
+      "output_sha256": {
+        "grayscale": "d7673ce45531ca297c70f5b6cd34273e8a80bb639add11b05449db2cc34ad4d2",
+        "color": "62275a82b7096c17f2ad22b328bb80d1f31128f6a413e08d6e4bb36c38e5ca41",
+        "mask": "98ab719a1450537a02bf13dcb2f3777e092f3f46365f77c19a7ff8c26b18ec85",
+        "metadata": "bfa064d267d4dd4eff2d8c250282dbb2ff7627e1ffcd193e38d034393c315e4e"
+      },
+      "foreground_pixels": 36903,
+      "mask_component_count": 5,
+      "components": [
+        {
+          "area": 28644,
+          "bbox_xyxy_exclusive": [
+            687,
+            40,
+            838,
+            683
+          ]
+        },
+        {
+          "area": 1,
+          "bbox_xyxy_exclusive": [
+            776,
+            632,
+            777,
+            633
+          ]
+        },
+        {
+          "area": 1,
+          "bbox_xyxy_exclusive": [
+            775,
+            636,
+            776,
+            637
+          ]
+        },
+        {
+          "area": 8256,
+          "bbox_xyxy_exclusive": [
+            707,
+            684,
+            821,
+            927
+          ]
+        },
+        {
+          "area": 1,
+          "bbox_xyxy_exclusive": [
+            773,
+            755,
+            774,
+            756
+          ]
+        }
+      ]
+    },
+    {
+      "source": "RIGHT/Right21.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "97fb5387e0378f78d35554a7c2865a08fbcdfeac0d9f3f12f0a9f35dfd7bd1c4",
+      "output_sha256": {
+        "grayscale": "621b2c142bffa84ef69b15eae3efa3a639bbf0d88f014e9ac44ad73e035112fe",
+        "color": "09d6ea27966282cbcba536a049f1cb18379865f16df5491c01bf6cca2fb8bbe2",
+        "mask": "e148a19120be88a62afb8bcf7f50e3062871abe1faa1c225a18f12afe94740da",
+        "metadata": "8fb881b1d9b89ab6d21e58f1981e7105513c282e0745e3ebcd69cdf6a70b676f"
+      },
+      "foreground_pixels": 26697,
+      "mask_component_count": 3,
+      "components": [
+        {
+          "area": 21165,
+          "bbox_xyxy_exclusive": [
+            689,
+            42,
+            837,
+            658
+          ]
+        },
+        {
+          "area": 1,
+          "bbox_xyxy_exclusive": [
+            763,
+            659,
+            764,
+            660
+          ]
+        },
+        {
+          "area": 5531,
+          "bbox_xyxy_exclusive": [
+            708,
+            808,
+            820,
+            924
+          ]
+        }
+      ]
+    },
+    {
+      "source": "RIGHT/Right22.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "c17d8a4b1c52253ce742c29d6153ec6a12172a2df7d36fc412b6c08e8855037e",
+      "output_sha256": {
+        "grayscale": "dc800ef60e0cbd6e5fc81de8214f73e2f9ab64bb6f00d921dc24ae080b01bd4e",
+        "color": "a10ff4690a0b73f8e716e5e2f47f0cc066be734bdd310cb9bb8f7cc254e524bd",
+        "mask": "6344a6e45b0e9cbe5693ac636976e4a32eea6d8ce70c6c0d973ebabdf561a55a",
+        "metadata": "fce8fffcfea1e0a2a335a46801234d911f41ea492b82450e2e03e11c7380d233"
+      },
+      "foreground_pixels": 18905,
+      "mask_component_count": 6,
+      "components": [
+        {
+          "area": 12529,
+          "bbox_xyxy_exclusive": [
+            690,
+            44,
+            835,
+            297
+          ]
+        },
+        {
+          "area": 1,
+          "bbox_xyxy_exclusive": [
+            769,
+            293,
+            770,
+            294
+          ]
+        },
+        {
+          "area": 1,
+          "bbox_xyxy_exclusive": [
+            768,
+            295,
+            769,
+            296
+          ]
+        },
+        {
+          "area": 1376,
+          "bbox_xyxy_exclusive": [
+            756,
+            305,
+            771,
+            438
+          ]
+        },
+        {
+          "area": 37,
+          "bbox_xyxy_exclusive": [
+            760,
+            439,
+            765,
+            452
+          ]
+        },
+        {
+          "area": 4961,
+          "bbox_xyxy_exclusive": [
+            709,
+            815,
+            818,
+            923
+          ]
+        }
+      ]
+    },
+    {
+      "source": "RIGHT/Right23.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "fb0cf63667bb20f61cb0c8dd2c043284019cb584123674475a8452e5494d7754",
+      "output_sha256": {
+        "grayscale": "6625dbbf867bedda15aff1a4c8684f65786f654e338ef375ddab1179893762dd",
+        "color": "11084f7a7c371f4aab7355d6ecb0268e13bb071b1219fe0c2b323bf159648b11",
+        "mask": "9447960737b638a0e7b6a5c4fe70a96b024dffc5997670ec8de19e9152f3ddfe",
+        "metadata": "8743c4684b58cbf82b0c3617c15e53949afc2439378e44e2bd5c457748caed7c"
+      },
+      "foreground_pixels": 14023,
+      "mask_component_count": 9,
+      "components": [
+        {
+          "area": 9820,
+          "bbox_xyxy_exclusive": [
+            692,
+            48,
+            830,
+            197
+          ]
+        },
+        {
+          "area": 2,
+          "bbox_xyxy_exclusive": [
+            795,
+            96,
+            797,
+            97
+          ]
+        },
+        {
+          "area": 1,
+          "bbox_xyxy_exclusive": [
+            795,
+            98,
+            796,
+            99
+          ]
+        },
+        {
+          "area": 1,
+          "bbox_xyxy_exclusive": [
+            796,
+            100,
+            797,
+            101
+          ]
+        },
+        {
+          "area": 2,
+          "bbox_xyxy_exclusive": [
+            786,
+            105,
+            787,
+            107
+          ]
+        },
+        {
+          "area": 1,
+          "bbox_xyxy_exclusive": [
+            763,
+            197,
+            764,
+            198
+          ]
+        },
+        {
+          "area": 4138,
+          "bbox_xyxy_exclusive": [
+            712,
+            817,
+            816,
+            921
+          ]
+        },
+        {
+          "area": 43,
+          "bbox_xyxy_exclusive": [
+            777,
+            841,
+            790,
+            846
+          ]
+        },
+        {
+          "area": 15,
+          "bbox_xyxy_exclusive": [
+            794,
+            859,
+            798,
+            863
+          ]
+        }
+      ]
+    },
+    {
+      "source": "RIGHT/Right24.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "16464675c0f18f9c973fbaa72f77e4e0ddd822c0c29e45b3e387783da5e055cc",
+      "output_sha256": {
+        "grayscale": "5e20e63abb55b5dcc8f73e0df97396d1d65f9edb67bba0b733a71284df282c31",
+        "color": "47c1bbf0b3908e4bffb96b6682afaba1062450a5b499d3a3b6ac561eb13ef13f",
+        "mask": "476f1585147df5cfad2ae9135d5dc9b1ba61a29fa6adc3774f86a92c25819806",
+        "metadata": "14f3948f01ea19f9722096234161798d47944ff4cf297edbe9647805cf42c67a"
+      },
+      "foreground_pixels": 10130,
+      "mask_component_count": 10,
+      "components": [
+        {
+          "area": 7499,
+          "bbox_xyxy_exclusive": [
+            697,
+            55,
+            826,
+            185
+          ]
+        },
+        {
+          "area": 1,
+          "bbox_xyxy_exclusive": [
+            769,
+            123,
+            770,
+            124
+          ]
+        },
+        {
+          "area": 1,
+          "bbox_xyxy_exclusive": [
+            756,
+            183,
+            757,
+            184
+          ]
+        },
+        {
+          "area": 64,
+          "bbox_xyxy_exclusive": [
+            754,
+            821,
+            772,
+            827
+          ]
+        },
+        {
+          "area": 52,
+          "bbox_xyxy_exclusive": [
+            741,
+            823,
+            753,
+            832
+          ]
+        },
+        {
+          "area": 20,
+          "bbox_xyxy_exclusive": [
+            784,
+            828,
+            793,
+            834
+          ]
+        },
+        {
+          "area": 41,
+          "bbox_xyxy_exclusive": [
+            724,
+            836,
+            732,
+            847
+          ]
+        },
+        {
+          "area": 2447,
+          "bbox_xyxy_exclusive": [
+            716,
+            849,
+            811,
+            919
+          ]
+        },
+        {
+          "area": 3,
+          "bbox_xyxy_exclusive": [
+            728,
+            871,
+            730,
+            873
+          ]
+        },
+        {
+          "area": 2,
+          "bbox_xyxy_exclusive": [
+            753,
+            886,
+            754,
+            888
+          ]
+        }
+      ]
+    },
+    {
+      "source": "Spanner 1.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "652e089dbd24c3162b092e347cbe8a94b6f0039216ea404b4a4ea25b9ca3903b",
+      "output_sha256": {
+        "grayscale": "fdca90531e18e30395c0edbd2da4f7d4dcd1dc2564bce7fabab5db246932a2df",
+        "color": "da5bcad7291e4442474bde925cc354a102f52871fe107d9e52d1b2f136fc4e73",
+        "mask": "67160e3928e898fb282019c3e08ac121f2805913256dc2075ad1f4720f410b16",
+        "metadata": "839c610a9212161ccfdf60c50654b6b189e2051945e11b5a6020174b5ae8f166"
+      },
+      "foreground_pixels": 57394,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 57394,
+          "bbox_xyxy_exclusive": [
+            563,
+            141,
+            1007,
+            886
+          ]
+        }
+      ]
+    },
+    {
+      "source": "Spanner 2.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "94048430bfc33c39fc3f02f51ace726078999fb9a27f3d74bf2bca5c77de291c",
+      "output_sha256": {
+        "grayscale": "07007f54a0454eed270140020f1a2a809d023363b1fb7ffe5ba2a32548611f47",
+        "color": "ea3b713fd0f3e7b61884215d18b4aac21f3c5c7c96d6d18c3e4e1f2cae8f0b29",
+        "mask": "2468d538268d700195ffdd1a256b675d8a2c2a8dde1719c98c4a2c41ad1d8b4a",
+        "metadata": "ecd46c9ebef7ace6ef5ce7837e1f33437ea9f1b04feb042db42cb01baacfe2d7"
+      },
+      "foreground_pixels": 13679,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 13679,
+          "bbox_xyxy_exclusive": [
+            721,
+            407,
+            861,
+            593
+          ]
+        }
+      ]
+    },
+    {
+      "source": "Spanner 3.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "ef041af5c1a3ed464e97c231408a957442294b977b583bfca88ea7ab11b16e85",
+      "output_sha256": {
+        "grayscale": "6815106912c7673df421ed5de2e66e9b541f2145f63fc882782f62e43b9cb898",
+        "color": "1b20be7c7d063ee9e37c3cd9176b8fb18860b7d2caf0cf8e0b390fa59aa71faa",
+        "mask": "9c9847b992b6b03d5f22195b4cc5b63abf497d63cad91e64a787e8352e663909",
+        "metadata": "26c0629a8569c119771539e3d6e224bb212b70cb67571f947a885c340f0214ad"
+      },
+      "foreground_pixels": 12064,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 12064,
+          "bbox_xyxy_exclusive": [
+            727,
+            373,
+            815,
+            562
+          ]
+        }
+      ]
+    },
+    {
+      "source": "TOP/Top00.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "13953c15d29a0a9f1cb157018f3f68b4aa3c01537eddf48a7be3a9a05297780b",
+      "output_sha256": {
+        "grayscale": "d8fb93a91aed4b3fb286d134771878abf0e4bd8d4c25ebca49220fecb6435896",
+        "color": "2998678111074455fe0b6aead2e2eb024af23115de1e624f717b81640798345e",
+        "mask": "509f707c36fcdcad48700320c4fe7c18453acb3b6984f51ddb25ecbf457db27f",
+        "metadata": "90d3c36d84f478dc54b82c1c1639424d955eb9ce5692fce60856357e52b65d44"
+      },
+      "foreground_pixels": 2525,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 2525,
+          "bbox_xyxy_exclusive": [
+            731,
+            580,
+            795,
+            633
+          ]
+        }
+      ]
+    },
+    {
+      "source": "TOP/Top01.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "cbab174f05c06b2d8dd35a7010b5d95a0ef4916bd097ad6bf09bac3b28ce2370",
+      "output_sha256": {
+        "grayscale": "9f261ac93f0aa21770921ff9c7070d6e8da73b66ca64a3fd4a27fab11e42dded",
+        "color": "021a3c9e1006c80166cd7c8f4c3def91c9fce7c6abc82816a686fe5baf5b0887",
+        "mask": "be0de7475255b4a49322bcd9a5e95f3b5c511c758b0886fbee5b3f34bcd3c205",
+        "metadata": "198dba01ebba0eb7ac377794b520ceb5ee434e9f125995fc28c6ecca35a54511"
+      },
+      "foreground_pixels": 41171,
+      "mask_component_count": 3,
+      "components": [
+        {
+          "area": 15421,
+          "bbox_xyxy_exclusive": [
+            669,
+            238,
+            857,
+            348
+          ]
+        },
+        {
+          "area": 2,
+          "bbox_xyxy_exclusive": [
+            840,
+            359,
+            841,
+            361
+          ]
+        },
+        {
+          "area": 25748,
+          "bbox_xyxy_exclusive": [
+            655,
+            589,
+            854,
+            756
+          ]
+        }
+      ]
+    },
+    {
+      "source": "TOP/Top02.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "e791f13507ac63105e5c0df5e22ac12c2569cfbdb3e06f9a1b22f1e4d3f7464f",
+      "output_sha256": {
+        "grayscale": "311065b369f760888310a099ee4526ba1c2179ad8a49a40d43d716b32eee5fb0",
+        "color": "10354ef755c1ed24f4a47ece0627b4c374dce129b1c909d2d094205c50690070",
+        "mask": "740cacb14cbb5fee604586c1253a2b1eeabcad698efa39587f6c4f5673025d5b",
+        "metadata": "af00408df7a75f67544bc36508e55c1050d3eeb36329186e27a2f1285bc96cee"
+      },
+      "foreground_pixels": 66695,
+      "mask_component_count": 6,
+      "components": [
+        {
+          "area": 27744,
+          "bbox_xyxy_exclusive": [
+            650,
+            216,
+            877,
+            374
+          ]
+        },
+        {
+          "area": 324,
+          "bbox_xyxy_exclusive": [
+            676,
+            379,
+            682,
+            460
+          ]
+        },
+        {
+          "area": 70,
+          "bbox_xyxy_exclusive": [
+            843,
+            385,
+            846,
+            412
+          ]
+        },
+        {
+          "area": 1,
+          "bbox_xyxy_exclusive": [
+            843,
+            416,
+            844,
+            417
+          ]
+        },
+        {
+          "area": 4,
+          "bbox_xyxy_exclusive": [
+            843,
+            424,
+            845,
+            427
+          ]
+        },
+        {
+          "area": 38552,
+          "bbox_xyxy_exclusive": [
+            638,
+            585,
+            874,
+            797
+          ]
+        }
+      ]
+    },
+    {
+      "source": "TOP/Top03.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "950ee0f7b53efa24643f1c96c50e5b90772f73de3b6019002ae740d59ff0d494",
+      "output_sha256": {
+        "grayscale": "f85a45613b043a94262109794aeed89cdb58308beecf1eee6c3be52c5aa4ff99",
+        "color": "76b5aa08c07712076b5bee7b6c94bd64a5c4fdf95f85de9fa4e9f9a372040b1f",
+        "mask": "1db50bd010f50f73c0c1819019022400bc6cc1f6b2e950035dc59fdaf69f1d6c",
+        "metadata": "c0113229474f7e3505417ce7b4f50f35cbd54183fa6481b0f1bf34325cad7739"
+      },
+      "foreground_pixels": 101180,
+      "mask_component_count": 5,
+      "components": [
+        {
+          "area": 101174,
+          "bbox_xyxy_exclusive": [
+            632,
+            236,
+            893,
+            733
+          ]
+        },
+        {
+          "area": 1,
+          "bbox_xyxy_exclusive": [
+            883,
+            380,
+            884,
+            381
+          ]
+        },
+        {
+          "area": 2,
+          "bbox_xyxy_exclusive": [
+            633,
+            433,
+            634,
+            435
+          ]
+        },
+        {
+          "area": 1,
+          "bbox_xyxy_exclusive": [
+            635,
+            435,
+            636,
+            436
+          ]
+        },
+        {
+          "area": 2,
+          "bbox_xyxy_exclusive": [
+            633,
+            526,
+            635,
+            527
+          ]
+        }
+      ]
+    },
+    {
+      "source": "TOP/Top04.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "765ee36e131768f5f42d6a0f4179301d6cef5da30c8513fd08a08d89c5a1bc8e",
+      "output_sha256": {
+        "grayscale": "c0f636adce7f52728e0b3c9c94e5ca69209be9114fd9bb4132a97c09f6848b68",
+        "color": "b2a1fe81ead89ec804e50d8016bc6141621e735798d52a20b4ee09b6fac836dc",
+        "mask": "81aeebfcea8e8ff07eb49270fa29264332e769fa9fa5fe6d1b8cbfcf931a3d17",
+        "metadata": "366e5c5055e3b3c05b3f0546b4c9e809ecf86ac1ddc46c85f9bf9d330f5b5164"
+      },
+      "foreground_pixels": 38752,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 38752,
+          "bbox_xyxy_exclusive": [
+            676,
+            349,
+            850,
+            651
+          ]
+        }
+      ]
+    },
+    {
+      "source": "TOP/Top05.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "ac3eaea5166f3a5a29dbc290311e0efc7a7c84617967d60791f75569147307f4",
+      "output_sha256": {
+        "grayscale": "1d479185b31239ebe71b4ddb8370ce52f086c3faae7b03cf867324ca33723ece",
+        "color": "110165c4e9c687f349adc0afe748690e00d1cabb3642587e9c7ef4e46ca6e254",
+        "mask": "e4553bd54d61658eb9d92ac8bacbd665e32402e89173f535b68fa8e261c09ca6",
+        "metadata": "c05388cb297de843dd753434700161bbf93cf8a56a20cce5f4631b520a9211c7"
+      },
+      "foreground_pixels": 31903,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 31903,
+          "bbox_xyxy_exclusive": [
+            683,
+            374,
+            846,
+            640
+          ]
+        }
+      ]
+    },
+    {
+      "source": "TOP/Top06.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "9ea178495fd3ecd2aa226426082f92ea06687a4a9f527ac6b3960b9cdd5ae7eb",
+      "output_sha256": {
+        "grayscale": "2a330a6551a337904ac579f95937dd08b9c861dbeb6f8ca3ca32c2707997e1ee",
+        "color": "4bc4fb8bd10f2c2896c36f144c17f5bc92b87e102d8216c15dcf5e4d0909f59b",
+        "mask": "e564611f2a68aeff93c76f8d4999d6a4b45b59bc3ea4c266926d43b8dcf2a523",
+        "metadata": "61ca5b1d24ee0a7eef867497aa620c39643fb2daf098667a4da9719b02427544"
+      },
+      "foreground_pixels": 31635,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 31635,
+          "bbox_xyxy_exclusive": [
+            685,
+            374,
+            846,
+            639
+          ]
+        }
+      ]
+    },
+    {
+      "source": "TOP/Top07.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "68f142cd1783feada0509da5bab9b38162dca7b7518c8027f28afd10aa83d284",
+      "output_sha256": {
+        "grayscale": "76c841cf38361e7a787f2f459ce2a058ec8b97440f84d15d3e2b60fc2e46572f",
+        "color": "55cb7174a43c9f5bbc25fe9ecef0b9ab3b1ff50c47dadd8ed15d879c5e48ec73",
+        "mask": "83b0570c8126ef46dbe9b56a9ff9a6b2ef621f9dbd524d49fd9f92bf1369fa32",
+        "metadata": "679833f183455b904e7c49c6ba59d8d75c4b3625cfa066c2084118eddcf0da50"
+      },
+      "foreground_pixels": 31664,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 31664,
+          "bbox_xyxy_exclusive": [
+            688,
+            374,
+            840,
+            640
+          ]
+        }
+      ]
+    },
+    {
+      "source": "TOP/Top08.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "8b271a80a43b4b66ce389a73b9faea2b386bcbbe27d7de7736a522714339b28b",
+      "output_sha256": {
+        "grayscale": "06bfc709a3755ed635a5e006416f68127f9da5d242afc8ac682afe238a882e5b",
+        "color": "b169bcfb8d9dc2e19a9bb2f87c470b59beb91c19279c946f4fd93a2444997c2a",
+        "mask": "b0fc5c62ca59467e1bb4a3c689c00eb3cc78e517bbd094413230dba3bfe8e3bb",
+        "metadata": "12dfb8f026dafca58574606b9a35d8d3e5434e5eba3921b3c6ee4ef314793867"
+      },
+      "foreground_pixels": 33029,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 33029,
+          "bbox_xyxy_exclusive": [
+            683,
+            373,
+            848,
+            639
+          ]
+        }
+      ]
+    },
+    {
+      "source": "TOP/Top09.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "1698b412d0a1a889fa59ff30e013616639760dd6828980014f32ebf7e4a6f5dd",
+      "output_sha256": {
+        "grayscale": "79afaa6b88b281fc758aa5bda435c60e3d35ce42dfb50e96c9bfc212cde9b03e",
+        "color": "0d0ec751809f59cfd05a518602d9a24ff434bee8734b30ef394db1090f98a454",
+        "mask": "9979960bc61e21f409d636a606518b9266f182c2390a50ca0caf627b6fabccd4",
+        "metadata": "1388d8c05ab1aec9b3bd477e79becdc987a636d218596112db854878e9ee94b0"
+      },
+      "foreground_pixels": 32829,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 32829,
+          "bbox_xyxy_exclusive": [
+            685,
+            374,
+            849,
+            638
+          ]
+        }
+      ]
+    },
+    {
+      "source": "TOP/Top10.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "a05a5a5e9561698b1fb8ca1fe45f435f323a780b2b87be4b825f86749d58e4b1",
+      "output_sha256": {
+        "grayscale": "91f38122b359a1230e481440a4d9e3e08cdb01d0b373d176d4890c58e1f19d4d",
+        "color": "3a69e1cc58bd7eee8934ef61fda22ed5cdac3f17caa4dc871280f56d868a024b",
+        "mask": "fe1f2d11926651a7a3041db1ac4e64bb2a6c70d30c1ae5316244e1b4b9d99f37",
+        "metadata": "8e8cb01f997cb7e91624723cf30c7fc8d762ebbefb426b2a282a0f4ca6db7d68"
+      },
+      "foreground_pixels": 32798,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 32798,
+          "bbox_xyxy_exclusive": [
+            686,
+            374,
+            850,
+            640
+          ]
+        }
+      ]
+    },
+    {
+      "source": "TOP/Top11.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "182828442449a13a7b551d3ea2a6a104ccce452ca46671f730bbaa5448b66f78",
+      "output_sha256": {
+        "grayscale": "4358356f5b6182604609b2d067f41f452e0e18ed079992675b77fe52ba64555a",
+        "color": "19f9d664de575de09c8ffb5ec3ae7ce457c3f143a73ae77079f0433b1c552201",
+        "mask": "ca78bb3958e58c6afe721842039ede6ac936d80ef88b491a06d1af246d7c075a",
+        "metadata": "e61254a6cf1a748519c2eb853514fe4f6bf119632c7a2d377f72fdcc35619fcc"
+      },
+      "foreground_pixels": 32901,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 32901,
+          "bbox_xyxy_exclusive": [
+            688,
+            374,
+            852,
+            640
+          ]
+        }
+      ]
+    },
+    {
+      "source": "TOP/Top12.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "e7accae4f7bf7efbbb3fc12c3f562559c9e86db60a825323d26bddfbadec76f1",
+      "output_sha256": {
+        "grayscale": "337db330414c1520485a03612a23467f001ca13bc16ff88813fba7ef795dd99d",
+        "color": "e9122da858113a8884d33ba6255a93f69d6726952ff626568c41d399f3037925",
+        "mask": "ba118563e6a85790bfec424ddb3c65da21648cba6c1fe929e6f56c954e0d3729",
+        "metadata": "5bc457efd1beedbb0e181dd9091a8a319ec0016c2a506e837e516cbe59de6d81"
+      },
+      "foreground_pixels": 32703,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 32703,
+          "bbox_xyxy_exclusive": [
+            690,
+            374,
+            853,
+            640
+          ]
+        }
+      ]
+    },
+    {
+      "source": "TOP/Top13.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "5fef9eb707cc4f7fbcb5f7fd87f92c4696d115afefac32b527c5093cee8d8798",
+      "output_sha256": {
+        "grayscale": "b8dbd67e00b8ad6f1a801c2dea15d76deaee289f77b9154048073f259e4111ed",
+        "color": "ace87d79725b37c8df1c918e9272ae13455cf68442d09f86e5ae073e68d95e95",
+        "mask": "4c5bdc3cf7783d09eed0ea434dc3a7b35eb8c042c8605facbf4bee616d59fba0",
+        "metadata": "e3d65010d1623b5cd0e0db4f77a1dc90545a1d8a447358315b24be8ff839cdc7"
+      },
+      "foreground_pixels": 32682,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 32682,
+          "bbox_xyxy_exclusive": [
+            691,
+            374,
+            854,
+            640
+          ]
+        }
+      ]
+    },
+    {
+      "source": "TOP/Top14.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "eb65b1ab4be46f5bd738389c05fbcda1ecace69fd094d204b5dcc1f53fa21923",
+      "output_sha256": {
+        "grayscale": "0a2d236b802977483c964e938fa63e8f7dc5825d06c059a8978399d68731e3b4",
+        "color": "7ade3fee3750c188822a62528146af378c3fbca771200096a91e302e25b91fca",
+        "mask": "2de78cb8eee8ebca3f5f618f447c3ec2e45de9b4813d013a524ad25f18dac456",
+        "metadata": "de1938142175ef82ea493631047fcfb737f3cbaa7f3761b846a23e525de85abb"
+      },
+      "foreground_pixels": 32769,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 32769,
+          "bbox_xyxy_exclusive": [
+            692,
+            374,
+            856,
+            640
+          ]
+        }
+      ]
+    },
+    {
+      "source": "TOP/Top15.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "c15a6ca044b4575cb7a102c6bb983e17c86eadde27de3bc5e9ba8913b607db20",
+      "output_sha256": {
+        "grayscale": "9e22ff609ff31c2a0eac57984349b0fc581177565596bf8b6a464cd88f5aa721",
+        "color": "bce808387e5d7f6e2daeac9125c1fd12cde6752db9c9e2b3017d3f695461290b",
+        "mask": "47df056363ba601fd8b53f861498d6c2589737b154da374dc8fc8b83231dc0a3",
+        "metadata": "f04d9c2a2f2d051abc161597ebc94fd8124dfa3f92e1687134975c329e1ca550"
+      },
+      "foreground_pixels": 32712,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 32712,
+          "bbox_xyxy_exclusive": [
+            694,
+            374,
+            858,
+            640
+          ]
+        }
+      ]
+    },
+    {
+      "source": "TOP/Top16.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "1ca2fc90fd16f27cd445f6c6332f03a73afbf6dfc3e09e468db13e2171767479",
+      "output_sha256": {
+        "grayscale": "45f36167947e666fd1435babdd5f7b28016c9782fad8998d9f5d025220daa0a6",
+        "color": "441e60ee507df840b6ae1ca8c8a46aaca0e4ea52cf76be4fca28446138d4e3bb",
+        "mask": "6fdbf1abf030fc4b796f14fa64f3d3f76ff3668b481f058ae6de541b9e40ba2b",
+        "metadata": "d00387c163de4105bf01c53e571769831e7e19713ad41efdc72bbb0025479e84"
+      },
+      "foreground_pixels": 32638,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 32638,
+          "bbox_xyxy_exclusive": [
+            695,
+            374,
+            859,
+            640
+          ]
+        }
+      ]
+    },
+    {
+      "source": "TOP/Top17.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "2eda7b10f34efa4286864e5c91070cc490d8aa189d879b56cff2c804ad25cda1",
+      "output_sha256": {
+        "grayscale": "641eaab52938dfa38738ca7a597246a581114b2568193dddbce4aa4d3650553b",
+        "color": "e678d45b9e59e96e1314023ef38072f0860b43a7c1cf8c4038ba4d1831b28523",
+        "mask": "58cd2da0a707e214bd7e72275ea9692b9163347c74eab748216ca2ea8d5269cf",
+        "metadata": "307504f182140bd2017ce6fa3a739a30f07c5d304cc9e0b16bd575d0042b499e"
+      },
+      "foreground_pixels": 31022,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 31022,
+          "bbox_xyxy_exclusive": [
+            703,
+            374,
+            854,
+            640
+          ]
+        }
+      ]
+    },
+    {
+      "source": "TOP/Top18.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "b88203d1f66dcd94d30ef7d960e047a39b290500505c04bf8e2a4015c30b4029",
+      "output_sha256": {
+        "grayscale": "55d95fd11bdc20e8be72e51581e284e07f0b7c1c4a3a2286901e59c012c5724f",
+        "color": "0214b4438c6bf9e249f6d9c89b3d3b49ba3f06511a330db2fc7f7f4f0e1ba567",
+        "mask": "cc8d93218b9519c8797d47ad1666f71e92cc455fc7b410df2e040e06f42fe62c",
+        "metadata": "b948b3126d7dd8a56563ed01f88647516c574190853669a714d48de2d7d6e718"
+      },
+      "foreground_pixels": 31614,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 31614,
+          "bbox_xyxy_exclusive": [
+            699,
+            374,
+            859,
+            640
+          ]
+        }
+      ]
+    },
+    {
+      "source": "TOP/Top19.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "913f00b235f709d1f8c7bbebd3f83fe7df0d562592623711e0fcd2479458a049",
+      "output_sha256": {
+        "grayscale": "d58e3ec9b64c265bc2c2dc28307bfdb2f124fe6c91a3bb8747841ddfcde1779e",
+        "color": "16aaaeb77dda6eccb68924b3b0fbe9308a14739fd311576bf50bd88527af04b1",
+        "mask": "b9580fcfb91b347e66e32dfb8baca2684d860e0b6e4b01e3ae10dd1c014908c4",
+        "metadata": "19a1b88b00c3d26180eba62a40d50e481406846238180c06281119bebb877461"
+      },
+      "foreground_pixels": 31949,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 31949,
+          "bbox_xyxy_exclusive": [
+            699,
+            374,
+            862,
+            641
+          ]
+        }
+      ]
+    },
+    {
+      "source": "TOP/Top20.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "27529e18c8cf724ff4b652e73ab489e0eca8f6a763ec559a6004ee9463b6b15b",
+      "output_sha256": {
+        "grayscale": "68e1d3e15dab19a5db435db8247f2befe6f99098e56aa06e015633f3ed8bc5c9",
+        "color": "17fd1a5512073e125d59a16527dc97b089b9f40f21605d857f783fbf47a7260a",
+        "mask": "40e48523cbbe2441e63346f1fe1dfe9857adcc41ac17b0b95f86bd95af7857bf",
+        "metadata": "05e02f3ccafbb1309fbd31c0263d2d597761daaa9306e81b043ed5732e5ab5d6"
+      },
+      "foreground_pixels": 32917,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 32917,
+          "bbox_xyxy_exclusive": [
+            699,
+            373,
+            861,
+            645
+          ]
+        }
+      ]
+    },
+    {
+      "source": "TOP/Top21.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "b855a513cdbfbfd1cb5e813e71887af7204bbd519f462dc28647ac8401c8ce74",
+      "output_sha256": {
+        "grayscale": "33d2540ad6b33247855123df1fca1f1127e979cd803779ac8dd68873cb226279",
+        "color": "ad3439303bf8aca8d243d750141c94d8bc8fc341c87169435b1283344f3b04bd",
+        "mask": "fb7fe0860f261c5be7c3fd865f74dd5d041f6858ff050f4c6b789a52f2247ae5",
+        "metadata": "232636a660a63b732d8c9961052a01d9474e41ad7b60ab60d4eacb38253a7cd1"
+      },
+      "foreground_pixels": 40092,
+      "mask_component_count": 5,
+      "components": [
+        {
+          "area": 19331,
+          "bbox_xyxy_exclusive": [
+            673,
+            304,
+            876,
+            426
+          ]
+        },
+        {
+          "area": 92,
+          "bbox_xyxy_exclusive": [
+            680,
+            425,
+            685,
+            454
+          ]
+        },
+        {
+          "area": 20404,
+          "bbox_xyxy_exclusive": [
+            668,
+            430,
+            880,
+            705
+          ]
+        },
+        {
+          "area": 4,
+          "bbox_xyxy_exclusive": [
+            680,
+            530,
+            681,
+            534
+          ]
+        },
+        {
+          "area": 261,
+          "bbox_xyxy_exclusive": [
+            678,
+            535,
+            684,
+            596
+          ]
+        }
+      ]
+    },
+    {
+      "source": "TOP/Top22.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "c3358b12cbc4243e33131bcff1312c20456acbdf675e5618d319bd029f16551d",
+      "output_sha256": {
+        "grayscale": "4833b35a10ba4f4d50d097b2d52e4a3b1ccb0981738fda098e7b32bf3edd2c05",
+        "color": "2878c4a613b8b8e155b5e1464a20782966c578042c483c0bb5da666947a0dfe9",
+        "mask": "9f0365c1694940761f5c4df235dbc5062f3d9ffdca8d96b84869298e3382abc5",
+        "metadata": "19e097e67930c4ad2fe8ba36baf91b4a771310dc543051cf07501cf411897f88"
+      },
+      "foreground_pixels": 32797,
+      "mask_component_count": 3,
+      "components": [
+        {
+          "area": 15876,
+          "bbox_xyxy_exclusive": [
+            664,
+            282,
+            868,
+            385
+          ]
+        },
+        {
+          "area": 52,
+          "bbox_xyxy_exclusive": [
+            671,
+            381,
+            675,
+            402
+          ]
+        },
+        {
+          "area": 16869,
+          "bbox_xyxy_exclusive": [
+            664,
+            619,
+            869,
+            728
+          ]
+        }
+      ]
+    },
+    {
+      "source": "TOP/Top23.tif",
+      "passed": true,
+      "checks": {
+        "original_audit_dimensions_and_byte_count_match": true,
+        "all_output_dimensions_match_source": true,
+        "binary_nonempty_mask": true,
+        "grayscale_pixels_reproduce_exactly": true,
+        "color_pixels_reproduce_exactly": true,
+        "mask_pixels_reproduce_exactly": true,
+        "white_background": true,
+        "metadata_matches_manifest_and_recomputed_values": true,
+        "black_canvas_preserves_one_connected_object": true,
+        "gray_canvas_has_no_footer_annotation_components": true,
+        "left_viewer_axis_and_top_left_labels_excluded": true,
+        "lower_right_locator_excluded": true
+      },
+      "source_sha256": "65190ae9ac46e050fa2c33882e7938666d9ee265f70a8442c6ce8bcd3b386fc3",
+      "output_sha256": {
+        "grayscale": "4126428abaab46d057059caf86dd273b9d0d49024827dbbde3babb816e4f702f",
+        "color": "6a0fa1297954fdc86c27a9552d9e283bbf1964f827a895f7ebb35cf4c1c061bb",
+        "mask": "73fcf95701f6762e8dfe5b662354dca4f8acd0ff43254c24818032ac9bd765b8",
+        "metadata": "3b40c616b14d2b5d0bf73359761ba97195c5b6c794e5967c7b3415f16dd3c932"
+      },
+      "foreground_pixels": 42665,
+      "mask_component_count": 1,
+      "components": [
+        {
+          "area": 42665,
+          "bbox_xyxy_exclusive": [
+            661,
+            377,
+            859,
+            636
+          ]
+        }
+      ]
+    }
+  ]
+}

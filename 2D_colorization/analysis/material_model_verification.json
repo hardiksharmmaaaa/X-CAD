@@ -1,0 +1,35 @@
+{
+  "verified_utc": "2026-09-15T09:09:11.039044+00:00",
+  "status": "training_and_inference_code_verified; material_dataset_not_ready",
+  "architecture": "compact U-Net from random initialization",
+  "tests": {
+    "command": "qwen_VL/python.exe -m unittest test_material_segmentation -v",
+    "passed": 9,
+    "data": "temporary artificial images and reviewed-by-construction class masks; checkpoints removed"
+  },
+  "gpu_smoke": {
+    "device": "NVIDIA GeForce RTX 4090",
+    "operation": "one forward/backward/Adam update at batch2,RGB256x256,base16",
+    "finite_loss": true,
+    "peak_allocated_MiB": 222.2
+  },
+  "runtime": {
+    "python": "3.9.21",
+    "torch": "2.5.1+cu118",
+    "numpy": "1.26.3",
+    "Pillow": "10.2.0",
+    "interpreter": "C:/Users/Anigma_PC/anaconda3/envs/qwen_VL/python.exe"
+  },
+  "annotation_template_rows": 52,
+  "annotation_template_training_validation": "expected rejection: required mask and split fields empty",
+  "real_material_training_completed": false,
+  "real_material_accuracy_measured": false,
+  "vlm_integrated": false,
+  "files": {
+    "material_segmentation.py": "526ed8e9024f1a6c85b274a1dfbbb5e75a46d6c95e55df24a2000394c89c7998",
+    "test_material_segmentation.py": "3bf2d070ef6aa61b44eb9e6ec8c612bd57dc645294aa10f4d77475cb5950388c",
+    "docs/Deep_Learning_Colorization_Guide.md": "6a30a3081d0da57963f981d184b197e82dbee1f74d7d1beab3d8174234b19a89",
+    "material_dataset/manifest_template.csv": "ddefbb8f5efc2e88a10a5be1b009147f2e182af6b729e0b639f18ecf87f2084b",
+    "requirements-material.txt": "4821bd8b2b781432808cee888c835f9a69e33cb755a49a20b17cb845770a6df8"
+  }
+}

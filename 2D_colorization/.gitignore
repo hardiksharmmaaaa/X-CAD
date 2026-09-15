@@ -1,14 +1,8 @@
 .project_deps/
-.local_deps/
 .mplconfig/
-.jupyter_runtime/
-.ipython/
 __pycache__/
-.ipynb_checkpoints/
 *.whl
 outputs/
 Data/
-projection_runs/
-synthetic_phantom.tif
 .venv/
 venv/

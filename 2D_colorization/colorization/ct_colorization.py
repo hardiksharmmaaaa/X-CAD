@@ -1,20 +1,17 @@
 """Inspect scalar TIFF volumes, project them, and export reproducible false color.
 
 Colors use an attenuation-weighted CT-value proxy, NOT material identification.
-Run: python data_projection_colorization.py
+Run: python run.py project --data Data/CT_input
 """
 from __future__ import annotations
 
 import argparse
 from datetime import datetime, timezone
 import json
-import os
 from pathlib import Path
 import sys
 
-ROOT = Path(__file__).resolve().parent
-sys.path.insert(0, str(ROOT / '.project_deps'))
-os.environ.setdefault('MPLCONFIGDIR', str(ROOT / '.mplconfig'))
+from . import PROJECT_ROOT as ROOT
 import numpy as np
 from PIL import Image
 import matplotlib
@@ -22,7 +19,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import tifffile
 
-from ct_tiff_projections import load_volume, to_attenuation, project, save_projection
+from .ct_projection import load_volume, to_attenuation, project, save_projection
 
 VIEWS = [(0, 0, 0), (0, 30, 0), (0, 60, 0), (0, 90, 0), (0, 120, 0), (20, 45, 15)]
 PROXY_ANCHORS = [0.1, 0.5, 1.5]
@@ -116,7 +113,7 @@ def overview(output, records):
     plt.close(fig)
 
 
-def run(data_dir=ROOT / 'Data', output=None, threshold=0.1, scale=None,
+def run(data_dir=ROOT / 'Data' / 'CT_input', output=None, threshold=0.1, scale=None,
         spacing=None, views=VIEWS, anchors=PROXY_ANCHORS):
     if not np.isfinite(threshold) or threshold < 0:
         raise ValueError('Threshold must be finite and nonnegative.')
@@ -211,15 +208,20 @@ def run(data_dir=ROOT / 'Data', output=None, threshold=0.1, scale=None,
     return output
 
 
-if __name__ == '__main__':
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--data', type=Path, default=ROOT / 'Data')
+def main(argv=None):
+    parser = argparse.ArgumentParser(prog='run.py project', description=__doc__)
+    parser.add_argument('--data', type=Path, required=True, help='Folder containing only scalar 3D CT TIFFs')
     parser.add_argument('--output', type=Path)
     parser.add_argument('--threshold', type=float, default=0.1)
     parser.add_argument('--scale', type=float, help='One relative scale shared by all objects/views')
     parser.add_argument('--spacing', type=float, nargs=3, metavar=('DZ', 'DY', 'DX'))
     parser.add_argument('--views', nargs='+', help='XYZ triples, for example 0,0,0 0,45,0')
     parser.add_argument('--proxy-anchors', type=float, nargs=3, default=PROXY_ANCHORS)
-    args = parser.parse_args()
-    run(args.data, args.output, args.threshold, args.scale, args.spacing,
-        [v.split(',') for v in args.views] if args.views else VIEWS, args.proxy_anchors)
+    args = parser.parse_args(argv)
+    try:
+        run(args.data, args.output, args.threshold, args.scale, args.spacing,
+            [v.split(',') for v in args.views] if args.views else VIEWS, args.proxy_anchors)
+    except (ValueError, OSError, MemoryError) as exc:
+        print(f'Error: {exc}', file=sys.stderr)
+        return 2
+    return 0
