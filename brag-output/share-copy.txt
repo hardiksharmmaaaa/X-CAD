@@ -1,0 +1,1 @@
+Introducing 2D_Colorization: our first step toward synthetic training data for airport-security research. From CT volumes to multi-view projections and a false-color baseline, with a U-Net workflow ready for original training scans and held-out evaluation.

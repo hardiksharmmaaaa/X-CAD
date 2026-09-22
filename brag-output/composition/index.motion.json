@@ -1,0 +1,1 @@
+{"duration": 60, "assertions": [{"kind": "appearsBy", "selector": "#s0 h1", "bySec": 1}, {"kind": "keepsMoving", "withinSelector": "#root", "maxStaticSec": 3}]}
