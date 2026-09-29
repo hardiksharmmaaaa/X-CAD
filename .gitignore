@@ -7,3 +7,22 @@ project4_pseudo_colorization/data/raw/**
 project4_pseudo_colorization/data/interim/**
 project4_pseudo_colorization/data/processed/**
 project4_pseudo_colorization/artifacts/**
+
+# Local datasets, trained checkpoints, runtime state and generated test images.
+archive/
+.project_deps/
+.mplconfig/
+.publish-*/
+**/node_modules/
+**/.npm-cache/
+**/pydeps/
+*.vol
+*.vgl
+*.pt
+*.pth
+Colorization_newdata_exp/knife-xray/
+Colorization_newdata_exp/outputs/
+Colorization_newdata_exp/temp/
+Colorization_newdata_exp/analysis/pocketknife_test_*/
+2D_colorization/STCray_data/
+pocketknife-images/

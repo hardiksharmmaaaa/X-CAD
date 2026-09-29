@@ -1,0 +1,2 @@
+# Shared learned-colorization dependencies.
+-r ../2D_colorization/requirements-ml.txt

@@ -1,0 +1,17 @@
+{
+  "epochs_completed": 150,
+  "best_epoch": 144,
+  "best_validation_ab_mae": 0.01828620288197013,
+  "recorded_epoch_seconds_including_validation": 133.17922879976686,
+  "test": {
+    "images": 8,
+    "ab_mae": 0.023401832110486645,
+    "grayscale_baseline_ab_mae": 0.06863943324438672,
+    "improvement_over_grayscale": 0.045237601133900074,
+    "mean_chroma_distance_lab": 4.721763737761379,
+    "rgb_mae": 0.01691606623065327,
+    "mean_image_rgb_psnr_db": 29.081253532063197
+  },
+  "relative_chroma_error_reduction_vs_grayscale": 0.659061402398738,
+  "interpretation": "Same physical knife and baggage scene. Heuristically grouped held-out views, not unseen-object or independent-session performance. Scores include image background and measure scanner-color reconstruction, not material or CT color accuracy."
+}
