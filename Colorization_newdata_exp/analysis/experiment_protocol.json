@@ -1,0 +1,145 @@
+{
+  "claim": "Held-out views of the same physical knife and baggage scene; NOT unseen-object or independent-session generalization.",
+  "grouping": "Chronological short view bursts, with visually similar repeated poses merged (4/8,14/50,24/51,31/32,33/34,39-41,45/46,47-49). Group identities are heuristic, not verified independent acquisitions.",
+  "assignment": "Whole groups, deterministic seed 42; 36 train / 8 validation / 8 test; frozen before training.",
+  "counts": {
+    "knife_xray": {
+      "train": 36,
+      "test": 8,
+      "val": 8
+    }
+  },
+  "groups": {
+    "0": {
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "split": "train"
+    },
+    "1": {
+      "indices": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "split": "train"
+    },
+    "2": {
+      "indices": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "split": "test"
+    },
+    "3": {
+      "indices": [
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        50,
+        51
+      ],
+      "split": "train"
+    },
+    "4": {
+      "indices": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "split": "train"
+    },
+    "5": {
+      "indices": [
+        25,
+        26,
+        27
+      ],
+      "split": "val"
+    },
+    "6": {
+      "indices": [
+        28,
+        29,
+        30
+      ],
+      "split": "train"
+    },
+    "7": {
+      "indices": [
+        31,
+        32,
+        33,
+        34
+      ],
+      "split": "test"
+    },
+    "8": {
+      "indices": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "split": "train"
+    },
+    "9": {
+      "indices": [
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "split": "val"
+    },
+    "10": {
+      "indices": [
+        44,
+        45,
+        46
+      ],
+      "split": "train"
+    },
+    "11": {
+      "indices": [
+        47,
+        48,
+        49
+      ],
+      "split": "train"
+    }
+  },
+  "initialization": "Random weights; no pretrained checkpoint; original ColorUNet architecture unchanged.",
+  "training_plan": {
+    "epochs": 150,
+    "size": 256,
+    "base_channels": 32,
+    "batch_size": 8,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "seed": 42,
+    "augmentation": "joint horizontal/vertical flips",
+    "selection": "lowest validation normalized ab MAE",
+    "test_policy": "Evaluate best.pt once after the planned training run; do not choose settings from test results."
+  },
+  "limitations": [
+    "One knife and one baggage scene across all splits.",
+    "52 unique files are not 52 independent objects.",
+    "Related appearance may remain across heuristic view groups.",
+    "No paired CT projection ground truth; reconstruction accuracy does not establish CT color accuracy."
+  ]
+}

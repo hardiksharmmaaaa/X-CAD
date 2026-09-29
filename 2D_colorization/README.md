@@ -2,6 +2,8 @@
 
 **Run everything through `run.py`.** Start by choosing the task below.
 
+This is the sole shared implementation inside `X-CAD/`. The sibling `Colorization_newdata_exp/` contains the knife experiment and imports this package. Its trained knife checkpoint is available locally; STCray checkpoint/data locations in older reports refer to separately stored files.
+
 ## Which command do I use?
 
 | Task | Command |
@@ -12,8 +14,18 @@
 | Check material training labels | `run.py validate --manifest "material_dataset/manifest.csv" --require-training` |
 | Train the deep-learning model | `run.py train --manifest ... --output ...` |
 | Predict region colors with a trained model | `run.py predict --checkpoint ... --input ... --output ...` |
+| Prepare STCray/PIDray color targets | `run.py prepare-colors --source ... --groups ... --output ...` |
+| Learn colors automatically from RGB scans | `run.py train-colors --manifest ... --output ...` |
+| Apply learned colors to grayscale images | `run.py predict-colors --checkpoint ... --style stcray --input ... --output ...` |
+| Evaluate learned color reconstruction | `run.py evaluate-colors --manifest ... --checkpoint ... --output ...` |
 
-The last three commands need the PyTorch interpreter shown below. Run `python run.py --help` to list tasks, or add `--help` after a task to see its options.
+Material learning and learned-color commands need the PyTorch interpreter shown below. Run `python run.py --help` to list tasks, or add `--help` after a task to see its options.
+
+## Learn the color scheme automatically
+
+The new learned-color workflow trains a U-Net directly from original colored STCray/PIDray images. It generates brightness/color training pairs automatically and predicts continuous colors without material masks or a fixed palette. A dataset-style input supports both color conventions. Training, resume, prediction, and held-out evaluation are implemented; real training requires the original datasets. No pretrained colorization checkpoint is supplied.
+
+Read the complete [Learned Colorization Guide](docs/Learned_Colorization_Guide.md) for data access, grouping, architecture, commands, evaluation, and transfer to CT projections. The original `train` / `predict` commands below remain the material-segmentation workflow.
 
 ## Folder map
 
@@ -29,9 +41,12 @@ The last three commands need the PyTorch interpreter shown below. Run `python ru
     ct_projection.py        Reads 3D TIFFs and computes grayscale projections
     ct_colorization.py      Batches CT views and applies false color
     materials.py            U-Net model, dataset checks, training and prediction
+    color_data.py           RGB target indexing, Lab conversion and paired loading
+    learned_colors.py       Learned color U-Net, training, resume and evaluation
     __init__.py             Shared project paths and local TIFF-reader setup
   Data/                     Original input images and volumes
   material_dataset/         Material annotation CSV and instructions
+  color_dataset/            Original RGB scan index and grouping instructions
   outputs/                  Generated images and trained model runs
   docs/                     Detailed guides and Word manual
   tests/                    Automated checks
@@ -44,7 +59,7 @@ The last three commands need the PyTorch interpreter shown below. Run `python ru
 Open PowerShell and run:
 
 ```powershell
-Set-Location "C:\Users\Hardik Sharma\Desktop\2D_Colorization\2D_colorization"
+Set-Location "D:\2D_Colorization\X-CAD\2D_colorization"
 python run.py colorize
 ```
 
@@ -87,10 +102,10 @@ Always select a CT-only folder. The screenshot TIFFs in `Images-spanner` cannot 
 
 The existing environments already run the workflows. On another computer, install `requirements.txt` for images/CT or `requirements-ml.txt` for deep learning in the intended Python environment.
 
-After cloning the `2d-color` branch of `X-CAD`, enter its `2D_colorization` folder and install the dependencies:
+From the `X-CAD` repository root, enter its `2D_colorization` folder and install the dependencies:
 
 ```powershell
-cd X-CAD/2D_colorization
+cd 2D_colorization
 python -m pip install -r requirements.txt
 # Also install these when using material training or prediction:
 python -m pip install -r requirements-ml.txt
@@ -112,4 +127,4 @@ The first command skips ML tests if PyTorch is unavailable; the second runs them
 - [Spanner data analysis](analysis/spanner/DATA_ANALYSIS.md)
 - [Saved verification reports](analysis/README.md)
 
-Duplicate notebooks, unused dependency copies and development-only files were removed from the active project. A recovery copy is saved locally in the original workspace's `archive/before_cleanup_*.zip`; it is not included in the repository. Other projects in `X-CAD` have their own instructions.
+The project and experiment now share one implementation. Historical recovery files are stored in `../archive/`, and consolidation records are in `../audit/`. The demo is stored once in `../brag-output/`.
