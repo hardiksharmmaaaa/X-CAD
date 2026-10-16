@@ -1,0 +1,115 @@
+# Project 4 — single source of truth for every phase.
+# Paths under `paths` may be absolute or relative to DL_Proj/.
+project:
+  name: project4_local
+  seed: 42
+  device: cuda            # cuda | cpu
+
+paths:
+  # --- local substitute domains (documented in docs/13_IMPLEMENTATION_PLAN.md) ---
+  source_volumes:         # 3-D CT volumes -> grayscale projections
+    - D:/2D_Colorization/X-CAD/2D_colorization/Data/Threats_Volumes_1
+    - D:/2D_Colorization/X-CAD/2D_colorization/Data/Threats_Volumes
+    - D:/2D_Colorization/X-CAD/CT_Volumes/pocketknife-images/PocketKnife2.vol
+  target_xray:            # real scanner pseudo-colour X-ray instances
+    - D:/2D_Colorization/X-CAD/Colorization_newdata_exp/knife-xray
+    - D:/2D_Colorization/X-CAD/UNET_exp/wrench_Xray/wrench
+  target_masks:
+    - D:/2D_Colorization/X-CAD/threat_colorization/masks
+    - D:/2D_Colorization/X-CAD/UNET_exp/data/masks/wrench
+  # --- swap-in slots for the assignment datasets when available ---
+  stcray_root: 2D_colorization/STCray_data
+  pidray_root: data/PIDray
+  work: work
+
+source:
+  views: 24
+  method: line_integral
+  intensity_kind: arbitrary
+  isotropic_spacing_mm: 2.0
+  mask_rel_eps: 0.10
+  crop_size: 256
+  margin_frac: 0.12
+
+target:
+  crop_size: 256
+  margin_frac: 0.12
+  background_tolerance: 12.0
+  min_area_frac: 0.005
+  use_provided_masks: true
+
+splits:
+  strategy: grouped       # grouped | random
+  ratios: [0.7, 0.15, 0.15]
+  seed: 42
+
+model:
+  name: cut               # cyclegan | cut | sp_cut
+  size: 256
+  input_nc: 1
+  output_nc: 3
+  ngf: 64
+  ndf: 64
+  n_blocks: 9
+  norm: instance
+  use_dropout: false
+  nce_layers: 5
+  nce_dim: 256          # PatchNCE projection dimension
+  nce_hidden: 256       # PatchNCE MLP hidden width
+  nce_patches: 256
+  nce_negatives: 2048   # negatives sampled per layer for the contrastive loss
+  nce_temperature: 0.07
+  gan_mode: lsgan       # lsgan | vanilla | wgan
+  lambda_nce: 1.0
+  lambda_cyc: 10.0
+  lambda_id: 5.0
+  lambda_gan: 1.0
+  lambda_struct: 0.0    # set >0 for sp_cut
+
+train:
+  epochs: 60
+  decay_epoch: 30
+  batch_size: 1
+  lr: 0.0002
+  betas: [0.5, 0.999]
+  amp: true
+  num_workers: 0
+  pool_size: 50
+  sample_every: 5
+  val_every: 5
+  max_steps_per_epoch: 0   # 0 = use the whole dataset
+  max_train_images: 0      # 0 = all
+
+generate:
+  checkpoint: best         # best | last | <explicit path>
+  split: test
+  max_images: 0
+
+compose:
+  mode: scene              # isolated | scene
+  background: procedural   # neutral | procedural
+  count: 0                 # 0 = one output per generated image
+  canvas: 512
+  scale_range: [0.15, 0.35]
+
+detection:
+  classes: [threat]
+  pretrained: true            # COCO backbone; falls back to random weights if offline
+  min_size: 512               # detector input size when building the model
+  size: 512                   # detector input size for training + evaluation
+  images_per_batch: 4
+  epochs: 30
+  lr: 0.005
+  momentum: 0.9
+  weight_decay: 0.0005
+  score_threshold: 0.05
+  iou_thresholds: [0.5, 0.75] # AP50 / AP75
+  synthetic_ratios: [0.0, 0.5]   # D0 real-only, D1 real+50% synthetic
+  max_images: 0
+
+evaluation:
+  fid_feature: inception   # inception | resnet18
+  fid_batch: 32
+  fid_dims: 2048
+  bootstrap: 2000
+  color_bins: 64
