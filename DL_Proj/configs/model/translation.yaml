@@ -1,0 +1,24 @@
+# Translation model defaults (docs/03, docs/04).
+# Model A = CycleGAN, Model B = CUT, SP-CUT = CUT + mask-aware structure loss.
+
+generator: resnet_9
+discriminator: patchgan_70
+input_size: 256          # square-padded crops
+norm: [-1.0, 1.0]
+
+# CycleGAN (Model A)
+cyclegan:
+  lambda_cyc: 10.0
+  lambda_id: 5.0         # 0.5 * lambda_cyc
+
+# CUT (Model B)
+cut:
+  lambda_nce: 1.0
+  nce_layers: 5
+  nce_patches: 256
+  nce_temp: 0.07
+
+# SP-CUT proposed extension:
+#   Sobel gradient matching + low-frequency luminance matching inside support mask.
+sp_cut:
+  increment: null        # decided after one-seed pilots per docs/04

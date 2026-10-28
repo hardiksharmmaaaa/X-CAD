@@ -10,7 +10,8 @@ flowchart LR
     API --> DB[(SQLite jobs and assets)]
     API --> Files[(Local immutable artifacts)]
     DB --> Worker[Single Python worker process]
-    Worker --> Model[Existing ColorUNet / CUDA or CPU]
+    Worker --> Model[RegionUNet / CUDA or CPU]
+    Worker --> SAM[SAM ViT-B box-prompted masks]
     Worker --> CV[OpenCV + NumPy compositor]
     Worker --> Files
     Worker --> DB
@@ -34,15 +35,19 @@ Code ownership:
 
 ## U-Net integration
 
-Default shared package: `../../../2D_colorization/colorization/`. Default checkpoint: `../../outputs/knife_scratch_256_seed42/best.pt`. `load_checkpoint()` checks format and normalization; `infer_image()` keeps the existing input packing, Lab a/b prediction, padding removal and luminance reconstruction. The app uses the checkpoint's size and `knife_xray` style index.
+Default experiment source: `../../../Region_Colorization_exp/`. Default checkpoint: `../../../Region_Colorization_exp/outputs/region_scratch_256_seed42/final.pt`. The adapter loads the checkpoint with `weights_only=True`, checks `region_lab_unet_v1`, strictly restores `RegionUNet`, and calls the experiment's `infer()` helper with the uploaded RGB image and binary threat mask. It preserves the exact region cropping, mask-weighted packing, Lab normalization and brightness reconstruction used by the experiment. Model weights are loaded once per worker.
 
-Uploads are normalized to oriented 8-bit RGB/sRGB. Alpha is retained separately; transparent RGB is composited onto white before inference. The model sees the full image; cropping occurs only when the reviewed foreground is placed. Changing mask, baggage, placement or blend reuses stored colors.
+Uploads are normalized to oriented 8-bit RGB/sRGB. Alpha is retained separately; transparent RGB is composited onto white before inference. The model sees only the masked, tightly cropped threat region. A mask is mandatory and must belong to the same source; empty/full-image masks cannot be colorized. Changing the mask invalidates colors. Changing baggage, placement or blend reuses them.
 
-The checkpoint's one-knife/shared-scene evaluation does not validate unseen-object colors or insertion realism. No training or original experiment files are modified.
+The checkpoint trained on all 52 images of one knife/shared scene, without a held-out split. Uploads run inference only. No training or original experiment files are modified.
+
+`POST /api/segmentations` queues an original-coordinate box and source ID. The same serial worker lazily loads SAM ViT-B, produces a mask proposal, and publishes an immutable mask asset. The user reviews/edits this before colorization. The API validates box bounds and ownership. SAM is an annotation aid, not the colorization model.
+
+`POST /api/colorizations` requires `asset_id` and `mask_id`. Results include the region checkpoint hash, mask hash, model format, training-image count, original-size white-background RGB, transparent RGBA, and masked brightness preview. Renders reject masks whose hash differs from the colorization's mask. Standalone color downloads do not require a baggage source.
 
 ## Insertion implementation
 
-1. Preserve supplied alpha, or propose border-connected background removal. Alternative automatic extraction uses `cv2.grabCut`. Keep manual brush corrections and a full-image reset.
+1. Preserve supplied alpha, or propose border-connected background removal. Alternatives are GrabCut and box-prompted SAM. Keep manual brush corrections and binary mask revisions.
 2. Compute the nonzero mask bounding box after colorization and crop both image and mask identically.
 3. Apply an affine transform to linear-RGB premultiplied color and alpha. Unpremultiply safely after resampling. Feather inward at the boundary, with softness specified in final output pixels.
 4. Composite only the affected baggage region. Quantize placed alpha to the same support exported in `mask.png`, and copy untouched baggage pixels exactly outside it.
@@ -94,7 +99,7 @@ The server validates source roles, mask/color source identity, finite parameter 
 
 `storage/studio.sqlite3` holds immutable asset metadata and queued jobs. `storage/<id>/` holds original bytes, normalized images or derived artifacts. Atomic PNG publication prevents partially written PNGs from being served as completed artifacts. Artifact routes require published asset metadata. The queue is capped at 12 waiting/running tasks; one worker avoids concurrent model copies and expensive parallel render buffers.
 
-On restart, interrupted running jobs become failed with a retry message; queued jobs are retained. The user can resubmit processing. Full cancellation, automatic retries, project restoration, retention cleanup and distributed leases are not implemented. Successful color inference is cached by source ID and checkpoint hash; cross-upload content-addressed caching is a later optimization.
+On restart, interrupted running jobs become failed with a retry message; queued jobs are retained. The user can resubmit processing. Full cancellation, automatic retries, project restoration, retention cleanup and distributed leases are not implemented. Successful color inference is cached by source ID, checkpoint hash and binary mask hash; cross-upload content-addressed caching is a later optimization.
 
 Recipe metadata includes synthetic status, checkpoint hash, source/mask/colorized hashes, geometry, mode, parameters and compositor version. Exact same-runtime blending can be reproduced from bundled arrays. GPU inference across hardware/runtime versions can require tolerance-based comparison.
 

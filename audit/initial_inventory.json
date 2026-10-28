@@ -1,0 +1,1522 @@
+[
+  {
+    "path": "run_training.cmd",
+    "bytes": 1385,
+    "sha256": "6b8a08fee847c0251e7a40c5a988afa92693bb010dbc831b9e389d73333101f5"
+  },
+  {
+    "path": "2D_colorization/run.py",
+    "bytes": 171,
+    "sha256": "91db746035c76028c797e8a53f4eb96abe99bcc29990a22e979cefaff07b82cd",
+    "lines": 5,
+    "definitions": []
+  },
+  {
+    "path": "2D_colorization/analysis/run_threats_colorization.py",
+    "bytes": 2896,
+    "sha256": "35c14abd67fe871c91f032d86387aed237bff7a82691fd5b8e32f1724cb1e4ac",
+    "lines": 57,
+    "definitions": [
+      {
+        "name": "main",
+        "line": 14
+      }
+    ]
+  },
+  {
+    "path": "2D_colorization/analysis/verify_threats_colorization.py",
+    "bytes": 3332,
+    "sha256": "1a8f4d692b3d678f04d149113ddb79527a56773272a843b56505bef6934df103",
+    "lines": 57,
+    "definitions": []
+  },
+  {
+    "path": "2D_colorization/colorization/cli.py",
+    "bytes": 2432,
+    "sha256": "9e27fddae29fa180328049eea4a3656010536a294cd00cea189b8ea467915a63",
+    "lines": 43,
+    "definitions": [
+      {
+        "name": "main",
+        "line": 22
+      }
+    ]
+  },
+  {
+    "path": "2D_colorization/colorization/color_data.py",
+    "bytes": 10893,
+    "sha256": "34e00ceb33e9e56319137150951e2d1d9128255b129836ccc7463fff6a63f671",
+    "lines": 225,
+    "definitions": [
+      {
+        "name": "rgb_to_lab",
+        "line": 22
+      },
+      {
+        "name": "lab_to_rgb",
+        "line": 33
+      },
+      {
+        "name": "read_image",
+        "line": 46
+      },
+      {
+        "name": "pixel_hash",
+        "line": 59
+      },
+      {
+        "name": "image_files",
+        "line": 65
+      },
+      {
+        "name": "audit_records",
+        "line": 75
+      },
+      {
+        "name": "load_manifest",
+        "line": 116
+      },
+      {
+        "name": "prepare",
+        "line": 129
+      },
+      {
+        "name": "pack_image",
+        "line": 190
+      },
+      {
+        "name": "ColorDataset",
+        "line": 206
+      },
+      {
+        "name": "seed_worker",
+        "line": 224
+      }
+    ]
+  },
+  {
+    "path": "2D_colorization/colorization/ct_colorization.py",
+    "bytes": 12536,
+    "sha256": "b3923eecb847e4d900090f0c1d8dd8b4b42b2cc4c45c5618d2dc1825f6450e82",
+    "lines": 227,
+    "definitions": [
+      {
+        "name": "write_json",
+        "line": 29
+      },
+      {
+        "name": "inspect_data",
+        "line": 33
+      },
+      {
+        "name": "colorize",
+        "line": 67
+      },
+      {
+        "name": "overview",
+        "line": 96
+      },
+      {
+        "name": "run",
+        "line": 116
+      },
+      {
+        "name": "main",
+        "line": 211
+      }
+    ]
+  },
+  {
+    "path": "2D_colorization/colorization/ct_projection.py",
+    "bytes": 23195,
+    "sha256": "732dc8d86a4278adc97e1cadc8b03efa8482151679f91eb339e013ba156c681f",
+    "lines": 393,
+    "definitions": [
+      {
+        "name": "natural_key",
+        "line": 28
+      },
+      {
+        "name": "read_tiff",
+        "line": 33
+      },
+      {
+        "name": "load_volume",
+        "line": 77
+      },
+      {
+        "name": "to_attenuation",
+        "line": 139
+      },
+      {
+        "name": "project",
+        "line": 179
+      },
+      {
+        "name": "bounding_box",
+        "line": 254
+      },
+      {
+        "name": "save_projection",
+        "line": 261
+      },
+      {
+        "name": "parser",
+        "line": 294
+      },
+      {
+        "name": "main",
+        "line": 324
+      }
+    ]
+  },
+  {
+    "path": "2D_colorization/colorization/learned_colors.py",
+    "bytes": 23417,
+    "sha256": "8a2a09bde1cf3e49307f31340b000bd3c886aa60812c9c4218cfd0ee2c47a1fd",
+    "lines": 409,
+    "definitions": [
+      {
+        "name": "ColorUNet",
+        "line": 26
+      },
+      {
+        "name": "masked_l1",
+        "line": 56
+      },
+      {
+        "name": "write_json",
+        "line": 60
+      },
+      {
+        "name": "save_checkpoint",
+        "line": 67
+      },
+      {
+        "name": "load_checkpoint",
+        "line": 73
+      },
+      {
+        "name": "validation",
+        "line": 93
+      },
+      {
+        "name": "train",
+        "line": 109
+      },
+      {
+        "name": "infer_image",
+        "line": 233
+      },
+      {
+        "name": "predict",
+        "line": 245
+      },
+      {
+        "name": "evaluate",
+        "line": 274
+      },
+      {
+        "name": "finite_positive",
+        "line": 345
+      },
+      {
+        "name": "main",
+        "line": 352
+      }
+    ]
+  },
+  {
+    "path": "2D_colorization/colorization/materials.py",
+    "bytes": 22979,
+    "sha256": "6d1428026ce0fcc8d4e512ed782dce9d7df2b425adc092334f8f123335c9045d",
+    "lines": 429,
+    "definitions": [
+      {
+        "name": "read_rgb",
+        "line": 36
+      },
+      {
+        "name": "read_mask",
+        "line": 43
+      },
+      {
+        "name": "validate_manifest",
+        "line": 55
+      },
+      {
+        "name": "ConvBlock",
+        "line": 102
+      },
+      {
+        "name": "UNet",
+        "line": 116
+      },
+      {
+        "name": "build_model",
+        "line": 139
+      },
+      {
+        "name": "letterbox",
+        "line": 145
+      },
+      {
+        "name": "restore_logits",
+        "line": 164
+      },
+      {
+        "name": "MaterialDataset",
+        "line": 172
+      },
+      {
+        "name": "metrics_from_confusion",
+        "line": 193
+      },
+      {
+        "name": "choose_device",
+        "line": 204
+      },
+      {
+        "name": "prepare_output",
+        "line": 210
+      },
+      {
+        "name": "write_json",
+        "line": 222
+      },
+      {
+        "name": "train",
+        "line": 227
+      },
+      {
+        "name": "predict",
+        "line": 322
+      },
+      {
+        "name": "positive_integer",
+        "line": 387
+      },
+      {
+        "name": "main",
+        "line": 395
+      }
+    ]
+  },
+  {
+    "path": "2D_colorization/colorization/screenshots.py",
+    "bytes": 10831,
+    "sha256": "8bdeee967c6598ada713b6f2da68fc8ad1109208874ebfe58cccfdd34c92cab0",
+    "lines": 209,
+    "definitions": [
+      {
+        "name": "write_json",
+        "line": 22
+      },
+      {
+        "name": "read_render",
+        "line": 26
+      },
+      {
+        "name": "validate_settings",
+        "line": 34
+      },
+      {
+        "name": "colorize_render",
+        "line": 43
+      },
+      {
+        "name": "make_contact_sheet",
+        "line": 107
+      },
+      {
+        "name": "run",
+        "line": 126
+      },
+      {
+        "name": "main",
+        "line": 197
+      }
+    ]
+  },
+  {
+    "path": "2D_colorization/colorization/stcray.py",
+    "bytes": 12109,
+    "sha256": "d0275080d1bc1a97aa0e14f9e87a194116b84155c5dd698cd2969ba964541135",
+    "lines": 249,
+    "definitions": [
+      {
+        "name": "acquisition_group",
+        "line": 18
+      },
+      {
+        "name": "Components",
+        "line": 34
+      },
+      {
+        "name": "inspect_file",
+        "line": 49
+      },
+      {
+        "name": "isolate_and_deduplicate",
+        "line": 66
+      },
+      {
+        "name": "assign_splits",
+        "line": 88
+      },
+      {
+        "name": "write_csv",
+        "line": 116
+      },
+      {
+        "name": "contact_sheet",
+        "line": 123
+      },
+      {
+        "name": "prepare",
+        "line": 136
+      },
+      {
+        "name": "main",
+        "line": 241
+      }
+    ]
+  },
+  {
+    "path": "2D_colorization/colorization/__init__.py",
+    "bytes": 546,
+    "sha256": "d42f3ef74fbdd16435859ffcf628ccbc8e8652c38d4b60dcf238a1e86ebd90b8",
+    "lines": 13,
+    "definitions": []
+  },
+  {
+    "path": "2D_colorization/tests/test_colorize_rendered_views.py",
+    "bytes": 5490,
+    "sha256": "40739803bbd02f8d78d3d5c983df88a66b76d2f6b34c2ecdcf441d4bdd952e56",
+    "lines": 119,
+    "definitions": [
+      {
+        "name": "RenderedViewChecks",
+        "line": 12
+      }
+    ]
+  },
+  {
+    "path": "2D_colorization/tests/test_learned_colors.py",
+    "bytes": 11832,
+    "sha256": "fcd4f9cfd7e2022576729c007b7a9a662ce3a912ab6aa26f24cb0d74f40b8aa0",
+    "lines": 230,
+    "definitions": [
+      {
+        "name": "LearnedColorsChecks",
+        "line": 23
+      }
+    ]
+  },
+  {
+    "path": "2D_colorization/tests/test_material_segmentation.py",
+    "bytes": 9708,
+    "sha256": "cd5ffccb562001582d7f37587485a57731c3049aada0dd9acebbdedccdac17c7",
+    "lines": 197,
+    "definitions": [
+      {
+        "name": "MaterialSegmentationChecks",
+        "line": 23
+      }
+    ]
+  },
+  {
+    "path": "2D_colorization/tests/test_projection_workflow.py",
+    "bytes": 2620,
+    "sha256": "cfe2ea25e96a02716951a79fb3499810022274568346c170c55f4ec477e069a3",
+    "lines": 59,
+    "definitions": [
+      {
+        "name": "ProjectionChecks",
+        "line": 12
+      }
+    ]
+  },
+  {
+    "path": "2D_colorization/tests/test_stcray.py",
+    "bytes": 2472,
+    "sha256": "b03dfe13497fa61edb42e35abff037ce91bb81e0a6ac817664350bfe5a6c297d",
+    "lines": 48,
+    "definitions": [
+      {
+        "name": "STCrayChecks",
+        "line": 7
+      }
+    ]
+  },
+  {
+    "path": "brag-output/build_composition.py",
+    "bytes": 24247,
+    "sha256": "5a1c13fa5acd9d25510693df5d347c47f1c36594bf859e1ab3773db559b1fa78",
+    "lines": 124,
+    "definitions": [
+      {
+        "name": "image",
+        "line": 14
+      },
+      {
+        "name": "text",
+        "line": 17
+      },
+      {
+        "name": "scene",
+        "line": 21
+      }
+    ]
+  },
+  {
+    "path": "brag-output/copy_to_repo.py",
+    "bytes": 952,
+    "sha256": "4c1dccdc383fda64ada0f4f0bf38198d1931ec1d8fcd42753aad7dabc436fd1c",
+    "lines": 22,
+    "definitions": [
+      {
+        "name": "ignore",
+        "line": 9
+      }
+    ]
+  },
+  {
+    "path": "brag-output/finalize.py",
+    "bytes": 2688,
+    "sha256": "f3e4104fd71f5a026a52108c12eb6c08c6285481bc25e14b3c6183e07d84cb7c",
+    "lines": 40,
+    "definitions": [
+      {
+        "name": "run",
+        "line": 9
+      }
+    ]
+  },
+  {
+    "path": "brag-output/hf.ps1",
+    "bytes": 608,
+    "sha256": "362ce2a515951b473bdd984fbd119ea20a6f47e6a5903a6c6f96e1afaf1c5733"
+  },
+  {
+    "path": "brag-output/watch.html",
+    "bytes": 728,
+    "sha256": "db1f8aad9fef855e35f3d395867c5dc4fd268fe155126ef1d79dbad4b9981169"
+  },
+  {
+    "path": "brag-output/composition/index.html",
+    "bytes": 25625,
+    "sha256": "1457446a85af955a2cdc4f896e6ede3ef1f33bddfdbcc1b2ef52acac6eb078b8"
+  },
+  {
+    "path": "brag-output/composition/assets/audio-data.js",
+    "bytes": 524028,
+    "sha256": "c09fa311e0173d0dc4058851fc40ed9cfb1cdf6c5b00c26a2bcbf0e7e26e4034"
+  },
+  {
+    "path": "brag-output/composition/assets/gsap.min.js",
+    "bytes": 72779,
+    "sha256": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280"
+  },
+  {
+    "path": "Colorization_newdata_exp/inspect_knife.py",
+    "bytes": 1476,
+    "sha256": "540b479a3c764aa3c057cf51aabfe320f6cedc560c8ccf3c87136b1a173a7bc2",
+    "lines": 24,
+    "definitions": []
+  },
+  {
+    "path": "Colorization_newdata_exp/prepare_experiment.py",
+    "bytes": 3606,
+    "sha256": "451e7017f836f883bb7cc07cda4de674b6ef7bced4c9fba0525115c33d6b35a6",
+    "lines": 40,
+    "definitions": []
+  },
+  {
+    "path": "Colorization_newdata_exp/run.py",
+    "bytes": 171,
+    "sha256": "91db746035c76028c797e8a53f4eb96abe99bcc29990a22e979cefaff07b82cd",
+    "lines": 5,
+    "definitions": []
+  },
+  {
+    "path": "Colorization_newdata_exp/run_experiment.ps1",
+    "bytes": 1119,
+    "sha256": "c1beb569d1dd7bb17e056ae60ff118cfe46f493172608fdb98ddbf4590f9bf78"
+  },
+  {
+    "path": "Colorization_newdata_exp/summarize_experiment.py",
+    "bytes": 5711,
+    "sha256": "10792c12eddedbaccc12bfabf9bb0114312997580c16a1a97ae80e01a8b511c9",
+    "lines": 65,
+    "definitions": []
+  },
+  {
+    "path": "Colorization_newdata_exp/analysis/analyze_stcray_checkpoint.py",
+    "bytes": 5743,
+    "sha256": "3985bded8239b8c80eff4ef27460248905622d258e6fad6e09d682c44b38d327",
+    "lines": 97,
+    "definitions": []
+  },
+  {
+    "path": "Colorization_newdata_exp/analysis/results.html",
+    "bytes": 3438,
+    "sha256": "91926b1af17a87d485df92891ec798a00eac08f0b00cb9a238125c559e88f57e"
+  },
+  {
+    "path": "Colorization_newdata_exp/colorization/cli.py",
+    "bytes": 2432,
+    "sha256": "9e27fddae29fa180328049eea4a3656010536a294cd00cea189b8ea467915a63",
+    "lines": 43,
+    "definitions": [
+      {
+        "name": "main",
+        "line": 22
+      }
+    ]
+  },
+  {
+    "path": "Colorization_newdata_exp/colorization/color_data.py",
+    "bytes": 10893,
+    "sha256": "34e00ceb33e9e56319137150951e2d1d9128255b129836ccc7463fff6a63f671",
+    "lines": 225,
+    "definitions": [
+      {
+        "name": "rgb_to_lab",
+        "line": 22
+      },
+      {
+        "name": "lab_to_rgb",
+        "line": 33
+      },
+      {
+        "name": "read_image",
+        "line": 46
+      },
+      {
+        "name": "pixel_hash",
+        "line": 59
+      },
+      {
+        "name": "image_files",
+        "line": 65
+      },
+      {
+        "name": "audit_records",
+        "line": 75
+      },
+      {
+        "name": "load_manifest",
+        "line": 116
+      },
+      {
+        "name": "prepare",
+        "line": 129
+      },
+      {
+        "name": "pack_image",
+        "line": 190
+      },
+      {
+        "name": "ColorDataset",
+        "line": 206
+      },
+      {
+        "name": "seed_worker",
+        "line": 224
+      }
+    ]
+  },
+  {
+    "path": "Colorization_newdata_exp/colorization/ct_colorization.py",
+    "bytes": 12536,
+    "sha256": "b3923eecb847e4d900090f0c1d8dd8b4b42b2cc4c45c5618d2dc1825f6450e82",
+    "lines": 227,
+    "definitions": [
+      {
+        "name": "write_json",
+        "line": 29
+      },
+      {
+        "name": "inspect_data",
+        "line": 33
+      },
+      {
+        "name": "colorize",
+        "line": 67
+      },
+      {
+        "name": "overview",
+        "line": 96
+      },
+      {
+        "name": "run",
+        "line": 116
+      },
+      {
+        "name": "main",
+        "line": 211
+      }
+    ]
+  },
+  {
+    "path": "Colorization_newdata_exp/colorization/ct_projection.py",
+    "bytes": 23195,
+    "sha256": "732dc8d86a4278adc97e1cadc8b03efa8482151679f91eb339e013ba156c681f",
+    "lines": 393,
+    "definitions": [
+      {
+        "name": "natural_key",
+        "line": 28
+      },
+      {
+        "name": "read_tiff",
+        "line": 33
+      },
+      {
+        "name": "load_volume",
+        "line": 77
+      },
+      {
+        "name": "to_attenuation",
+        "line": 139
+      },
+      {
+        "name": "project",
+        "line": 179
+      },
+      {
+        "name": "bounding_box",
+        "line": 254
+      },
+      {
+        "name": "save_projection",
+        "line": 261
+      },
+      {
+        "name": "parser",
+        "line": 294
+      },
+      {
+        "name": "main",
+        "line": 324
+      }
+    ]
+  },
+  {
+    "path": "Colorization_newdata_exp/colorization/learned_colors.py",
+    "bytes": 23417,
+    "sha256": "8a2a09bde1cf3e49307f31340b000bd3c886aa60812c9c4218cfd0ee2c47a1fd",
+    "lines": 409,
+    "definitions": [
+      {
+        "name": "ColorUNet",
+        "line": 26
+      },
+      {
+        "name": "masked_l1",
+        "line": 56
+      },
+      {
+        "name": "write_json",
+        "line": 60
+      },
+      {
+        "name": "save_checkpoint",
+        "line": 67
+      },
+      {
+        "name": "load_checkpoint",
+        "line": 73
+      },
+      {
+        "name": "validation",
+        "line": 93
+      },
+      {
+        "name": "train",
+        "line": 109
+      },
+      {
+        "name": "infer_image",
+        "line": 233
+      },
+      {
+        "name": "predict",
+        "line": 245
+      },
+      {
+        "name": "evaluate",
+        "line": 274
+      },
+      {
+        "name": "finite_positive",
+        "line": 345
+      },
+      {
+        "name": "main",
+        "line": 352
+      }
+    ]
+  },
+  {
+    "path": "Colorization_newdata_exp/colorization/materials.py",
+    "bytes": 22979,
+    "sha256": "6d1428026ce0fcc8d4e512ed782dce9d7df2b425adc092334f8f123335c9045d",
+    "lines": 429,
+    "definitions": [
+      {
+        "name": "read_rgb",
+        "line": 36
+      },
+      {
+        "name": "read_mask",
+        "line": 43
+      },
+      {
+        "name": "validate_manifest",
+        "line": 55
+      },
+      {
+        "name": "ConvBlock",
+        "line": 102
+      },
+      {
+        "name": "UNet",
+        "line": 116
+      },
+      {
+        "name": "build_model",
+        "line": 139
+      },
+      {
+        "name": "letterbox",
+        "line": 145
+      },
+      {
+        "name": "restore_logits",
+        "line": 164
+      },
+      {
+        "name": "MaterialDataset",
+        "line": 172
+      },
+      {
+        "name": "metrics_from_confusion",
+        "line": 193
+      },
+      {
+        "name": "choose_device",
+        "line": 204
+      },
+      {
+        "name": "prepare_output",
+        "line": 210
+      },
+      {
+        "name": "write_json",
+        "line": 222
+      },
+      {
+        "name": "train",
+        "line": 227
+      },
+      {
+        "name": "predict",
+        "line": 322
+      },
+      {
+        "name": "positive_integer",
+        "line": 387
+      },
+      {
+        "name": "main",
+        "line": 395
+      }
+    ]
+  },
+  {
+    "path": "Colorization_newdata_exp/colorization/screenshots.py",
+    "bytes": 10831,
+    "sha256": "8bdeee967c6598ada713b6f2da68fc8ad1109208874ebfe58cccfdd34c92cab0",
+    "lines": 209,
+    "definitions": [
+      {
+        "name": "write_json",
+        "line": 22
+      },
+      {
+        "name": "read_render",
+        "line": 26
+      },
+      {
+        "name": "validate_settings",
+        "line": 34
+      },
+      {
+        "name": "colorize_render",
+        "line": 43
+      },
+      {
+        "name": "make_contact_sheet",
+        "line": 107
+      },
+      {
+        "name": "run",
+        "line": 126
+      },
+      {
+        "name": "main",
+        "line": 197
+      }
+    ]
+  },
+  {
+    "path": "Colorization_newdata_exp/colorization/stcray.py",
+    "bytes": 12109,
+    "sha256": "d0275080d1bc1a97aa0e14f9e87a194116b84155c5dd698cd2969ba964541135",
+    "lines": 249,
+    "definitions": [
+      {
+        "name": "acquisition_group",
+        "line": 18
+      },
+      {
+        "name": "Components",
+        "line": 34
+      },
+      {
+        "name": "inspect_file",
+        "line": 49
+      },
+      {
+        "name": "isolate_and_deduplicate",
+        "line": 66
+      },
+      {
+        "name": "assign_splits",
+        "line": 88
+      },
+      {
+        "name": "write_csv",
+        "line": 116
+      },
+      {
+        "name": "contact_sheet",
+        "line": 123
+      },
+      {
+        "name": "prepare",
+        "line": 136
+      },
+      {
+        "name": "main",
+        "line": 241
+      }
+    ]
+  },
+  {
+    "path": "Colorization_newdata_exp/colorization/__init__.py",
+    "bytes": 546,
+    "sha256": "d42f3ef74fbdd16435859ffcf628ccbc8e8652c38d4b60dcf238a1e86ebd90b8",
+    "lines": 13,
+    "definitions": []
+  },
+  {
+    "path": "X-CAD/2D_colorization/run.py",
+    "bytes": 171,
+    "sha256": "91db746035c76028c797e8a53f4eb96abe99bcc29990a22e979cefaff07b82cd",
+    "lines": 5,
+    "definitions": []
+  },
+  {
+    "path": "X-CAD/2D_colorization/analysis/run_threats_colorization.py",
+    "bytes": 2896,
+    "sha256": "35c14abd67fe871c91f032d86387aed237bff7a82691fd5b8e32f1724cb1e4ac",
+    "lines": 57,
+    "definitions": [
+      {
+        "name": "main",
+        "line": 14
+      }
+    ]
+  },
+  {
+    "path": "X-CAD/2D_colorization/analysis/verify_threats_colorization.py",
+    "bytes": 3332,
+    "sha256": "1a8f4d692b3d678f04d149113ddb79527a56773272a843b56505bef6934df103",
+    "lines": 57,
+    "definitions": []
+  },
+  {
+    "path": "X-CAD/2D_colorization/colorization/cli.py",
+    "bytes": 1867,
+    "sha256": "3492c63901f586329b58389bf390a049dd36e40631753f4a6097c6aa7865e81c",
+    "lines": 37,
+    "definitions": [
+      {
+        "name": "main",
+        "line": 16
+      }
+    ]
+  },
+  {
+    "path": "X-CAD/2D_colorization/colorization/ct_colorization.py",
+    "bytes": 12536,
+    "sha256": "b3923eecb847e4d900090f0c1d8dd8b4b42b2cc4c45c5618d2dc1825f6450e82",
+    "lines": 227,
+    "definitions": [
+      {
+        "name": "write_json",
+        "line": 29
+      },
+      {
+        "name": "inspect_data",
+        "line": 33
+      },
+      {
+        "name": "colorize",
+        "line": 67
+      },
+      {
+        "name": "overview",
+        "line": 96
+      },
+      {
+        "name": "run",
+        "line": 116
+      },
+      {
+        "name": "main",
+        "line": 211
+      }
+    ]
+  },
+  {
+    "path": "X-CAD/2D_colorization/colorization/ct_projection.py",
+    "bytes": 23195,
+    "sha256": "732dc8d86a4278adc97e1cadc8b03efa8482151679f91eb339e013ba156c681f",
+    "lines": 393,
+    "definitions": [
+      {
+        "name": "natural_key",
+        "line": 28
+      },
+      {
+        "name": "read_tiff",
+        "line": 33
+      },
+      {
+        "name": "load_volume",
+        "line": 77
+      },
+      {
+        "name": "to_attenuation",
+        "line": 139
+      },
+      {
+        "name": "project",
+        "line": 179
+      },
+      {
+        "name": "bounding_box",
+        "line": 254
+      },
+      {
+        "name": "save_projection",
+        "line": 261
+      },
+      {
+        "name": "parser",
+        "line": 294
+      },
+      {
+        "name": "main",
+        "line": 324
+      }
+    ]
+  },
+  {
+    "path": "X-CAD/2D_colorization/colorization/materials.py",
+    "bytes": 22979,
+    "sha256": "6d1428026ce0fcc8d4e512ed782dce9d7df2b425adc092334f8f123335c9045d",
+    "lines": 429,
+    "definitions": [
+      {
+        "name": "read_rgb",
+        "line": 36
+      },
+      {
+        "name": "read_mask",
+        "line": 43
+      },
+      {
+        "name": "validate_manifest",
+        "line": 55
+      },
+      {
+        "name": "ConvBlock",
+        "line": 102
+      },
+      {
+        "name": "UNet",
+        "line": 116
+      },
+      {
+        "name": "build_model",
+        "line": 139
+      },
+      {
+        "name": "letterbox",
+        "line": 145
+      },
+      {
+        "name": "restore_logits",
+        "line": 164
+      },
+      {
+        "name": "MaterialDataset",
+        "line": 172
+      },
+      {
+        "name": "metrics_from_confusion",
+        "line": 193
+      },
+      {
+        "name": "choose_device",
+        "line": 204
+      },
+      {
+        "name": "prepare_output",
+        "line": 210
+      },
+      {
+        "name": "write_json",
+        "line": 222
+      },
+      {
+        "name": "train",
+        "line": 227
+      },
+      {
+        "name": "predict",
+        "line": 322
+      },
+      {
+        "name": "positive_integer",
+        "line": 387
+      },
+      {
+        "name": "main",
+        "line": 395
+      }
+    ]
+  },
+  {
+    "path": "X-CAD/2D_colorization/colorization/screenshots.py",
+    "bytes": 10831,
+    "sha256": "8bdeee967c6598ada713b6f2da68fc8ad1109208874ebfe58cccfdd34c92cab0",
+    "lines": 209,
+    "definitions": [
+      {
+        "name": "write_json",
+        "line": 22
+      },
+      {
+        "name": "read_render",
+        "line": 26
+      },
+      {
+        "name": "validate_settings",
+        "line": 34
+      },
+      {
+        "name": "colorize_render",
+        "line": 43
+      },
+      {
+        "name": "make_contact_sheet",
+        "line": 107
+      },
+      {
+        "name": "run",
+        "line": 126
+      },
+      {
+        "name": "main",
+        "line": 197
+      }
+    ]
+  },
+  {
+    "path": "X-CAD/2D_colorization/colorization/__init__.py",
+    "bytes": 546,
+    "sha256": "d42f3ef74fbdd16435859ffcf628ccbc8e8652c38d4b60dcf238a1e86ebd90b8",
+    "lines": 13,
+    "definitions": []
+  },
+  {
+    "path": "X-CAD/2D_colorization/tests/test_colorize_rendered_views.py",
+    "bytes": 5490,
+    "sha256": "40739803bbd02f8d78d3d5c983df88a66b76d2f6b34c2ecdcf441d4bdd952e56",
+    "lines": 119,
+    "definitions": [
+      {
+        "name": "RenderedViewChecks",
+        "line": 12
+      }
+    ]
+  },
+  {
+    "path": "X-CAD/2D_colorization/tests/test_material_segmentation.py",
+    "bytes": 9708,
+    "sha256": "cd5ffccb562001582d7f37587485a57731c3049aada0dd9acebbdedccdac17c7",
+    "lines": 197,
+    "definitions": [
+      {
+        "name": "MaterialSegmentationChecks",
+        "line": 23
+      }
+    ]
+  },
+  {
+    "path": "X-CAD/2D_colorization/tests/test_projection_workflow.py",
+    "bytes": 2620,
+    "sha256": "cfe2ea25e96a02716951a79fb3499810022274568346c170c55f4ec477e069a3",
+    "lines": 59,
+    "definitions": [
+      {
+        "name": "ProjectionChecks",
+        "line": 12
+      }
+    ]
+  },
+  {
+    "path": "X-CAD/brag-output/build_composition.py",
+    "bytes": 24247,
+    "sha256": "5a1c13fa5acd9d25510693df5d347c47f1c36594bf859e1ab3773db559b1fa78",
+    "lines": 124,
+    "definitions": [
+      {
+        "name": "image",
+        "line": 14
+      },
+      {
+        "name": "text",
+        "line": 17
+      },
+      {
+        "name": "scene",
+        "line": 21
+      }
+    ]
+  },
+  {
+    "path": "X-CAD/brag-output/finalize.py",
+    "bytes": 2688,
+    "sha256": "f3e4104fd71f5a026a52108c12eb6c08c6285481bc25e14b3c6183e07d84cb7c",
+    "lines": 40,
+    "definitions": [
+      {
+        "name": "run",
+        "line": 9
+      }
+    ]
+  },
+  {
+    "path": "X-CAD/brag-output/hf.ps1",
+    "bytes": 608,
+    "sha256": "362ce2a515951b473bdd984fbd119ea20a6f47e6a5903a6c6f96e1afaf1c5733"
+  },
+  {
+    "path": "X-CAD/brag-output/watch.html",
+    "bytes": 728,
+    "sha256": "db1f8aad9fef855e35f3d395867c5dc4fd268fe155126ef1d79dbad4b9981169"
+  },
+  {
+    "path": "X-CAD/brag-output/composition/index.html",
+    "bytes": 25625,
+    "sha256": "1457446a85af955a2cdc4f896e6ede3ef1f33bddfdbcc1b2ef52acac6eb078b8"
+  },
+  {
+    "path": "X-CAD/v1/app.ipynb",
+    "bytes": 9428,
+    "sha256": "7e3054ab04ea10a56f396db92756bca531afc51767967e2095059e4b361e5c3f",
+    "code_cells": 4
+  },
+  {
+    "path": "X-CAD/v2/config.yaml",
+    "bytes": 3291,
+    "sha256": "9ccb527e18298688f6e50fd83f5c30b78238524e06dbc4f137d52f2eed748b06"
+  },
+  {
+    "path": "X-CAD/v2/gradio_app.py",
+    "bytes": 6556,
+    "sha256": "cb21bfccef603e0d3b59394af15b59af4eeb1a7f59c1e5696ccc73648159e212",
+    "lines": 178,
+    "definitions": [
+      {
+        "name": "parse_args",
+        "line": 24
+      },
+      {
+        "name": "load_config",
+        "line": 37
+      },
+      {
+        "name": "build_pipeline",
+        "line": 42
+      },
+      {
+        "name": "run_pipeline",
+        "line": 54
+      }
+    ]
+  },
+  {
+    "path": "X-CAD/v2/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0,
+    "definitions": []
+  },
+  {
+    "path": "X-CAD/v2/augmentation/mix.py",
+    "bytes": 3969,
+    "sha256": "d68a9bdf59df927da24dbb822e076386a29ff2d4f0c069055d078ce6a8812c30",
+    "lines": 114,
+    "definitions": [
+      {
+        "name": "_rgb_to_hsv",
+        "line": 6
+      },
+      {
+        "name": "_hsv_to_rgb",
+        "line": 32
+      },
+      {
+        "name": "_classify_material_pixels",
+        "line": 58
+      },
+      {
+        "name": "apply_mix_augmentation",
+        "line": 73
+      },
+      {
+        "name": "MIXAugmentation",
+        "line": 102
+      }
+    ]
+  },
+  {
+    "path": "X-CAD/v2/augmentation/__init__.py",
+    "bytes": 34,
+    "sha256": "4fd75cb2afb4f266f05f9b0d5af44005ab8e1b1b67080610051ed5f24c5cf9fd",
+    "lines": 1,
+    "definitions": []
+  },
+  {
+    "path": "X-CAD/v2/colab/X_CLAD_v2_Colab.ipynb",
+    "bytes": 21491,
+    "sha256": "428f6ed2fcabf7da98cb89893ace42c208bcfe77f23ae1b314818e5000fbb102",
+    "code_cells": 13
+  },
+  {
+    "path": "X-CAD/v2/evaluation/metrics.py",
+    "bytes": 4094,
+    "sha256": "ea586053597a893ad4e2cce7cd6f4e0f7a2405235c03532899be432fd0362255",
+    "lines": 122,
+    "definitions": [
+      {
+        "name": "compute_fid",
+        "line": 8
+      },
+      {
+        "name": "compute_lpips",
+        "line": 24
+      },
+      {
+        "name": "evaluate_detection",
+        "line": 50
+      },
+      {
+        "name": "_create_yolo_yaml",
+        "line": 85
+      },
+      {
+        "name": "DetectionEvaluator",
+        "line": 100
+      }
+    ]
+  },
+  {
+    "path": "X-CAD/v2/evaluation/__init__.py",
+    "bytes": 115,
+    "sha256": "055af2a53f5d13fc93ee0552aad27844383bff3f038ae714fcffb60552f391f5",
+    "lines": 6,
+    "definitions": []
+  },
+  {
+    "path": "X-CAD/v2/examples/demo.ipynb",
+    "bytes": 4007,
+    "sha256": "dbb93bafce0199d510878bf0bfc9010ac45eb581cc882005c250a62c9f47a616",
+    "code_cells": 7
+  },
+  {
+    "path": "X-CAD/v2/pipeline/bom.py",
+    "bytes": 2628,
+    "sha256": "119316f095ad240bb6d2b3a807967cc591110c595a24203a218086e78612a39b",
+    "lines": 68,
+    "definitions": [
+      {
+        "name": "BackgroundOcclusionModeling",
+        "line": 6
+      }
+    ]
+  },
+  {
+    "path": "X-CAD/v2/pipeline/car.py",
+    "bytes": 3561,
+    "sha256": "56f8ddb818e5e0bb3f754c02d7e760f18673e572b3229ed320472b7a5ee4004e",
+    "lines": 82,
+    "definitions": [
+      {
+        "name": "CrossAttentionRefinement",
+        "line": 7
+      }
+    ]
+  },
+  {
+    "path": "X-CAD/v2/pipeline/composite.py",
+    "bytes": 660,
+    "sha256": "b12e0668b7885693a383f8a4bd2c2598a9b7ca339311c8b9977bcc667022096a",
+    "lines": 17,
+    "definitions": [
+      {
+        "name": "make_feathered_mask",
+        "line": 4
+      },
+      {
+        "name": "composite_back",
+        "line": 11
+      }
+    ]
+  },
+  {
+    "path": "X-CAD/v2/pipeline/inpaint.py",
+    "bytes": 8994,
+    "sha256": "3735662297b1c6f8e61df145757e7cc8f257705756c30ec9d517d88505557e8e",
+    "lines": 248,
+    "definitions": [
+      {
+        "name": "InpaintResult",
+        "line": 17
+      },
+      {
+        "name": "XRayInpainter",
+        "line": 49
+      }
+    ]
+  },
+  {
+    "path": "X-CAD/v2/pipeline/style_match.py",
+    "bytes": 1131,
+    "sha256": "9b85983531c29fcc344e6eb9e7e295c84a44109db99be96241366c7c2133b7a0",
+    "lines": 30,
+    "definitions": [
+      {
+        "name": "match_style_to_background",
+        "line": 6
+      }
+    ]
+  },
+  {
+    "path": "X-CAD/v2/pipeline/__init__.py",
+    "bytes": 237,
+    "sha256": "35e42a45f36b84c53d173fa9f1630accae7562c3ea4f98a4fe2e3df02face007",
+    "lines": 5,
+    "definitions": []
+  },
+  {
+    "path": "X-CAD/v2/scripts/evaluate.py",
+    "bytes": 2318,
+    "sha256": "12ca985d1d0b3e9e2207c96df9ac2ba6a35f76be10e2c22f937d3b4068414ee1",
+    "lines": 72,
+    "definitions": [
+      {
+        "name": "main",
+        "line": 25
+      }
+    ]
+  },
+  {
+    "path": "X-CAD/v2/scripts/generate_dataset.py",
+    "bytes": 7147,
+    "sha256": "b9808a73e44328b58e6ec42c71f025ffc8ff83c885d08a00cd8e1fcc6a1d0256",
+    "lines": 185,
+    "definitions": [
+      {
+        "name": "load_backgrounds",
+        "line": 28
+      },
+      {
+        "name": "sample_bbox",
+        "line": 39
+      },
+      {
+        "name": "main",
+        "line": 65
+      }
+    ]
+  },
+  {
+    "path": "X-CAD/v2/scripts/train_lora.py",
+    "bytes": 3002,
+    "sha256": "f2724868acf38dd4c0563a094195f114b96e836b887bc4bee8b3a431863c1c47",
+    "lines": 77,
+    "definitions": [
+      {
+        "name": "main",
+        "line": 25
+      }
+    ]
+  },
+  {
+    "path": "X-CAD/v2/scripts/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0,
+    "definitions": []
+  },
+  {
+    "path": "X-CAD/v2/training/lora_train.py",
+    "bytes": 6290,
+    "sha256": "0861931f611d4e0265412546090c6ea16456575328b18b550dbff5a1d8c18cb5",
+    "lines": 173,
+    "definitions": [
+      {
+        "name": "train_lora",
+        "line": 15
+      }
+    ]
+  },
+  {
+    "path": "X-CAD/v2/training/xray_dataset.py",
+    "bytes": 2019,
+    "sha256": "bc2b817c355df584478901008bb5326f86b1ed4b152aa8c7fb93fa4f63877515",
+    "lines": 65,
+    "definitions": [
+      {
+        "name": "XRayDataset",
+        "line": 10
+      }
+    ]
+  },
+  {
+    "path": "X-CAD/v2/training/__init__.py",
+    "bytes": 75,
+    "sha256": "278ee902690d97919584c14488cc79d482e81445cb74d3466bcb574ddc56771c",
+    "lines": 2,
+    "definitions": []
+  }
+]

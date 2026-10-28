@@ -1,0 +1,15 @@
+{
+  "threat": "wrench",
+  "split": "test",
+  "images": 24,
+  "reference": "none",
+  "input_mean_chroma": 0.34290387729803723,
+  "pretrained_mean_chroma": 37.77918974558512,
+  "fresh_mean_chroma": 33.36872100830078,
+  "mean_disagreement": 11.21244897445043,
+  "best_model": "visual",
+  "pretrained_checkpoint": "D:\\2D_Colorization\\X-CAD\\UNET_exp\\outputs\\pretrained\\wrench\\final.pt",
+  "fresh_checkpoint": "D:\\2D_Colorization\\X-CAD\\UNET_exp\\outputs\\fresh\\wrench\\final.pt",
+  "note": "CT-volume inference test: inputs are grayscale so no color accuracy metric exists. Chroma (mean |ab| in mask, Lab 0-128) and model disagreement are descriptive only; the visual panels are the comparison.",
+  "generated": "2026-10-08 14:28:03"
+}

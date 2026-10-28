@@ -103,13 +103,27 @@ class FullWorkflowTests(unittest.TestCase):
                             job = client.get('/api/jobs/' + job['id']).json()
                         self.assertEqual(job['state'], 'succeeded', job)
                         return job['result']
-                    color = wait(client.post('/api/colorizations', json={'asset_id': threat['id']}))
+                    color_request = {'asset_id': threat['id'], 'mask_id': threat['mask']['id']}
+                    color = wait(client.post('/api/colorizations', json=color_request))
                     # Compare adapter output against the actual shared helper, not a mock.
                     from backend.worker import colorize
                     normalized = np.asarray(Image.open(store.directory(threat['id']) / 'normalized.png'))
-                    direct = colorize(normalized)
+                    source_mask = np.asarray(Image.open(store.directory(threat['mask']['id']) / 'mask.png'))
+                    direct = colorize(normalized, source_mask)
                     actual = np.asarray(Image.open(store.directory(color['id']) / 'image.png'))
                     np.testing.assert_array_equal(actual, direct)
+                    from backend import worker
+                    helpers = worker.region_helpers()
+                    expected, _ = helpers.infer(worker._model, normalized, source_mask >= 128,
+                                                 worker._config['size'], worker._device)
+                    np.testing.assert_array_equal(actual, expected)
+                    self.assertEqual(color['model_format'], 'region_lab_unet_v1')
+                    self.assertEqual(color['training_images'], 52)
+                    self.assertEqual(client.get('/api/health').json()['model_id'], 'region_knife_52_epoch150')
+                    rgba_download = client.get(f"/api/assets/{color['id']}/rgba.png")
+                    rgba_result = np.asarray(Image.open(io.BytesIO(rgba_download.content)))
+                    np.testing.assert_array_equal(rgba_result[..., 3], source_mask)
+                    self.assertTrue((actual[source_mask == 0] == 255).all())
                     body = dict(color_id=color['id'], baggage_id=bag['id'], mask_id=threat['mask']['id'],
                                 transform=dict(x=150, y=100, scale=1, rotation=24), mode='xray', strength=.8, softness=1, revision=5)
                     render = wait(client.post('/api/renders', json=body))
@@ -131,8 +145,27 @@ class FullWorkflowTests(unittest.TestCase):
                     self.assertEqual(client.post('/api/assets', data={'role': 'threat'}, files={'file': ('bad.png', b'bad', 'image/png')}).status_code, 422)
                     self.assertEqual(client.post('/api/renders', json=dict(body, strength=2)).status_code, 422)
                     self.assertEqual(client.post('/api/renders', json=body, headers={'origin': 'https://example.com'}).status_code, 403)
-                    second = wait(client.post('/api/colorizations', json={'asset_id': threat['id']}))
+                    second = wait(client.post('/api/colorizations', json=color_request))
                     self.assertEqual(second['id'], color['id'])
+                    # Changed mask must invalidate both color cache and composition.
+                    edited = source_mask.copy()
+                    edited[:, 60:] = 0
+                    mask_response = client.post('/api/masks', data={'source_id': threat['id']},
+                        files={'file': ('edited.png', encoded(edited), 'image/png')})
+                    self.assertEqual(mask_response.status_code, 200, mask_response.text)
+                    edited_mask = mask_response.json()
+                    self.assertEqual(client.post('/api/renders', json=dict(body, mask_id=edited_mask['id'])).status_code, 422)
+                    changed = wait(client.post('/api/colorizations', json=dict(color_request, mask_id=edited_mask['id'])))
+                    self.assertNotEqual(changed['id'], color['id'])
+                    self.assertNotEqual(changed['mask_sha256'], color['mask_sha256'])
+                    full = client.post('/api/masks', data={'source_id': threat['id']},
+                        files={'file': ('full.png', encoded(np.full_like(source_mask, 255)), 'image/png')}).json()
+                    self.assertEqual(client.post('/api/colorizations', json=dict(color_request, mask_id=full['id'])).status_code, 422)
+                    other = client.post('/api/assets', data={'role': 'threat'},
+                        files={'file': ('other.png', encoded(rgba), 'image/png')}).json()
+                    self.assertEqual(client.post('/api/colorizations', json=dict(color_request, mask_id=other['mask']['id'])).status_code, 422)
+                    self.assertEqual(client.post('/api/colorizations', json={'asset_id': threat['id']}).status_code, 422)
+                    self.assertEqual(client.post('/api/segmentations', json={'asset_id': threat['id'], 'box': [-1,0,30,40]}).status_code, 422)
                     print('Real pipeline verified:', color['device'], '->', output.shape, 'PNG + ZIP')
             finally:
                 store.STORAGE = previous

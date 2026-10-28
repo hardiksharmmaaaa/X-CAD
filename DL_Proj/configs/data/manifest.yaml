@@ -1,0 +1,14 @@
+# Baseline manifest + split defaults (docs/02).
+# Grouped by physical object_id; 70/15/15 stratified BEFORE view sampling.
+
+split:
+  train: 0.70
+  val: 0.15
+  test: 0.15
+  stratify_by: object_id
+  enforce_disjoint: true
+
+# Target data domains (assert availability at G0 before proceeding)
+target_domains:
+  - stcray
+  - pidray

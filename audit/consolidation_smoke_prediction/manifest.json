@@ -1,0 +1,17 @@
+{
+  "completed": true,
+  "checkpoint": "D:\\2D_Colorization\\X-CAD\\Colorization_newdata_exp\\outputs\\knife_scratch_256_seed42\\best.pt",
+  "style": "knife_xray",
+  "size": 256,
+  "images": [
+    {
+      "input": "D:\\2D_Colorization\\X-CAD\\audit\\consolidation_smoke_input.png",
+      "output": "consolidation_smoke_input.png_color.png",
+      "size_wh": [
+        528,
+        515
+      ]
+    }
+  ],
+  "limitation": "Learned scanner appearance; not a physical material measurement."
+}

@@ -1,5 +1,6 @@
 """One durable local worker. Model remains loaded between requests."""
 import json
+import importlib
 import os
 from pathlib import Path
 import sys
@@ -12,28 +13,67 @@ from PIL import Image
 from . import store
 from .imaging import bounds, composite, digest, preview, save_png
 
-CHECKPOINT = Path(os.environ.get('COLORIZATION_CHECKPOINT', store.ROOT.parents[1] / 'outputs/knife_scratch_256_seed42/best.pt'))
-SOURCE = Path(os.environ.get('COLORIZATION_SOURCE', store.ROOT.parents[2] / '2D_colorization'))
+SOURCE = Path(os.environ.get('REGION_COLORIZATION_SOURCE', store.ROOT.parents[2] / 'threat_colorization')).resolve()
+CHECKPOINT = Path(os.environ.get('COLORIZATION_CHECKPOINT', SOURCE / 'outputs/region_scratch_256_seed42/final.pt'))
+SAM_CHECKPOINT = Path(os.environ.get('SAM_CHECKPOINT', SOURCE / 'weights/sam_vit_b_01ec64.pth'))
+MODEL_ID = 'region_knife_52_epoch150'
 _model = None
 _config = None
 _device = None
+_helpers = None
+_sam = None
+_checkpoint_epoch = None
 
 
-def colorize(rgb):
-    global _model, _config, _device
-    if str(SOURCE) not in sys.path:
-        sys.path.insert(0, str(SOURCE))
+def region_helpers():
+    global _helpers
+    if _helpers is not None:
+        return _helpers
+    package_root = SOURCE / 'src'
+    if not (package_root / 'threat_colorization' / 'cli.py').is_file():
+        raise ValueError('Set REGION_COLORIZATION_SOURCE to the threat_colorization package directory.')
+    if str(package_root) not in sys.path:
+        sys.path.insert(0, str(package_root))
+    # run.py is now only a CLI entry point. Reuse the real package implementation.
+    _helpers = importlib.import_module('threat_colorization.cli')
+    return _helpers
+
+
+def colorize(rgb, mask):
+    global _model, _config, _device, _checkpoint_epoch
+    helpers = region_helpers()
     import torch
-    from colorization.learned_colors import load_checkpoint, infer_image
     if _model is None:
         torch.set_num_threads(4)
-        _device = 'cuda' if torch.cuda.is_available() else 'cpu'
-        _model, checkpoint = load_checkpoint(CHECKPOINT)
+        _device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
+        checkpoint = torch.load(CHECKPOINT, map_location='cpu', weights_only=True)
+        if checkpoint.get('format') != 'region_lab_unet_v1':
+            raise ValueError('Configure the region-trained U-Net checkpoint for this workspace.')
         _config = checkpoint['config']
+        _checkpoint_epoch = checkpoint.get('epoch')
+        _model = helpers.RegionUNet(_config['base_channels'])
+        _model.load_state_dict(checkpoint['state_dict'], strict=True)
         _model.to(_device).eval()
-    if 'knife_xray' not in _config['styles']:
-        raise ValueError('The configured checkpoint does not contain the knife_xray style.')
-    return infer_image(_model, rgb, _config['size'], _config['styles'].index('knife_xray'), _device)
+    return helpers.infer(_model, rgb, mask >= 128, _config['size'], _device)[0]
+
+
+def segment(rgb, box):
+    global _sam
+    import torch
+    import cv2
+    if _sam is None:
+        from segment_anything import SamPredictor, sam_model_registry
+        _sam = SamPredictor(sam_model_registry['vit_b'](checkpoint=str(SAM_CHECKPOINT)).to(
+            'cuda' if torch.cuda.is_available() else 'cpu'))
+    _sam.set_image(rgb)
+    masks, scores, _ = _sam.predict(box=np.asarray(box, np.float32), multimask_output=True)
+    mask = masks[int(np.argmax(scores))].astype(np.uint8)
+    count, components, stats, _ = cv2.connectedComponentsWithStats(mask, connectivity=8)
+    if count > 1:
+        mask = (components == (1 + int(np.argmax(stats[1:, cv2.CC_STAT_AREA])))).astype(np.uint8)
+    if not mask.any() or mask.all():
+        raise ValueError('SAM could not isolate this threat. Adjust the box or use the correction brushes.')
+    return mask * 255
 
 
 def process(job):
@@ -41,16 +81,39 @@ def process(job):
     identifier = job['id']
     out = store.directory(identifier)
     out.mkdir(exist_ok=True)
+    if job['kind'] == 'segment':
+        source = store.asset(p['asset_id'])
+        rgb = np.asarray(Image.open(store.directory(source['id']) / 'normalized.png').convert('RGB'))
+        mask = segment(rgb, p['box'])
+        save_png(out / 'mask.png', mask)
+        metadata = dict(id=identifier, role='mask', source_id=source['id'], width=source['width'],
+                        height=source['height'], bounds=bounds(mask), method='sam_box',
+                        mask_sha256=digest(out / 'mask.png'))
+        store.put_asset(identifier, metadata)
+        return metadata
     if job['kind'] == 'colorize':
         source = store.asset(p['asset_id'])
         src = store.directory(source['id'])
         rgb = np.asarray(Image.open(src / 'normalized.png').convert('RGB'))
-        result = colorize(rgb)
+        mask_asset = store.asset(p['mask_id'])
+        mask = np.asarray(Image.open(store.directory(mask_asset['id']) / 'mask.png').convert('L'))
+        result = colorize(rgb, mask)
         save_png(out / 'image.png', result)
+        save_png(out / 'rgba.png', np.dstack([result, mask]))
+        helpers = region_helpers()
+        light = helpers.rgb_to_lab(rgb)
+        light[..., 1:] = 0
+        gray = np.rint(helpers.lab_to_rgb(light) * 255).astype(np.uint8)
+        gray[mask < 128] = 255
+        save_png(out / 'input.png', gray)
         preview(out / 'preview.png', result)
         metadata = dict(id=identifier, role='colorized', source_id=source['id'], width=source['width'],
                         height=source['height'], name='Colorized threat', checkpoint_sha256=digest(CHECKPOINT),
-                        style='knife_xray', device=_device)
+                        style='region_knife', model_id=MODEL_ID, device=str(_device),
+                        mask_id=mask_asset['id'], mask_sha256=digest(store.directory(mask_asset['id']) / 'mask.png'),
+                        training_images=_config.get('training_images'), model_format='region_lab_unet_v1',
+                        preprocessing='tight ROI; mask-weighted resize; Lab L/50-1 and binary mask; a,b/128; white outside',
+                        checkpoint_epoch=_checkpoint_epoch)
         store.put_asset(identifier, metadata)
         return metadata
     color_asset = store.asset(p['color_id'])

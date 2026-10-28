@@ -1,0 +1,9 @@
+__pycache__/
+outputs/
+weights/
+temp/
+test_inputs/*
+!test_inputs/README.md
+
+# Raw validation/development images are supplied locally; retain manifests/reports.
+data/validation_pocket_knife/

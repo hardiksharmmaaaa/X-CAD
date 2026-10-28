@@ -1,0 +1,152 @@
+# !pip install -q diffusers transformers torch torchvision accelerate gradio opencv-python pillow numpy
+ 
+import torch
+from diffusers import StableDiffusionXLInpaintPipeline
+from PIL import Image, ImageDraw, ImageFilter
+import numpy as np
+import cv2
+import gradio as gr
+ 
+print("✅ Setup done")
+
+# @title 2. Load SDXL Inpainting
+pipe = StableDiffusionXLInpaintPipeline.from_pretrained(
+    "diffusers/stable-diffusion-xl-1.0-inpainting-0.1",
+    torch_dtype=torch.float16,
+    variant="fp16",
+    safety_checker=None,
+).to("cuda")
+print("✅ SDXL Inpainting loaded")
+ 
+
+# @title 3. Helpers
+ 
+def make_feathered_mask(size, box, feather_px=25):
+    """
+    Binary mask for the pipeline (hard edges — SDXL wants this),
+    plus a SEPARATE soft/feathered version we use ourselves for
+    compositing the result back onto the original image.
+    """
+    hard_mask = Image.new("L", size, 0)
+    ImageDraw.Draw(hard_mask).rectangle(box, fill=255)
+ 
+    soft_mask = hard_mask.filter(ImageFilter.GaussianBlur(feather_px))
+    return hard_mask, soft_mask
+
+ 
+def match_style_to_background(threat_crop_rgb, bg_crop_rgb):
+    """
+    Instead of slapping a colormap + noise on the WHOLE final image,
+    we estimate the tone/contrast/noise characteristics of the bag's
+    own X-ray region and apply a matched look only to the new content.
+    This keeps the inserted object visually consistent with the scan
+    it's being inserted into (different scanners/bags look different).
+    """
+    threat = np.array(threat_crop_rgb).astype(np.float32)
+    bg = np.array(bg_crop_rgb).astype(np.float32)
+ 
+    # Match mean/std per channel (simple Reinhard-style color transfer)
+    for c in range(3):
+        t_mean, t_std = threat[..., c].mean(), threat[..., c].std() + 1e-6
+        b_mean, b_std = bg[..., c].mean(), bg[..., c].std() + 1e-6
+        threat[..., c] = (threat[..., c] - t_mean) * (b_std / t_std) + b_mean
+ 
+    threat = np.clip(threat, 0, 255).astype(np.uint8)
+ 
+    # Estimate noise level already present in the real scan and match it,
+    # rather than inventing a fixed noise amount for the whole canvas.
+    bg_gray = cv2.cvtColor(bg.astype(np.uint8), cv2.COLOR_RGB2GRAY)
+    local_noise_std = float(np.std(cv2.Laplacian(bg_gray, cv2.CV_64F))) * 0.02
+    local_noise_std = np.clip(local_noise_std, 1.0, 6.0)  # keep it sane
+ 
+    noise = np.random.normal(0, local_noise_std, threat.shape).astype(np.int16)
+    threat = np.clip(threat.astype(np.int16) + noise, 0, 255).astype(np.uint8)
+ 
+    return Image.fromarray(threat)
+ 
+ 
+def composite_back(original, generated, box, feather_px=25):
+    """
+    Paste `generated` onto `original` using a feathered alpha mask so:
+      - Everything outside the box is pixel-identical to the original.
+      - The seam at the box edge is smooth instead of a hard rectangle.
+    """
+    size = original.size
+    _, soft_mask = make_feathered_mask(size, box, feather_px)
+ 
+    original_rgb = original.convert("RGB")
+    generated_rgb = generated.convert("RGB").resize(size)
+ 
+    composited = Image.composite(generated_rgb, original_rgb, soft_mask)
+    return composited
+
+# @title 4. Main generation function
+ 
+def generate_synthetic_xray(background, threat_prompt="knife", box_coords=None,
+                             strength=0.85, steps=40, guidance=7.5, feather_px=25):
+    if background is None:
+        return None
+ 
+    bg = background.convert("RGB")
+    orig_size = bg.size  # keep original resolution info
+ 
+    # SDXL likes multiples of 8; work at a fixed size, then resize back exactly.
+    work_size = (1024, 1024)
+    bg_work = bg.resize(work_size, Image.LANCZOS)
+ 
+    if box_coords is None or len(box_coords) != 4:
+        w, h = work_size
+        box_coords = [w // 4, h // 3, 3 * w // 4, 2 * h // 3]
+    else:
+        # scale box coords from original image space into work_size space
+        sx = work_size[0] / orig_size[0]
+        sy = work_size[1] / orig_size[1]
+        box_coords = [
+            int(box_coords[0] * sx), int(box_coords[1] * sy),
+            int(box_coords[2] * sx), int(box_coords[3] * sy),
+        ]
+ 
+    hard_mask, _ = make_feathered_mask(work_size, box_coords, feather_px)
+ 
+    prompt = (
+        f"airport security X-ray baggage scan, clearly visible {threat_prompt}, "
+        f"pseudo-color X-ray, dual-energy material differentiation, "
+        f"organic orange, inorganic blue/green, dense metal black, "
+        f"realistic scanner artifact, high contrast, sharp edges"
+    )
+    neg_prompt = (
+        "natural photo, color photograph, blurry, low quality, deformed, "
+        "cartoon, painting, illustration, text, watermark, grayscale washed out"
+    )
+ 
+    with torch.inference_mode():
+        result = pipe(
+            prompt=prompt,
+            negative_prompt=neg_prompt,
+            image=bg_work,
+            mask_image=hard_mask,
+            num_inference_steps=steps,
+            guidance_scale=guidance,
+            strength=strength,
+        ).images[0]
+ 
+    # Match the inserted region's look to the surrounding scan, using only
+    # the crop area (not the whole image) so the rest is untouched.
+    x1, y1, x2, y2 = box_coords
+    pad = feather_px * 2
+    cx1, cy1 = max(0, x1 - pad), max(0, y1 - pad)
+    cx2, cy2 = min(work_size[0], x2 + pad), min(work_size[1], y2 + pad)
+ 
+    threat_crop = result.crop((cx1, cy1, cx2, cy2))
+    bg_crop = bg_work.crop((cx1, cy1, cx2, cy2))
+    matched_crop = match_style_to_background(threat_crop, bg_crop)
+ 
+    result_matched = result.copy()
+    result_matched.paste(matched_crop, (cx1, cy1))
+ 
+    # Composite back onto the ORIGINAL (full-res) background — this is the
+    # step that guarantees "same to same" outside the inserted region.
+    final = composite_back(bg_work, result_matched, box_coords, feather_px)
+    final = final.resize(orig_size, Image.LANCZOS)  # back to original resolution
+ 
+    return final

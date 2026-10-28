@@ -2,6 +2,12 @@ import { test, expect } from '@playwright/test';
 import path from 'node:path';
 import fs from 'node:fs';
 
+test.beforeEach(async ({ request }) => {
+  const health = await (await request.get('/api/health')).json();
+  expect(health.model_id).toBe('region_knife_52_epoch150');
+  expect(health.checkpoint_sha256).toBe('ce4df69cb6b055da85af9b147fe082c772804f20af33f8b302cad1342a1ece42');
+});
+
 test('real uploads, mask editing, inference, placement, comparison and export', async ({ page }) => {
   const errors: string[] = [];
   page.on('pageerror', error => errors.push(error.message));
@@ -13,6 +19,8 @@ test('real uploads, mask editing, inference, placement, comparison and export', 
   await page.getByLabel('Upload threat image').setInputFiles(path.resolve('verification/threat-fixture.png'));
   await expect(page.getByLabel('Upload baggage image')).toBeEnabled();
   await page.getByLabel('Upload baggage image').setInputFiles(path.resolve('../../knife-xray/20260922_131614_627_1.jpg'));
+  await page.getByRole('checkbox').check();
+  await page.getByRole('button', { name: 'Colorize selected region', exact: true }).click();
   await expect(page.getByAltText('U-Net colorized threat')).toBeVisible({ timeout: 90000 });
   await expect(page.getByRole('button', { name: 'Refine cutout', exact: true })).toBeEnabled();
   await page.getByRole('button', { name: 'Refine cutout', exact: true }).click();
@@ -21,10 +29,15 @@ test('real uploads, mask editing, inference, placement, comparison and export', 
   const canvas = page.getByLabel('Paint threat cutout');
   const area = await canvas.boundingBox();
   if (!area) throw new Error('Mask canvas missing');
+  await page.getByRole('button', { name: 'Remove', exact: true }).click();
   await page.mouse.move(area.x + 6, area.y + 6);
   await page.mouse.down(); await page.mouse.move(area.x + 20, area.y + 20); await page.mouse.up();
   await page.getByRole('button', { name: 'Use this cutout', exact: true }).click();
   await expect(page.getByRole('dialog')).toHaveCount(0);
+  await expect(page.getByAltText('U-Net colorized threat')).toHaveCount(0);
+  await page.getByRole('button', { name: 'Colorize selected region', exact: true }).click();
+  await expect(page.getByAltText('U-Net colorized threat')).toBeVisible({ timeout: 90000 });
+  await page.getByRole('button', { name: 'Placement', exact: true }).click();
   await expect(page.getByLabel('I’ve reviewed the cutout')).toBeChecked();
   const originalX = Number(await page.getByLabel('Position X', { exact: true }).inputValue());
   const surface = await page.locator('.image-surface').boundingBox();
@@ -79,4 +92,47 @@ test('upload failure is actionable and does not advance the workflow', async ({ 
   await page.getByLabel('Upload threat image').setInputFiles({ name: 'broken.png', mimeType: 'image/png', buffer: Buffer.from('broken image') });
   await expect(page.getByRole('alert')).toContainText('could not be decoded');
   await expect(page.getByLabel('Upload baggage image')).toBeDisabled();
+});
+
+test('region model colors an uploaded scan using a SAM box without a baggage upload', async ({ page }) => {
+  const errors: string[] = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.goto('/');
+  await expect(page.getByText('Region U-Net · 52 training images')).toBeVisible();
+  await page.getByLabel('Upload threat image').setInputFiles(path.resolve('../../knife-xray/20260922_123938_039_1.jpg'));
+  await expect(page.getByRole('button', { name: 'Colorize selected region', exact: true })).toBeDisabled();
+  await page.getByRole('button', { name: 'Refine threat region', exact: true }).click();
+  await expect(page.getByRole('button', { name: 'Draw threat box', exact: true })).toBeEnabled();
+  const canvas = page.getByLabel('Paint threat cutout');
+  const area = await canvas.boundingBox();
+  if (!area) throw new Error('Missing mask canvas');
+  // This known TRAINING scan verifies the UI wiring; it is not a held-out quality test.
+  await page.mouse.move(area.x + area.width * 105 / 384, area.y + area.height * 190 / 547);
+  await page.mouse.down();
+  await page.mouse.move(area.x + area.width * 230 / 384, area.y + area.height * 410 / 547, { steps: 8 });
+  await page.mouse.up();
+  await page.getByRole('button', { name: 'Generate SAM mask', exact: true }).click();
+  await expect(page.getByRole('button', { name: 'Use this cutout', exact: true })).toBeEnabled({ timeout: 90000 });
+  await page.screenshot({ path: 'verification/region-sam-review.png', fullPage: true });
+  await page.getByRole('button', { name: 'Use this cutout', exact: true }).click();
+  await page.getByRole('button', { name: 'Colorize selected region', exact: true }).click();
+  await expect(page.getByAltText('Region model colorization result')).toBeVisible({ timeout: 90000 });
+  await expect(page.getByAltText('Region brightness input')).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Render composite', exact: true })).toBeDisabled();
+  await page.screenshot({ path: 'verification/region-colorization-desktop.png', fullPage: true });
+  const downloadEvent = page.waitForEvent('download');
+  await page.getByRole('link', { name: 'Download threat PNG', exact: true }).click();
+  const download = await downloadEvent;
+  await download.saveAs('verification/region-threat-result.png');
+  const png = fs.readFileSync('verification/region-threat-result.png');
+  expect(png.readUInt32BE(16)).toBe(384);
+  expect(png.readUInt32BE(20)).toBe(547);
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.screenshot({ path: 'verification/region-colorization-mobile.png', fullPage: true });
+  expect(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth)).toBe(false);
+  // Replacing the threat must invalidate its color and review state.
+  await page.getByLabel('Upload threat image').setInputFiles(path.resolve('verification/threat-fixture.png'));
+  await expect(page.getByAltText('Region model colorization result')).toHaveCount(0);
+  await expect(page.getByRole('checkbox')).not.toBeChecked();
+  expect(errors).toEqual([]);
 });

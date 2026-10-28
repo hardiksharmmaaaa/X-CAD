@@ -1,0 +1,57 @@
+<!doctype html><meta charset="utf-8"><title>Region colorization diagnosis</title>
+<style>body{font:16px/1.6 system-ui;max-width:1500px;margin:32px auto;padding:0 24px;color:#182331;background:#f3f5f8}
+img{width:100%;height:auto}figure{margin:24px 0;background:white;padding:16px}figcaption{font-weight:650}
+table{border-collapse:collapse;background:white}td,th{padding:9px 16px;border:1px solid #ccd4de;text-align:left}
+code{overflow-wrap:anywhere}a{color:#075aa3}</style>
+<h1>Region colorization: blue training blade, green test result</h1>
+<p>Audit date: 2026-10-01. The saved application outputs are the region U-Net's actual predictions.
+The strongest explanations are the change from scanner X-rays to shaded 3D-viewer screenshots,
+and masks that include viewer graphics or omit parts of the knife. Mask cleanup changes the results
+but does not establish correct scanner colorization.</p>
+<h2>Verified checks</h2><ul>
+<li>The 150-epoch region checkpoint was used. Its SHA-256 matches the saved region result metadata.</li>
+<li>All six saved results are pixel-identical to independent direct inference and to the current app worker.</li>
+<li>All six uploads decode identically to their saved normalized inputs.</li>
+<li>All 52 image and mask hashes validate and the records equal the checkpoint's training records.</li>
+<li>The app reproduces the original training image with its original mask exactly relative to direct inference.
+Regenerating training gallery sample 000 also produces a byte-identical JPEG to the original saved training gallery.</li>
+<li>Six existing region unit tests passed during this audit.</li></ul>
+<p>Checkpoint hash: <code>ce4df69cb6b055da85af9b147fe082c772804f20af33f8b302cad1342a1ece42</code>.</p>
+<table><tr><th>Saved result</th><th>Different channel values vs direct model</th><th>Mask components</th><th>Foreground pixels in 256-square input</th></tr><tr><td>PocketKnife2 12</td><td>0</td><td>13</td><td>4664</td></tr><tr><td>Training scan 000</td><td>0</td><td>1</td><td>9559</td></tr><tr><td>PocketKnife2 31</td><td>0</td><td>12</td><td>3334</td></tr><tr><td>PocketKnife2 30 first mask</td><td>0</td><td>13</td><td>2688</td></tr><tr><td>PocketKnife2 30 edited mask</td><td>0</td><td>19</td><td>983</td></tr><tr><td>PocketKnife2 50</td><td>0</td><td>15</td><td>3241</td></tr></table>
+<h2>What explains the difference</h2>
+<ol><li><b>Input appearance differs.</b> PocketKnife2 uploads show a surface-shaded knife with viewer text and axes.
+Training sources are scanner images, with different brightness patterns and overlapping baggage.
+Cropping removes outside pixels; it cannot make surface shading into X-ray transmission or remove superimposed material inside the silhouette.</li>
+<li><b>Saved masks change crop and scale.</b> PocketKnife2 50 has a saved crop spanning 1555 pixels horizontally
+because viewer graphics are selected. A diagnostic object-only mask spans 478 pixels.
+For PocketKnife2 30, one edited mask removes about 61% of the diagnostic object support.
+The comparison masks are simple threshold/component experiments, not reviewed annotations.</li>
+<li><b>Training success is a fit check.</b> All 52 samples train this model; there are zero held-out validation/test images.
+Good reconstructions do not measure generalization. Overfitting is plausible, but its size cannot be measured from this training-only run.</li>
+<li><b>Targets contain green as well as blue.</b> Mean per-image descriptive hue fractions across the 52 masked targets
+are about 48% blue and 37% green. These are hue bins, not material labels or accuracy scores.
+The model predicts continuous Lab a,b from brightness and the mask; there is no knife class or material-class supervision.</li>
+<li><b>Grayscale conversion matters.</b> On training sample 000, preserving Lab L changes output by only 0.28/255
+mean absolute RGB channel value (8-bit rounding). PIL's ordinary grayscale conversion changes it by 10.22/255.
+This is a secondary mismatch to check when converting training scans to grayscale, not proof of the cause in every upload.</li></ol>
+<h2>Recommended next steps</h2><ol>
+<li>Use reviewed masks containing the complete knife and its true holes; exclude viewer text, axes and borders.</li>
+<li>Choose the intended deployment input. For scanner colorization, collect representative scanner inputs and corresponding color references.
+If CT-derived views are required, use suitable transmission projections and paired references; shaded screenshots need their own evaluated training task.</li>
+<li>Create independent validation/test groups by acquisition or physical object. Keep related views together.</li>
+<li>Evaluate blade and handle separately against reference colors. Add representative paired data before deciding whether architecture or loss must change.</li>
+<li>If the goal is a fixed material palette, supply material/part labels or explicit color conditioning and evaluate that separate task.</li></ol>
+<p>General background: grayscale colorization is underconstrained and can fail on a different input domain;
+see the authors' <a href="https://richzhang.github.io/colorization/">Colorful Image Colorization</a> explanation.
+The conclusions above are based on the local checks, not on that paper's model.</p>
+<h2>Scope and provenance limits</h2>
+<p>No training data, model weights, app source or stored uploads were changed. Only this diagnostic script and report artifacts were added.
+The current model.py and run.py match the training-time hashes; data.py does not. Only a hash of the historical data.py is saved,
+so this audit cannot reconstruct its exact historical source. Current inference and the saved app predictions are nevertheless pixel-identical,
+and the original training gallery sample 000 is reproduced byte-for-byte.
+The old app COLORIZATION_AUDIT.md describes a different checkpoint and should not be confused with this report.</p>
+<p>No paired scanner-color ground truth exists here for the PocketKnife2 screenshots, so their color accuracy is not quantified.
+The X-ray compositor can additionally change colors when placing a result in baggage; these comparisons use the standalone results before compositing.</p>
+<p><a href="report.json">Full measurements</a> | <a href="../../audit_inference.py">Reproduction script</a></p>
+<h2>Saved results and mask controls</h2><figure><figcaption>PocketKnife2 12</figcaption><img src="PocketKnife2_12.png"></figure><figure><figcaption>Training scan 000</figcaption><img src="Training_scan_000.png"></figure><figure><figcaption>PocketKnife2 31</figcaption><img src="PocketKnife2_31.png"></figure><figure><figcaption>PocketKnife2 30 first mask</figcaption><img src="PocketKnife2_30_first_mask.png"></figure><figure><figcaption>PocketKnife2 30 edited mask</figcaption><img src="PocketKnife2_30_edited_mask.png"></figure><figure><figcaption>PocketKnife2 50</figcaption><img src="PocketKnife2_50.png"></figure>
+<figure><figcaption>Training sample 000: grayscale conversion control</figcaption><img src="training_grayscale_control.png"></figure>

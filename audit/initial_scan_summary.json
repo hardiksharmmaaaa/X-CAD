@@ -1,0 +1,42 @@
+{
+  "files_scanned": 403,
+  "bytes_scanned": 3810074377,
+  "source_files": 82,
+  "duplicate_groups": 51,
+  "redundant_file_copies": 63,
+  "redundant_bytes": 18358550,
+  "files_by_top_level": {
+    "model_training_Unet.md": 1,
+    "pitch-demo.mp4": 1,
+    "README.md": 1,
+    "run_training.cmd": 1,
+    "skills-lock.json": 1,
+    "2D_colorization": 134,
+    "archive": 2,
+    "brag-output": 76,
+    "Colorization_newdata_exp": 99,
+    "X-CAD": 87
+  },
+  "excluded_directories": [
+    ".agents",
+    "2D_colorization/.mplconfig",
+    "2D_colorization/.project_deps",
+    "2D_colorization/colorization/__pycache__",
+    "2D_colorization/tests/__pycache__",
+    "Colorization_newdata_exp/colorization/__pycache__",
+    "Colorization_newdata_exp/temp",
+    "X-CAD/.git",
+    "X-CAD/2D_colorization/.mplconfig",
+    "X-CAD/2D_colorization/colorization/__pycache__",
+    "X-CAD/2D_colorization/tests/__pycache__",
+    "X-CAD/v2/pipeline/__pycache__",
+    "audit"
+  ],
+  "errors": [],
+  "limitations": [
+    "Archives hashed as files, not unpacked.",
+    "Exact bytes only; visual similarity is not duplicate identity.",
+    "Redundant bytes are logical file sizes, not guaranteed physical disk savings.",
+    "No source, dataset, checkpoint, or Git state is modified."
+  ]
+}

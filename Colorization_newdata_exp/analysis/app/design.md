@@ -4,9 +4,9 @@ Implemented local MVP, September 2026. See [README.md](README.md) for launch ins
 
 ## Workflow
 
-Threat upload -> baggage upload -> cutout review -> place and blend -> export.
+Test-image upload -> threat-region selection and review -> region colorization -> compare brightness/prediction and download. Baggage upload, placement and blending remain optional.
 
-The left panel preserves both source previews plus the generated U-Net color preview. The center canvas provides Placement, Original, Composite and Compare tabs. The right inspector contains mask tools, numeric transforms, blend controls and rendering. A top progress strip makes the next step visible.
+The left panel preserves both source previews plus the generated U-Net color preview. The center starts on Colorization, showing the uploaded image and selected mask before inference, then masked brightness and predicted color side by side. Placement, Original, Composite and Compare remain available for baggage insertion. The right inspector contains mask tools, numeric transforms, blend controls and rendering.
 
 ```text
 X-CAD | Baggage Studio                  Local workspace | Export image
@@ -30,7 +30,9 @@ Core colors: workspace `#101615`, panels `#18201c`, borders `#2a3530`, text `#e5
 ## Interaction details
 
 - Accept PNG/JPEG, show upload errors without discarding another valid source, and reveal baggage upload after a successful threat upload.
-- Preserve alpha from transparent PNGs; propose a mask for opaque files. Support light/dark border removal, GrabCut, full-image fallback, and Keep/Remove brushes with stroke undo.
+- Preserve alpha from transparent PNGs; propose a mask for opaque files. Support light/dark border removal, GrabCut, box-prompted SAM, and Keep/Remove brushes with stroke undo. Full-image masks cannot be colorized by this region model.
+- Draw a threat box in the cutout modal, generate a SAM proposal, correct edges/holes, then use the cutout. Saving a mask clears the previous color prediction. The model runs only after Colorize selected region is clicked.
+- Display the active model as Region U-Net, trained on 52 images. The original-size transparent threat PNG can be downloaded without a baggage image.
 - Require cutout review before rendering/export. Empty masks are rejected.
 - Drag to position, use corner handles to scale uniformly, and use the rotation handle or fields. Arrow keys move 1 pixel; Shift+arrow moves 10. Numeric fields support keyboard alternatives.
 - Placement is a fast opaque draft. Composite is the authoritative server blend. Compare displays the same server result against the original with a split slider.

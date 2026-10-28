@@ -1,0 +1,23 @@
+# Detector evaluation defaults (docs/04, docs/05).
+# D0..D3 training conditions, fixed architecture per docs.
+
+architecture: faster_rcnn_r50_fpn   # or RTMDet
+metric: coco_ap
+report: [AP, AP50, AP75, per_class]
+
+# Detector conditions
+conditions:
+  - id: D0
+    label: real_only
+  - id: D1
+    label: real_plus_cyclegan
+  - id: D2
+    label: real_plus_cut
+  - id: D3
+    label: real_plus_sp_cut
+
+synth_real_ratio_candidates: [0.25, 0.5, 1.0]
+bootstrap:
+  paired: true
+  n_resamples: 2000
+  ci: 0.95

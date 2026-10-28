@@ -1,0 +1,50 @@
+# Tiny smoke config: fast end-to-end check on a handful of volumes/images.
+project:
+  name: project4_smoke
+  seed: 1
+  device: cuda
+
+paths:
+  source_volumes:
+    - D:/2D_Colorization/X-CAD/2D_colorization/Data/Threats_Volumes_1/Scissors.tif
+  target_xray:
+    - D:/2D_Colorization/X-CAD/Colorization_newdata_exp/knife-xray
+  target_masks:
+    - D:/2D_Colorization/X-CAD/threat_colorization/masks
+  work: work_smoke
+
+source:
+  views: 4
+  isotropic_spacing_mm: 4.0
+  crop_size: 128
+
+target:
+  crop_size: 128
+
+model:
+  name: cut
+  size: 128
+  ngf: 16
+  ndf: 16
+  n_blocks: 4
+  nce_patches: 64
+
+train:
+  epochs: 1
+  decay_epoch: 1
+  batch_size: 1
+  max_steps_per_epoch: 3
+  sample_every: 1
+  val_every: 1
+
+detection:
+  pretrained: false
+  size: 256
+  min_size: 256
+  images_per_batch: 2
+  epochs: 1
+  synthetic_ratios: [0.0, 0.5]
+
+evaluation:
+  fid_dims: 64
+  bootstrap: 100

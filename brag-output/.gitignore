@@ -1,7 +1,0 @@
-# Re-render intermediates and local caches
-brag-render.mp4
-review-*.png
-__pycache__/
-composition/snapshots*/
-composition/.hyperframes/
-composition/node_modules/
