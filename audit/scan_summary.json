@@ -1,0 +1,38 @@
+{
+  "files_scanned": 319,
+  "bytes_scanned": 3791656751,
+  "source_files": 32,
+  "duplicate_groups": 1,
+  "redundant_file_copies": 1,
+  "redundant_bytes": 8002,
+  "files_by_top_level": {
+    ".gitignore": 1,
+    "model_training_Unet.md": 1,
+    "PHASE1_EXECUTION_PLAN.md": 1,
+    "README.md": 1,
+    "requirements.txt": 1,
+    "run_training.cmd": 1,
+    "skills-lock.json": 1,
+    "2D_colorization": 134,
+    "archive": 5,
+    "brag-output": 76,
+    "Colorization_newdata_exp": 90,
+    "RWSC": 7
+  },
+  "excluded_directories": [
+    ".git",
+    "2D_colorization/.mplconfig",
+    "2D_colorization/.project_deps",
+    "2D_colorization/colorization/__pycache__",
+    "2D_colorization/tests/__pycache__",
+    "Colorization_newdata_exp/temp",
+    "audit"
+  ],
+  "errors": [],
+  "limitations": [
+    "Archives hashed as files, not unpacked.",
+    "Exact bytes only; visual similarity is not duplicate identity.",
+    "Redundant bytes are logical file sizes, not guaranteed physical disk savings.",
+    "No source, dataset, checkpoint, or Git state is modified."
+  ]
+}

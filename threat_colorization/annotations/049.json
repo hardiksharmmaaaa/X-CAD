@@ -1,0 +1,35 @@
+{
+  "method": "SAM ViT-B prompted by image-reviewed box/points",
+  "prompt": {
+    "box": [
+      162.26,
+      141.55,
+      244.2,
+      398.93
+    ],
+    "provenance": "Codex visual localization on source contact sheets; SAM supplies the pixel mask.",
+    "points": [
+      [
+        202.43,
+        336.19
+      ]
+    ],
+    "labels": [
+      0
+    ]
+  },
+  "checkpoint": "D:\\2D_Colorization\\X-CAD\\Region_Colorization_exp\\weights\\sam_vit_b_01ec64.pth",
+  "sam_scores": [
+    0.938739001750946,
+    0.9552038311958313,
+    0.9422956705093384
+  ],
+  "selected_candidate": 1,
+  "postprocessing": "largest connected component for this single connected knife",
+  "review": "pending; predicted SAM score is not calibrated X-ray accuracy",
+  "visual_corrections": {
+    "reviewer": "Codex visual review of original source and enlarged mask overlay",
+    "recipe": "annotations/detail_polygon_corrections.json",
+    "note": "Assisted pilot annotations, not independent expert ground truth; some projected overlap remains ambiguous."
+  }
+}

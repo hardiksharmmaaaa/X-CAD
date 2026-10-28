@@ -1,0 +1,9 @@
+{
+  "console_pid": 22608,
+  "opened_at": "2026-09-17T14:31:30.717786+04:00",
+  "launcher": "C:\\Users\\Hardik Sharma\\Desktop\\2D_Colorization\\run_training.cmd",
+  "python": "C:\\Users\\Hardik Sharma\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+  "torch_version": "2.13.0+cu130",
+  "resume_epoch": 26,
+  "visible_console": true
+}

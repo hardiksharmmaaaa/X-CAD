@@ -1,0 +1,765 @@
+﻿[
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\.mplconfig\\fontlist-v3.11.0.json",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\.mplconfig\\fontlist-v3.11.0.json",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\.mplconfig\\fontlist-v390.json",
+        "previous_sha256":  "A60598496C851B3A15B98514B9F3DFDEF7C0D2FB03023CBEB57C2D7C6B1E2BCB",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\.mplconfig\\fontlist-v390.json",
+        "action":  "replace_older_copy",
+        "kept_sha256":  "1668A639291BF89F2E9DC8D77B69068EE88FA9551F51262070B2C6B8DEFE2EF0"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\.project_deps",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\.project_deps",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\analysis\\spanner\\DATA_ANALYSIS.md",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\analysis\\spanner\\DATA_ANALYSIS.md",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\analysis\\spanner\\input_contact_sheet.png",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\analysis\\spanner\\input_contact_sheet.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\analysis\\spanner\\input_inventory.json",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\analysis\\spanner\\input_inventory.json",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\analysis\\spanner\\output_verification.json",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\analysis\\spanner\\output_verification.json",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\analysis\\stcray",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\analysis\\stcray",
+        "action":  "move"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\analysis\\cleanup_verification.json",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\analysis\\cleanup_verification.json",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "196CEC2C4798DAA770325F456F4FFA7DB780CAE8FEECDE5FE9782D702C9378D1"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\analysis\\material_model_verification.json",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\analysis\\material_model_verification.json",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "BA2BECC8924D19C0F2A8EA3109EE65FA87BC814AD10F4C052FE95CC7C6ADBE3A"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\analysis\\README.md",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\analysis\\README.md",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "D1B224C5C691F35F3AD05768EE1980332FD8AB80B8088BC9E92B749B73A051CA"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\analysis\\run_threats_colorization.py",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\analysis\\run_threats_colorization.py",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "35C14ABD67FE871C91F032D86387AED237BFF7A82691FD5B8E32F1724CB1E4AC"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\analysis\\verification.json",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\analysis\\verification.json",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "CC929062549C1C2A10E271E87752D88B23F02A1E7F9372F22687656D3D2A738B"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\analysis\\verify_threats_colorization.py",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\analysis\\verify_threats_colorization.py",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "1A8F4D692B3D678F04D149113DDB79527A56773272A843B56505BEF6934DF103"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\analysis\\volume_inspection.png",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\analysis\\volume_inspection.png",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "68030649AE26367734E0EF03D8D9F537369E8CFBF89891E762F9E5EF62FCBEDD"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\__pycache__\\cli.cpython-310.pyc",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\__pycache__\\cli.cpython-310.pyc",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\__pycache__\\cli.cpython-314.pyc",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\__pycache__\\cli.cpython-314.pyc",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\__pycache__\\cli.cpython-39.pyc",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\__pycache__\\cli.cpython-39.pyc",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\__pycache__\\color_data.cpython-314.pyc",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\__pycache__\\color_data.cpython-314.pyc",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\__pycache__\\color_data.cpython-39.pyc",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\__pycache__\\color_data.cpython-39.pyc",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\__pycache__\\ct_colorization.cpython-310.pyc",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\__pycache__\\ct_colorization.cpython-310.pyc",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\__pycache__\\ct_colorization.cpython-39.pyc",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\__pycache__\\ct_colorization.cpython-39.pyc",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\__pycache__\\ct_projection.cpython-310.pyc",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\__pycache__\\ct_projection.cpython-310.pyc",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\__pycache__\\ct_projection.cpython-39.pyc",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\__pycache__\\ct_projection.cpython-39.pyc",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\__pycache__\\learned_colors.cpython-314.pyc",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\__pycache__\\learned_colors.cpython-314.pyc",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\__pycache__\\learned_colors.cpython-39.pyc",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\__pycache__\\learned_colors.cpython-39.pyc",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\__pycache__\\materials.cpython-314.pyc",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\__pycache__\\materials.cpython-314.pyc",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\__pycache__\\materials.cpython-39.pyc",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\__pycache__\\materials.cpython-39.pyc",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\__pycache__\\screenshots.cpython-310.pyc",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\__pycache__\\screenshots.cpython-310.pyc",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\__pycache__\\screenshots.cpython-314.pyc",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\__pycache__\\screenshots.cpython-314.pyc",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\__pycache__\\screenshots.cpython-39.pyc",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\__pycache__\\screenshots.cpython-39.pyc",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\__pycache__\\stcray.cpython-39.pyc",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\__pycache__\\stcray.cpython-39.pyc",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\__pycache__\\__init__.cpython-310.pyc",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\__pycache__\\__init__.cpython-310.pyc",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\__pycache__\\__init__.cpython-314.pyc",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\__pycache__\\__init__.cpython-314.pyc",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\__pycache__\\__init__.cpython-39.pyc",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\__pycache__\\__init__.cpython-39.pyc",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\cli.py",
+        "previous_sha256":  "3492C63901F586329B58389BF390A049DD36E40631753F4A6097C6AA7865E81C",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\cli.py",
+        "action":  "replace_older_copy",
+        "kept_sha256":  "9E27FDDAE29FA180328049EEA4A3656010536A294CD00CEA189B8EA467915A63"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\color_data.py",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\color_data.py",
+        "action":  "move"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\ct_colorization.py",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\ct_colorization.py",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "B3923EECB847E4D900090F0C1D8DD8B4B42B2CC4C45C5618D2DC1825F6450E82"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\ct_projection.py",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\ct_projection.py",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "732DC8D86A4278ADC97E1CADC8B03EFA8482151679F91EB339E013BA156C681F"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\learned_colors.py",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\learned_colors.py",
+        "action":  "move"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\materials.py",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\materials.py",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "6D1428026CE0FCC8D4E512ED782DCE9D7DF2B425ADC092334F8F123335C9045D"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\screenshots.py",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\screenshots.py",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "8BDEEE967C6598ADA713B6F2DA68FC8AD1109208874EBFE58CCCFDD34C92CAB0"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\stcray.py",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\stcray.py",
+        "action":  "move"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\colorization\\__init__.py",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\colorization\\__init__.py",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "D42F3EF74FBDD16435859FFCF628CCBC8E8652C38D4B60DCF238A1E86EBD90B8"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\color_dataset",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\color_dataset",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\Data",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\Data",
+        "action":  "move"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\docs\\CT_Analysis.md",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\docs\\CT_Analysis.md",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "E5FF4DCB52A47F0A7F5BFE0ED10253F5BE0B83795868AAF47ACF1A6637963D7E"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\docs\\Deep_Learning_Colorization_Guide.md",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\docs\\Deep_Learning_Colorization_Guide.md",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "58C16528DE8416989DA2E9141A610A770C97C521FF5C3E05F70D846437050DFD"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\docs\\Learned_Colorization_Guide.md",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\docs\\Learned_Colorization_Guide.md",
+        "action":  "move"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\docs\\Spanner_Colorization_Manual.docx",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\docs\\Spanner_Colorization_Manual.docx",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "63387A7AFB2D6D9164B7A86148AEC6BDE09BE74B500A4F6B0DB9C439541E4AAC"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\material_dataset\\threats_unet\\images",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\material_dataset\\threats_unet\\images",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\material_dataset\\threats_unet\\masks",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\material_dataset\\threats_unet\\masks",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\material_dataset\\threats_unet\\annotation_index.csv",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\material_dataset\\threats_unet\\annotation_index.csv",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\material_dataset\\threats_unet\\manifest_template.csv",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\material_dataset\\threats_unet\\manifest_template.csv",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\material_dataset\\threats_unet\\README.md",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\material_dataset\\threats_unet\\README.md",
+        "action":  "move"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\material_dataset\\manifest_template.csv",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\material_dataset\\manifest_template.csv",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "DDEFBB8F5EFC2E88A10A5BE1B009147F2E182AF6B729E0B639F18ECF87F2084B"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\material_dataset\\README.md",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\material_dataset\\README.md",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "80EDDD52B370D3CB09B4CDFDE242FAB047C51CC0C231A771D775655CA0B484E8"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\outputs",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\outputs",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\STCray_data",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\STCray_data",
+        "action":  "move"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\tests\\test_colorize_rendered_views.py",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\tests\\test_colorize_rendered_views.py",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "40739803BBD02F8D78D3D5C983DF88A66B76D2F6B34C2ECDCF441D4BDD952E56"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\tests\\test_learned_colors.py",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\tests\\test_learned_colors.py",
+        "action":  "move"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\tests\\test_material_segmentation.py",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\tests\\test_material_segmentation.py",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "CD5FFCCB562001582D7F37587485A57731C3049AADA0DD9ACEBBDEDCCDAC17C7"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\tests\\test_projection_workflow.py",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\tests\\test_projection_workflow.py",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "CFE2EA25E96A02716951A79FB3499810022274568346C170C55F4EC477E069A3"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\tests\\test_stcray.py",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\tests\\test_stcray.py",
+        "action":  "move"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\.gitignore",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\.gitignore",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "92092D3603BB76CDFFB2E923A179648933ED6AE0103BCC848EA1E4DE0F402880"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\README.md",
+        "previous_sha256":  "A343B2E43013E64D403C70749EEE5F78F6AF334BE15DF41983F25867A49B76D1",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\README.md",
+        "action":  "replace_older_copy",
+        "kept_sha256":  "2910D27CFBC3EE3842F59DDF90B48B38F4884FB0912D5213456B75FAC4F50766"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\requirements-ml.txt",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\requirements-ml.txt",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "4821BD8B2B781432808CEE888C835F9A69E33CB755A49A20B17CB845770A6DF8"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\requirements.txt",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\requirements.txt",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "B3AA2074157A213CC2649C4457D6C99C22C163958DD55CE6F31FAC0C2510E306"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\2D_colorization\\run.py",
+        "source":  "D:\\2D_Colorization\\2D_colorization\\run.py",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "91DB746035C76028C797E8A53F4EB96ABE99BCC29990A22E979CEFAFF07B82CD"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\fonts",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\fonts",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\audio-data.js",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\audio-data.js",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\audio-data.json",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\audio-data.json",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\gsap.min.js",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\gsap.min.js",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\music.mp3",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\music.mp3",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\reveal.ogg",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\reveal.ogg",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\scan.ogg",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\scan.ogg",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\scissors-0-color.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\scissors-0-color.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\scissors-0-preview.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\scissors-0-preview.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\scissors-1-color.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\scissors-1-color.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\scissors-1-preview.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\scissors-1-preview.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\scissors-2-color.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\scissors-2-color.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\scissors-2-preview.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\scissors-2-preview.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\scissors-3-color.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\scissors-3-color.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\scissors-3-preview.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\scissors-3-preview.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\scissors-4-color.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\scissors-4-color.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\scissors-4-preview.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\scissors-4-preview.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\scissors-5-color.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\scissors-5-color.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\scissors-5-preview.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\scissors-5-preview.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\wrenches-0-color.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\wrenches-0-color.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\wrenches-0-preview.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\wrenches-0-preview.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\wrenches-1-color.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\wrenches-1-color.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\wrenches-1-preview.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\wrenches-1-preview.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\wrenches-2-color.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\wrenches-2-color.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\wrenches-2-preview.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\wrenches-2-preview.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\wrenches-3-color.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\wrenches-3-color.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\wrenches-3-preview.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\wrenches-3-preview.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\wrenches-4-color.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\wrenches-4-color.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\wrenches-4-preview.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\wrenches-4-preview.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\wrenches-5-color.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\wrenches-5-color.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\assets\\wrenches-5-preview.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\assets\\wrenches-5-preview.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\snapshots",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\snapshots",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\snapshots-final",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\snapshots-final",
+        "action":  "move"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\AGENTS.md",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\AGENTS.md",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "6361E5D1B78020E6A17A9C31685104D78CB538A080907CA21FD6F88EC21B7FD3"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\CLAUDE.md",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\CLAUDE.md",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "6361E5D1B78020E6A17A9C31685104D78CB538A080907CA21FD6F88EC21B7FD3"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\design.md",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\design.md",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "D6A1F41734A2D0DE319A129591FE98D43D6F90C3D364F56E3520E393F7CAF994"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\hyperframes.json",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\hyperframes.json",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "53DBCE1E19AA713CBB12EE0BC4D206143B45AB15E6FFBFCAA8F69572D4D24D50"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\index.html",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\index.html",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "1457446A85AF955A2CDC4F896E6EDE3EF1F33BDDFDBCC1B2EF52ACAC6EB078B8"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\index.motion.json",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\index.motion.json",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "27F2489DEFF1DF0ED749F73D3DFBE7E41C486D12636C3DDAE82D5F9CA63EC098"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\meta.json",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\meta.json",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "ECC4000C412D7E16EFCCF06E4A1DD57F608A2ED4F1B47BE550E0D2E79A01F287"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition\\package.json",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition\\package.json",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "A9F74644A345000AA64F5A5C451DBBB255F2482D57F53B70F09520AAD675A491"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\brag-output\\audio-verification.json",
+        "source":  "D:\\2D_Colorization\\brag-output\\audio-verification.json",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "885D2F062CCBC8DF18FD495B77ECF723B96ED276EC4E115E6835FF2F5E11924D"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\brag-output\\brag-plan.md",
+        "source":  "D:\\2D_Colorization\\brag-output\\brag-plan.md",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "2A3ACA01C131D727E8C30F108530C90984644A11DED8318EC7B7EA4EDAAF2D1D"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\brag-render.mp4",
+        "source":  "D:\\2D_Colorization\\brag-output\\brag-render.mp4",
+        "action":  "move"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\brag-output\\brag.jpg",
+        "source":  "D:\\2D_Colorization\\brag-output\\brag.jpg",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "5C0E4EEA12E25F2E471A2136A734C685D81A5CCC1D42A71CB6C35B6B474AA568"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\brag-output\\brag.mp4",
+        "source":  "D:\\2D_Colorization\\brag-output\\brag.mp4",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "8177FD50C973234973D023432B08F74075C5F5E7E885EB6C502630BA0A9986D1"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\brag-output\\build_composition.py",
+        "source":  "D:\\2D_Colorization\\brag-output\\build_composition.py",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "5A1C13FA5ACD9D25510693DF5D347C47F1C36594BF859E1AB3773DB559B1FA78"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\brag-output\\check-report.json",
+        "source":  "D:\\2D_Colorization\\brag-output\\check-report.json",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "D5308AB0423194FFC1849D65EBFADE1A5B882CFE448134A6974B662D99CDF2D6"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\brag-output\\composition-brief.md",
+        "source":  "D:\\2D_Colorization\\brag-output\\composition-brief.md",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "3C7DF61D46D62FA725A505844C79D6D8E3F24EFB7093C002FEF691F958490B89"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\copy_to_repo.py",
+        "source":  "D:\\2D_Colorization\\brag-output\\copy_to_repo.py",
+        "action":  "move"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\brag-output\\finalize.py",
+        "source":  "D:\\2D_Colorization\\brag-output\\finalize.py",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "F3E4104FD71F5A026A52108C12EB6C08C6285481BC25E14B3C6183E07D84CB7C"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\brag-output\\hf.ps1",
+        "source":  "D:\\2D_Colorization\\brag-output\\hf.ps1",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "362CE2A515951B473BDD984FBD119EA20A6F47E6A5903A6C6F96E1AFAF1C5733"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\brag-output\\keyframes-report.json",
+        "source":  "D:\\2D_Colorization\\brag-output\\keyframes-report.json",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "C13275FE79B6F28A23054DAA14555F682A0100083C7B32644AF443A3E5FB805E"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\brag-output\\README.md",
+        "source":  "D:\\2D_Colorization\\brag-output\\README.md",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "712FCC236A8769EDC83084BDC9B5CE5E69EED1F7A2FC0E77694998817BD6D246"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\review-0.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\review-0.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\review-1.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\review-1.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\review-2.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\review-2.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\review-3.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\review-3.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\review-4.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\review-4.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\review-5.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\review-5.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\review-6.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\review-6.png",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\brag-output\\review-7.png",
+        "source":  "D:\\2D_Colorization\\brag-output\\review-7.png",
+        "action":  "move"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\brag-output\\review-contact-sheet.jpg",
+        "source":  "D:\\2D_Colorization\\brag-output\\review-contact-sheet.jpg",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "419418ADE895381FEF0484454495B7EEF68C298C48D157EBC53D187AC4909815"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\brag-output\\share-copy.txt",
+        "source":  "D:\\2D_Colorization\\brag-output\\share-copy.txt",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "E9600374B31D194D020A6E84C95446177F9822832AE4CA0D992695915733F47E"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\brag-output\\verification.json",
+        "source":  "D:\\2D_Colorization\\brag-output\\verification.json",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "32E311FB48DF5EBD6C37F82ED7BC384353F39E828CCDD7492B5E2C97DD83D7A9"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\brag-output\\watch.html",
+        "source":  "D:\\2D_Colorization\\brag-output\\watch.html",
+        "action":  "remove_verified_duplicate",
+        "sha256":  "DB1F8AAD9FEF855E35F3D395867C5DC4FD268FE155126EF1D79DBAD4B9981169"
+    },
+    {
+        "retained":  "D:\\2D_Colorization\\X-CAD\\brag-output\\brag.mp4",
+        "source":  "D:\\2D_Colorization\\pitch-demo.mp4",
+        "action":  "remove_verified_duplicate"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\Colorization_newdata_exp",
+        "source":  "D:\\2D_Colorization\\Colorization_newdata_exp",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\model_training_Unet.md",
+        "source":  "D:\\2D_Colorization\\model_training_Unet.md",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\run_training.cmd",
+        "source":  "D:\\2D_Colorization\\run_training.cmd",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\skills-lock.json",
+        "source":  "D:\\2D_Colorization\\skills-lock.json",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\archive",
+        "source":  "D:\\2D_Colorization\\archive",
+        "action":  "move"
+    },
+    {
+        "destination":  "D:\\2D_Colorization\\X-CAD\\audit",
+        "source":  "D:\\2D_Colorization\\audit",
+        "action":  "move"
+    }
+]

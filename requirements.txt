@@ -1,5 +1,2 @@
-# X-CLAD v2 application, training, and evaluation dependencies
--r v2/requirements.txt
-
-# 3D pseudo-colorization preprocessing
-SimpleITK>=2.3.0
+# Active mask-guided threat colorization dependencies.
+-r threat_colorization/requirements.txt

@@ -1,1 +1,0 @@
-sample_id,domain,dataset_release,object_id,class_id,scan_id,split,image_path,mask_path,source_volume_path,view_id,projection_geometry,rotation_quaternion,voxel_spacing,preprocessing_version,sha256

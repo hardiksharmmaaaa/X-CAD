@@ -84,5 +84,6 @@ multirun/
 work/
 work_*/
 .pytest_tmp/
+.demo_tmp/
 *.log
 

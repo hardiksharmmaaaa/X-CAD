@@ -1,0 +1,167 @@
+[
+  {
+    "name": "PocketKnife2 1.png",
+    "shape": [
+      951,
+      1562,
+      3
+    ],
+    "same_bytes_as_existing_CT": true,
+    "matches_training": false,
+    "channel_difference_fraction": 0.0002793743629927928
+  },
+  {
+    "name": "PocketKnife2 2.png",
+    "shape": [
+      951,
+      1562,
+      3
+    ],
+    "same_bytes_as_existing_CT": true,
+    "matches_training": false,
+    "channel_difference_fraction": 0.00031034115985464455
+  },
+  {
+    "name": "PocketKnife2 3.png",
+    "shape": [
+      951,
+      1562,
+      3
+    ],
+    "same_bytes_as_existing_CT": true,
+    "matches_training": false,
+    "channel_difference_fraction": 0.00032245860210493435
+  },
+  {
+    "name": "PocketKnife2 4.png",
+    "shape": [
+      951,
+      1562,
+      3
+    ],
+    "same_bytes_as_existing_CT": true,
+    "matches_training": false,
+    "channel_difference_fraction": 0.00030428243872949963
+  },
+  {
+    "name": "PocketKnife2 5.png",
+    "shape": [
+      951,
+      1562,
+      3
+    ],
+    "same_bytes_as_existing_CT": true,
+    "matches_training": false,
+    "channel_difference_fraction": 0.0002611981996173581
+  },
+  {
+    "name": "PocketKnife2 6.png",
+    "shape": [
+      951,
+      1562,
+      3
+    ],
+    "same_bytes_as_existing_CT": true,
+    "matches_training": false,
+    "channel_difference_fraction": 0.000311687542326899
+  },
+  {
+    "name": "PocketKnife2 7.png",
+    "shape": [
+      951,
+      1562,
+      3
+    ],
+    "same_bytes_as_existing_CT": true,
+    "matches_training": false,
+    "channel_difference_fraction": 0.00029216499647920983
+  },
+  {
+    "name": "PocketKnife2 8.png",
+    "shape": [
+      951,
+      1562,
+      3
+    ],
+    "same_bytes_as_existing_CT": true,
+    "matches_training": false,
+    "channel_difference_fraction": 0.00029957010007660914
+  },
+  {
+    "name": "PocketKnife2 9.png",
+    "shape": [
+      951,
+      1562,
+      3
+    ],
+    "same_bytes_as_existing_CT": true,
+    "matches_training": false,
+    "channel_difference_fraction": 0.00028543308411793774
+  },
+  {
+    "name": "PocketKnife2 10.png",
+    "shape": [
+      951,
+      1562,
+      3
+    ],
+    "same_bytes_as_existing_CT": true,
+    "matches_training": false,
+    "channel_difference_fraction": 0.000311687542326899
+  },
+  {
+    "name": "PocketKnife2 11.png",
+    "shape": [
+      951,
+      1562,
+      3
+    ],
+    "same_bytes_as_existing_CT": true,
+    "matches_training": false,
+    "channel_difference_fraction": 0.0003298637057023337
+  },
+  {
+    "name": "PocketKnife2 12.png",
+    "shape": [
+      951,
+      1562,
+      3
+    ],
+    "same_bytes_as_existing_CT": true,
+    "matches_training": false,
+    "channel_difference_fraction": 0.0003130339247991534
+  },
+  {
+    "name": "PocketKnife2 13.png",
+    "shape": [
+      951,
+      1562,
+      3
+    ],
+    "same_bytes_as_existing_CT": true,
+    "matches_training": false,
+    "channel_difference_fraction": 0.0002611981996173581
+  },
+  {
+    "name": "PocketKnife2 14.png",
+    "shape": [
+      951,
+      1562,
+      3
+    ],
+    "same_bytes_as_existing_CT": true,
+    "matches_training": false,
+    "channel_difference_fraction": 0.00028677946659019213
+  },
+  {
+    "name": "PocketKnife2 15.png",
+    "shape": [
+      951,
+      1562,
+      3
+    ],
+    "same_bytes_as_existing_CT": true,
+    "matches_training": false,
+    "channel_difference_fraction": 0.0003163998809797895
+  }
+]

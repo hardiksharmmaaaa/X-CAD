@@ -33,9 +33,9 @@ The default `python` on this machine does not contain the ML/API dependencies. U
 ## Use it
 
 1. Upload a PNG/JPEG threat image. Transparent PNGs retain their alpha; opaque files receive a candidate foreground mask.
-2. Upload the baggage PNG/JPEG. Both originals and the U-Net-generated threat remain visible.
-3. Choose a background-removal method if needed. Open **Refine cutout**, use Keep/Remove brushes, and select **Use this cutout**. Alternatively, review the candidate and check **I've reviewed the cutout**.
-4. Drag the threat, resize from its corners, and rotate with the handle or numeric controls. Arrow keys move by 1 pixel; Shift+arrow moves by 10.
+2. Review the threat mask. Open **Refine threat region**; use a SAM box proposal for a full scan and Keep/Remove brushes for corrections. Exclude viewer text, axes and background; preserve the complete threat and its holes.
+3. Accept the mask and select **Colorize selected region**. Compare the brightness input and prediction without needing a baggage image. Mask edits invalidate the prediction and require recolorization.
+4. Optionally upload baggage, select **Placement**, drag the threat, resize from its corners, and rotate with the handle or numeric controls. Arrow keys move by 1 pixel; Shift+arrow moves by 10.
 5. Select **X-ray blend** or **Color overlay**, adjust strength/edge softness, and click **Render composite**.
 6. Compare with the original. Export the PNG or download the ZIP with images, masks, and provenance.
 
@@ -43,15 +43,22 @@ The Placement tab is an opaque positioning draft. The Composite and Compare tabs
 
 ## Existing model
 
-The backend imports `../../../2D_colorization/colorization/learned_colors.py`, calls `load_checkpoint()` and `infer_image()`, and uses `../../outputs/knife_scratch_256_seed42/best.pt` with `knife_xray` style. It keeps the original normalization, model architecture and luminance reconstruction. The model loads once per worker and uses CUDA when available.
+The backend imports `../../../threat_colorization/src/threat_colorization/cli.py` and uses its `RegionUNet` and `infer()` implementation with `../../../threat_colorization/outputs/region_scratch_256_seed42/final.pt`. This is the region checkpoint trained from random initialization for 150 epochs on all 52 knife X-rays. It requires a nonempty, non-full-image threat mask and preserves the experiment's Lab normalization, tight crop, mask-weighted resize and luminance reconstruction. The model loads once per worker and uses CUDA when available.
+
+Day 1 verification (21 October 2026): eight backend tests, frontend production build, and two live browser workflow tests passed. A shared CT input produced exactly the same pixels through HTTP inference as the frozen offline pilot output (maximum channel difference zero). `../../../DL_Proj/results.html` contains the broader 17-checkpoint comparison; `../../../DL_Proj/start_demo.ps1` launches this app with temporary files on D:. The comparison page also passed a desktop/mobile browser test covering images, model seeds, view changes and zoom.
+
+The earlier whole-image `knife_scratch_256_seed42/best.pt` is a different checkpoint and is not compatible with the current region worker. `COLORIZATION_AUDIT.md` records that earlier workflow. Current [region audit](../../../Region_Colorization_exp/reports/inference_audit_20261001/index.html) and [15-image CT results](../../../Region_Colorization_exp/reports/validation_pocket_knife_20261001/index.html) document exact app/model parity and persistent view-dependent colors on CT screenshots. There are no paired color targets for those screenshots, so these are qualitative development results, not color accuracy scores.
+
+See the [research plan](../../../Region_Colorization_exp/RESEARCH_PLAN.md) for the proposed CT projection, controlled blur and part-guided colorization work. Those methods are not yet integrated into this app. Raw inputs, model/SAM weights and runtime storage are supplied locally and are not included in a source checkout.
 
 Optional server environment variables:
 
 | Variable | Purpose |
 | --- | --- |
 | `COLORIZATION_PYTHON` | Interpreter used by the PowerShell launcher |
-| `COLORIZATION_SOURCE` | Directory containing the shared `colorization` package |
-| `COLORIZATION_CHECKPOINT` | Compatible learned-Lab U-Net checkpoint containing `knife_xray` |
+| `REGION_COLORIZATION_SOURCE` | Directory containing the region experiment's `run.py`, `data.py` and `model.py` |
+| `COLORIZATION_CHECKPOINT` | Compatible `region_lab_unet_v1` checkpoint; defaults to the region experiment's `final.pt` |
+| `SAM_CHECKPOINT` | SAM ViT-B weights used for optional box-based mask proposals |
 | `BAGGAGE_STORAGE` | Local asset/database directory; default `app/storage` |
 
 Uploads, masks, results and SQLite metadata persist in `storage/`. The browser's current editing session is not restored after a page reload; export the project bundle before leaving. Bundle import is not implemented. The ZIP includes the normalized baggage, full colorized source, source mask, cutout, placed mask, composite and JSON recipe.

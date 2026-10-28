@@ -1,0 +1,653 @@
+Audited 1000 color images
+Audited 2000 color images
+Audited 3000 color images
+Audited 4000 color images
+Audited 5000 color images
+Audited 6000 color images
+Audited 7000 color images
+Audited 8000 color images
+Audited 9000 color images
+Audited 10000 color images
+Audited 11000 color images
+Audited 12000 color images
+Audited 13000 color images
+Audited 14000 color images
+Audited 15000 color images
+Audited 16000 color images
+Audited 17000 color images
+Audited 18000 color images
+Audited 19000 color images
+Audited 20000 color images
+Audited 21000 color images
+Audited 22000 color images
+Audited 23000 color images
+Audited 24000 color images
+Audited 25000 color images
+Audited 26000 color images
+Audited 27000 color images
+Audited 28000 color images
+Audited 29000 color images
+Audited 30000 color images
+Audited 31000 color images
+Audited 32000 color images
+Audited 33000 color images
+Audited 34000 color images
+Audited 35000 color images
+Audited 36000 color images
+Audited 37000 color images
+Audited 38000 color images
+Audited 39000 color images
+Audited 40000 color images
+Audited 41000 color images
+Audited 42000 color images
+Audited 43000 color images
+Audited 44000 color images
+Audited 45000 color images
+Epoch 1, batch 100/2379: ab MAE 0.07019
+Epoch 1, batch 200/2379: ab MAE 0.06428
+Epoch 1, batch 300/2379: ab MAE 0.06188
+Epoch 1, batch 400/2379: ab MAE 0.06026
+Epoch 1, batch 500/2379: ab MAE 0.05906
+Epoch 1, batch 600/2379: ab MAE 0.05786
+Epoch 1, batch 700/2379: ab MAE 0.05638
+Epoch 1, batch 800/2379: ab MAE 0.05506
+Epoch 1, batch 900/2379: ab MAE 0.05391
+Epoch 1, batch 1000/2379: ab MAE 0.05284
+Epoch 1, batch 1100/2379: ab MAE 0.05189
+Epoch 1, batch 1200/2379: ab MAE 0.05103
+Epoch 1, batch 1300/2379: ab MAE 0.05023
+Epoch 1, batch 1400/2379: ab MAE 0.04958
+Epoch 1, batch 1500/2379: ab MAE 0.04893
+Epoch 1, batch 1600/2379: ab MAE 0.04836
+Epoch 1, batch 1700/2379: ab MAE 0.04785
+Epoch 1, batch 1800/2379: ab MAE 0.04733
+Epoch 1, batch 1900/2379: ab MAE 0.04682
+Epoch 1, batch 2000/2379: ab MAE 0.04639
+Epoch 1, batch 2100/2379: ab MAE 0.04597
+Epoch 1, batch 2200/2379: ab MAE 0.04560
+Epoch 1, batch 2300/2379: ab MAE 0.04526
+Epoch 1/50: train ab MAE 0.04501; val 0.03758
+Epoch 2, batch 100/2379: ab MAE 0.03681
+Epoch 2, batch 200/2379: ab MAE 0.03692
+Epoch 2, batch 300/2379: ab MAE 0.03727
+Epoch 2, batch 400/2379: ab MAE 0.03679
+Epoch 2, batch 500/2379: ab MAE 0.03651
+Epoch 2, batch 600/2379: ab MAE 0.03629
+Epoch 2, batch 700/2379: ab MAE 0.03623
+Epoch 2, batch 800/2379: ab MAE 0.03603
+Epoch 2, batch 900/2379: ab MAE 0.03593
+Epoch 2, batch 1000/2379: ab MAE 0.03581
+Epoch 2, batch 1100/2379: ab MAE 0.03564
+Epoch 2, batch 1200/2379: ab MAE 0.03555
+Epoch 2, batch 1300/2379: ab MAE 0.03545
+Epoch 2, batch 1400/2379: ab MAE 0.03533
+Epoch 2, batch 1500/2379: ab MAE 0.03523
+Epoch 2, batch 1600/2379: ab MAE 0.03513
+Epoch 2, batch 1700/2379: ab MAE 0.03506
+Epoch 2, batch 1800/2379: ab MAE 0.03497
+Epoch 2, batch 1900/2379: ab MAE 0.03490
+Epoch 2, batch 2000/2379: ab MAE 0.03483
+Epoch 2, batch 2100/2379: ab MAE 0.03474
+Epoch 2, batch 2200/2379: ab MAE 0.03464
+Epoch 2, batch 2300/2379: ab MAE 0.03454
+Epoch 2/50: train ab MAE 0.03449; val 0.03172
+Epoch 3, batch 100/2379: ab MAE 0.03210
+Epoch 3, batch 200/2379: ab MAE 0.03219
+Epoch 3, batch 300/2379: ab MAE 0.03229
+Epoch 3, batch 400/2379: ab MAE 0.03213
+Epoch 3, batch 500/2379: ab MAE 0.03208
+Epoch 3, batch 600/2379: ab MAE 0.03210
+Epoch 3, batch 700/2379: ab MAE 0.03207
+Epoch 3, batch 800/2379: ab MAE 0.03194
+Epoch 3, batch 900/2379: ab MAE 0.03181
+Epoch 3, batch 1000/2379: ab MAE 0.03184
+Epoch 3, batch 1100/2379: ab MAE 0.03178
+Epoch 3, batch 1200/2379: ab MAE 0.03175
+Epoch 3, batch 1300/2379: ab MAE 0.03167
+Epoch 3, batch 1400/2379: ab MAE 0.03158
+Epoch 3, batch 1500/2379: ab MAE 0.03157
+Epoch 3, batch 1600/2379: ab MAE 0.03152
+Epoch 3, batch 1700/2379: ab MAE 0.03148
+Epoch 3, batch 1800/2379: ab MAE 0.03142
+Epoch 3, batch 1900/2379: ab MAE 0.03136
+Epoch 3, batch 2000/2379: ab MAE 0.03131
+Epoch 3, batch 2100/2379: ab MAE 0.03125
+Epoch 3, batch 2200/2379: ab MAE 0.03121
+Epoch 3, batch 2300/2379: ab MAE 0.03116
+Epoch 3/50: train ab MAE 0.03114; val 0.03132
+Epoch 4, batch 100/2379: ab MAE 0.02984
+Epoch 4, batch 200/2379: ab MAE 0.02970
+Epoch 4, batch 300/2379: ab MAE 0.02975
+Epoch 4, batch 400/2379: ab MAE 0.02982
+Epoch 4, batch 500/2379: ab MAE 0.02982
+Epoch 4, batch 600/2379: ab MAE 0.02979
+Epoch 4, batch 700/2379: ab MAE 0.02976
+Epoch 4, batch 800/2379: ab MAE 0.02974
+Epoch 4, batch 900/2379: ab MAE 0.02972
+Epoch 4, batch 1000/2379: ab MAE 0.02958
+Epoch 4, batch 1100/2379: ab MAE 0.02957
+Epoch 4, batch 1200/2379: ab MAE 0.02962
+Epoch 4, batch 1300/2379: ab MAE 0.02959
+Epoch 4, batch 1400/2379: ab MAE 0.02951
+Epoch 4, batch 1500/2379: ab MAE 0.02948
+Epoch 4, batch 1600/2379: ab MAE 0.02945
+Epoch 4, batch 1700/2379: ab MAE 0.02944
+Epoch 4, batch 1800/2379: ab MAE 0.02944
+Epoch 4, batch 1900/2379: ab MAE 0.02941
+Epoch 4, batch 2000/2379: ab MAE 0.02938
+Epoch 4, batch 2100/2379: ab MAE 0.02935
+Epoch 4, batch 2200/2379: ab MAE 0.02931
+Epoch 4, batch 2300/2379: ab MAE 0.02926
+Epoch 4/50: train ab MAE 0.02928; val 0.02875
+Epoch 5, batch 100/2379: ab MAE 0.02883
+Epoch 5, batch 200/2379: ab MAE 0.02865
+Epoch 5, batch 300/2379: ab MAE 0.02852
+Epoch 5, batch 400/2379: ab MAE 0.02838
+Epoch 5, batch 500/2379: ab MAE 0.02832
+Epoch 5, batch 600/2379: ab MAE 0.02839
+Epoch 5, batch 700/2379: ab MAE 0.02839
+Epoch 5, batch 800/2379: ab MAE 0.02836
+Epoch 5, batch 900/2379: ab MAE 0.02832
+Epoch 5, batch 1000/2379: ab MAE 0.02820
+Epoch 5, batch 1100/2379: ab MAE 0.02815
+Epoch 5, batch 1200/2379: ab MAE 0.02810
+Epoch 5, batch 1300/2379: ab MAE 0.02810
+Epoch 5, batch 1400/2379: ab MAE 0.02804
+Epoch 5, batch 1500/2379: ab MAE 0.02799
+Epoch 5, batch 1600/2379: ab MAE 0.02797
+Epoch 5, batch 1700/2379: ab MAE 0.02799
+Epoch 5, batch 1800/2379: ab MAE 0.02801
+Epoch 5, batch 1900/2379: ab MAE 0.02798
+Epoch 5, batch 2000/2379: ab MAE 0.02795
+Epoch 5, batch 2100/2379: ab MAE 0.02795
+Epoch 5, batch 2200/2379: ab MAE 0.02792
+Epoch 5, batch 2300/2379: ab MAE 0.02792
+Epoch 5/50: train ab MAE 0.02788; val 0.02650
+Epoch 6, batch 100/2379: ab MAE 0.02711
+Epoch 6, batch 200/2379: ab MAE 0.02712
+Epoch 6, batch 300/2379: ab MAE 0.02712
+Epoch 6, batch 400/2379: ab MAE 0.02708
+Epoch 6, batch 500/2379: ab MAE 0.02716
+Epoch 6, batch 600/2379: ab MAE 0.02704
+Epoch 6, batch 700/2379: ab MAE 0.02709
+Epoch 6, batch 800/2379: ab MAE 0.02709
+Epoch 6, batch 900/2379: ab MAE 0.02707
+Epoch 6, batch 1000/2379: ab MAE 0.02703
+Epoch 6, batch 1100/2379: ab MAE 0.02700
+Epoch 6, batch 1200/2379: ab MAE 0.02700
+Epoch 6, batch 1300/2379: ab MAE 0.02697
+Epoch 6, batch 1400/2379: ab MAE 0.02695
+Epoch 6, batch 1500/2379: ab MAE 0.02698
+Epoch 6, batch 1600/2379: ab MAE 0.02697
+Epoch 6, batch 1700/2379: ab MAE 0.02695
+Epoch 6, batch 1800/2379: ab MAE 0.02691
+Epoch 6, batch 1900/2379: ab MAE 0.02688
+Epoch 6, batch 2000/2379: ab MAE 0.02686
+Epoch 6, batch 2100/2379: ab MAE 0.02683
+Epoch 6, batch 2200/2379: ab MAE 0.02681
+Epoch 6, batch 2300/2379: ab MAE 0.02679
+Epoch 6/50: train ab MAE 0.02677; val 0.02538
+Epoch 7, batch 100/2379: ab MAE 0.02661
+Epoch 7, batch 200/2379: ab MAE 0.02631
+Epoch 7, batch 300/2379: ab MAE 0.02632
+Epoch 7, batch 400/2379: ab MAE 0.02629
+Epoch 7, batch 500/2379: ab MAE 0.02620
+Epoch 7, batch 600/2379: ab MAE 0.02618
+Epoch 7, batch 700/2379: ab MAE 0.02610
+Epoch 7, batch 800/2379: ab MAE 0.02612
+Epoch 7, batch 900/2379: ab MAE 0.02606
+Epoch 7, batch 1000/2379: ab MAE 0.02601
+Epoch 7, batch 1100/2379: ab MAE 0.02597
+Epoch 7, batch 1200/2379: ab MAE 0.02595
+Epoch 7, batch 1300/2379: ab MAE 0.02593
+Epoch 7, batch 1400/2379: ab MAE 0.02592
+Epoch 7, batch 1500/2379: ab MAE 0.02592
+Epoch 7, batch 1600/2379: ab MAE 0.02591
+Epoch 7, batch 1700/2379: ab MAE 0.02588
+Epoch 7, batch 1800/2379: ab MAE 0.02585
+Epoch 7, batch 1900/2379: ab MAE 0.02585
+Epoch 7, batch 2000/2379: ab MAE 0.02584
+Epoch 7, batch 2100/2379: ab MAE 0.02580
+Epoch 7, batch 2200/2379: ab MAE 0.02580
+Epoch 7, batch 2300/2379: ab MAE 0.02580
+Epoch 7/50: train ab MAE 0.02582; val 0.02484
+Epoch 8, batch 100/2379: ab MAE 0.02545
+Epoch 8, batch 200/2379: ab MAE 0.02536
+Epoch 8, batch 300/2379: ab MAE 0.02553
+Epoch 8, batch 400/2379: ab MAE 0.02539
+Epoch 8, batch 500/2379: ab MAE 0.02535
+Epoch 8, batch 600/2379: ab MAE 0.02532
+Epoch 8, batch 700/2379: ab MAE 0.02530
+Epoch 8, batch 800/2379: ab MAE 0.02528
+Epoch 8, batch 900/2379: ab MAE 0.02529
+Epoch 8, batch 1000/2379: ab MAE 0.02524
+Epoch 8, batch 1100/2379: ab MAE 0.02523
+Epoch 8, batch 1200/2379: ab MAE 0.02518
+Epoch 8, batch 1300/2379: ab MAE 0.02514
+Epoch 8, batch 1400/2379: ab MAE 0.02508
+Epoch 8, batch 1500/2379: ab MAE 0.02505
+Epoch 8, batch 1600/2379: ab MAE 0.02506
+Epoch 8, batch 1700/2379: ab MAE 0.02502
+Epoch 8, batch 1800/2379: ab MAE 0.02501
+Epoch 8, batch 1900/2379: ab MAE 0.02501
+Epoch 8, batch 2000/2379: ab MAE 0.02501
+Epoch 8, batch 2100/2379: ab MAE 0.02498
+Epoch 8, batch 2200/2379: ab MAE 0.02499
+Epoch 8, batch 2300/2379: ab MAE 0.02499
+Epoch 8/50: train ab MAE 0.02498; val 0.02492
+Epoch 9, batch 100/2379: ab MAE 0.02430
+Epoch 9, batch 200/2379: ab MAE 0.02461
+Epoch 9, batch 300/2379: ab MAE 0.02458
+Epoch 9, batch 400/2379: ab MAE 0.02458
+Epoch 9, batch 500/2379: ab MAE 0.02462
+Epoch 9, batch 600/2379: ab MAE 0.02458
+Epoch 9, batch 700/2379: ab MAE 0.02459
+Epoch 9, batch 800/2379: ab MAE 0.02459
+Epoch 9, batch 900/2379: ab MAE 0.02463
+Epoch 9, batch 1000/2379: ab MAE 0.02460
+Epoch 9, batch 1100/2379: ab MAE 0.02461
+Epoch 9, batch 1200/2379: ab MAE 0.02462
+Epoch 9, batch 1300/2379: ab MAE 0.02460
+Epoch 9, batch 1400/2379: ab MAE 0.02456
+Epoch 9, batch 1500/2379: ab MAE 0.02455
+Epoch 9, batch 1600/2379: ab MAE 0.02453
+Epoch 9, batch 1700/2379: ab MAE 0.02452
+Epoch 9, batch 1800/2379: ab MAE 0.02450
+Epoch 9, batch 1900/2379: ab MAE 0.02448
+Epoch 9, batch 2000/2379: ab MAE 0.02448
+Epoch 9, batch 2100/2379: ab MAE 0.02449
+Epoch 9, batch 2200/2379: ab MAE 0.02447
+Epoch 9, batch 2300/2379: ab MAE 0.02447
+Epoch 9/50: train ab MAE 0.02446; val 0.02402
+Epoch 10, batch 100/2379: ab MAE 0.02381
+Epoch 10, batch 200/2379: ab MAE 0.02377
+Epoch 10, batch 300/2379: ab MAE 0.02406
+Epoch 10, batch 400/2379: ab MAE 0.02403
+Epoch 10, batch 500/2379: ab MAE 0.02411
+Epoch 10, batch 600/2379: ab MAE 0.02410
+Epoch 10, batch 700/2379: ab MAE 0.02406
+Epoch 10, batch 800/2379: ab MAE 0.02412
+Epoch 10, batch 900/2379: ab MAE 0.02407
+Epoch 10, batch 1000/2379: ab MAE 0.02403
+Epoch 10, batch 1100/2379: ab MAE 0.02402
+Epoch 10, batch 1200/2379: ab MAE 0.02401
+Epoch 10, batch 1300/2379: ab MAE 0.02402
+Epoch 10, batch 1400/2379: ab MAE 0.02399
+Epoch 10, batch 1500/2379: ab MAE 0.02397
+Epoch 10, batch 1600/2379: ab MAE 0.02398
+Epoch 10, batch 1700/2379: ab MAE 0.02394
+Epoch 10, batch 1800/2379: ab MAE 0.02394
+Epoch 10, batch 1900/2379: ab MAE 0.02393
+Epoch 10, batch 2000/2379: ab MAE 0.02394
+Epoch 10, batch 2100/2379: ab MAE 0.02392
+Epoch 10, batch 2200/2379: ab MAE 0.02391
+Epoch 10, batch 2300/2379: ab MAE 0.02389
+Epoch 10/50: train ab MAE 0.02387; val 0.02336
+Epoch 11, batch 100/2379: ab MAE 0.02417
+Epoch 11, batch 200/2379: ab MAE 0.02384
+Epoch 11, batch 300/2379: ab MAE 0.02393
+Epoch 11, batch 400/2379: ab MAE 0.02384
+Epoch 11, batch 500/2379: ab MAE 0.02379
+Epoch 11, batch 600/2379: ab MAE 0.02374
+Epoch 11, batch 700/2379: ab MAE 0.02376
+Epoch 11, batch 800/2379: ab MAE 0.02375
+Epoch 11, batch 900/2379: ab MAE 0.02376
+Epoch 11, batch 1000/2379: ab MAE 0.02373
+Epoch 11, batch 1100/2379: ab MAE 0.02372
+Epoch 11, batch 1200/2379: ab MAE 0.02371
+Epoch 11, batch 1300/2379: ab MAE 0.02368
+Epoch 11, batch 1400/2379: ab MAE 0.02366
+Epoch 11, batch 1500/2379: ab MAE 0.02364
+Epoch 11, batch 1600/2379: ab MAE 0.02363
+Epoch 11, batch 1700/2379: ab MAE 0.02362
+Epoch 11, batch 1800/2379: ab MAE 0.02360
+Epoch 11, batch 1900/2379: ab MAE 0.02361
+Epoch 11, batch 2000/2379: ab MAE 0.02362
+Epoch 11, batch 2100/2379: ab MAE 0.02357
+Epoch 11, batch 2200/2379: ab MAE 0.02356
+Epoch 11, batch 2300/2379: ab MAE 0.02354
+Epoch 11/50: train ab MAE 0.02354; val 0.02319
+Epoch 12, batch 100/2379: ab MAE 0.02352
+Epoch 12, batch 200/2379: ab MAE 0.02329
+Epoch 12, batch 300/2379: ab MAE 0.02323
+Epoch 12, batch 400/2379: ab MAE 0.02322
+Epoch 12, batch 500/2379: ab MAE 0.02330
+Epoch 12, batch 600/2379: ab MAE 0.02329
+Epoch 12, batch 700/2379: ab MAE 0.02327
+Epoch 12, batch 800/2379: ab MAE 0.02324
+Epoch 12, batch 900/2379: ab MAE 0.02323
+Epoch 12, batch 1000/2379: ab MAE 0.02322
+Epoch 12, batch 1100/2379: ab MAE 0.02320
+Epoch 12, batch 1200/2379: ab MAE 0.02319
+Epoch 12, batch 1300/2379: ab MAE 0.02319
+Epoch 12, batch 1400/2379: ab MAE 0.02318
+Epoch 12, batch 1500/2379: ab MAE 0.02318
+Epoch 12, batch 1600/2379: ab MAE 0.02320
+Epoch 12, batch 1700/2379: ab MAE 0.02321
+Epoch 12, batch 1800/2379: ab MAE 0.02321
+Epoch 12, batch 1900/2379: ab MAE 0.02321
+Epoch 12, batch 2000/2379: ab MAE 0.02318
+Epoch 12, batch 2100/2379: ab MAE 0.02318
+Epoch 12, batch 2200/2379: ab MAE 0.02318
+Epoch 12, batch 2300/2379: ab MAE 0.02320
+Epoch 12/50: train ab MAE 0.02319; val 0.02293
+Epoch 13, batch 100/2379: ab MAE 0.02336
+Epoch 13, batch 200/2379: ab MAE 0.02343
+Epoch 13, batch 300/2379: ab MAE 0.02346
+Epoch 13, batch 400/2379: ab MAE 0.02334
+Epoch 13, batch 500/2379: ab MAE 0.02333
+Epoch 13, batch 600/2379: ab MAE 0.02323
+Epoch 13, batch 700/2379: ab MAE 0.02321
+Epoch 13, batch 800/2379: ab MAE 0.02333
+Epoch 13, batch 900/2379: ab MAE 0.02321
+Epoch 13, batch 1000/2379: ab MAE 0.02320
+Epoch 13, batch 1100/2379: ab MAE 0.02318
+Epoch 13, batch 1200/2379: ab MAE 0.02315
+Epoch 13, batch 1300/2379: ab MAE 0.02315
+Epoch 13, batch 1400/2379: ab MAE 0.02310
+Epoch 13, batch 1500/2379: ab MAE 0.02307
+Epoch 13, batch 1600/2379: ab MAE 0.02305
+Epoch 13, batch 1700/2379: ab MAE 0.02301
+Epoch 13, batch 1800/2379: ab MAE 0.02297
+Epoch 13, batch 1900/2379: ab MAE 0.02298
+Epoch 13, batch 2000/2379: ab MAE 0.02296
+Epoch 13, batch 2100/2379: ab MAE 0.02295
+Epoch 13, batch 2200/2379: ab MAE 0.02295
+Epoch 13, batch 2300/2379: ab MAE 0.02293
+Epoch 13/50: train ab MAE 0.02294; val 0.02288
+Epoch 14, batch 100/2379: ab MAE 0.02298
+Epoch 14, batch 200/2379: ab MAE 0.02295
+Epoch 14, batch 300/2379: ab MAE 0.02276
+Epoch 14, batch 400/2379: ab MAE 0.02275
+Epoch 14, batch 500/2379: ab MAE 0.02263
+Epoch 14, batch 600/2379: ab MAE 0.02261
+Epoch 14, batch 700/2379: ab MAE 0.02252
+Epoch 14, batch 800/2379: ab MAE 0.02251
+Epoch 14, batch 900/2379: ab MAE 0.02249
+Epoch 14, batch 1000/2379: ab MAE 0.02251
+Epoch 14, batch 1100/2379: ab MAE 0.02251
+Epoch 14, batch 1200/2379: ab MAE 0.02249
+Epoch 14, batch 1300/2379: ab MAE 0.02250
+Epoch 14, batch 1400/2379: ab MAE 0.02251
+Epoch 14, batch 1500/2379: ab MAE 0.02254
+Epoch 14, batch 1600/2379: ab MAE 0.02258
+Epoch 14, batch 1700/2379: ab MAE 0.02257
+Epoch 14, batch 1800/2379: ab MAE 0.02258
+Epoch 14, batch 1900/2379: ab MAE 0.02256
+Epoch 14, batch 2000/2379: ab MAE 0.02258
+Epoch 14, batch 2100/2379: ab MAE 0.02257
+Epoch 14, batch 2200/2379: ab MAE 0.02256
+Epoch 14, batch 2300/2379: ab MAE 0.02256
+Epoch 14/50: train ab MAE 0.02256; val 0.02245
+Epoch 15, batch 100/2379: ab MAE 0.02273
+Epoch 15, batch 200/2379: ab MAE 0.02299
+Epoch 15, batch 300/2379: ab MAE 0.02268
+Epoch 15, batch 400/2379: ab MAE 0.02266
+Epoch 15, batch 500/2379: ab MAE 0.02255
+Epoch 15, batch 600/2379: ab MAE 0.02256
+Epoch 15, batch 700/2379: ab MAE 0.02250
+Epoch 15, batch 800/2379: ab MAE 0.02247
+Epoch 15, batch 900/2379: ab MAE 0.02245
+Epoch 15, batch 1000/2379: ab MAE 0.02245
+Epoch 15, batch 1100/2379: ab MAE 0.02243
+Epoch 15, batch 1200/2379: ab MAE 0.02238
+Epoch 15, batch 1300/2379: ab MAE 0.02239
+Epoch 15, batch 1400/2379: ab MAE 0.02240
+Epoch 15, batch 1500/2379: ab MAE 0.02239
+Epoch 15, batch 1600/2379: ab MAE 0.02240
+Epoch 15, batch 1700/2379: ab MAE 0.02237
+Epoch 15, batch 1800/2379: ab MAE 0.02238
+Epoch 15, batch 1900/2379: ab MAE 0.02237
+Epoch 15, batch 2000/2379: ab MAE 0.02237
+Epoch 15, batch 2100/2379: ab MAE 0.02236
+Epoch 15, batch 2200/2379: ab MAE 0.02237
+Epoch 15, batch 2300/2379: ab MAE 0.02236
+Epoch 15/50: train ab MAE 0.02236; val 0.02211
+Epoch 16, batch 100/2379: ab MAE 0.02186
+Epoch 16, batch 200/2379: ab MAE 0.02223
+Epoch 16, batch 300/2379: ab MAE 0.02246
+Epoch 16, batch 400/2379: ab MAE 0.02240
+Epoch 16, batch 500/2379: ab MAE 0.02247
+Epoch 16, batch 600/2379: ab MAE 0.02246
+Epoch 16, batch 700/2379: ab MAE 0.02234
+Epoch 16, batch 800/2379: ab MAE 0.02232
+Epoch 16, batch 900/2379: ab MAE 0.02230
+Epoch 16, batch 1000/2379: ab MAE 0.02227
+Epoch 16, batch 1100/2379: ab MAE 0.02227
+Epoch 16, batch 1200/2379: ab MAE 0.02228
+Epoch 16, batch 1300/2379: ab MAE 0.02228
+Epoch 16, batch 1400/2379: ab MAE 0.02227
+Epoch 16, batch 1500/2379: ab MAE 0.02224
+Epoch 16, batch 1600/2379: ab MAE 0.02225
+Epoch 16, batch 1700/2379: ab MAE 0.02223
+Epoch 16, batch 1800/2379: ab MAE 0.02222
+Epoch 16, batch 1900/2379: ab MAE 0.02227
+Epoch 16, batch 2000/2379: ab MAE 0.02227
+Epoch 16, batch 2100/2379: ab MAE 0.02226
+Epoch 16, batch 2200/2379: ab MAE 0.02224
+Epoch 16, batch 2300/2379: ab MAE 0.02223
+Epoch 16/50: train ab MAE 0.02222; val 0.02209
+Epoch 17, batch 100/2379: ab MAE 0.02186
+Epoch 17, batch 200/2379: ab MAE 0.02176
+Epoch 17, batch 300/2379: ab MAE 0.02175
+Epoch 17, batch 400/2379: ab MAE 0.02187
+Epoch 17, batch 500/2379: ab MAE 0.02188
+Epoch 17, batch 600/2379: ab MAE 0.02185
+Epoch 17, batch 700/2379: ab MAE 0.02188
+Epoch 17, batch 800/2379: ab MAE 0.02191
+Epoch 17, batch 900/2379: ab MAE 0.02189
+Epoch 17, batch 1000/2379: ab MAE 0.02187
+Epoch 17, batch 1100/2379: ab MAE 0.02189
+Epoch 17, batch 1200/2379: ab MAE 0.02193
+Epoch 17, batch 1300/2379: ab MAE 0.02191
+Epoch 17, batch 1400/2379: ab MAE 0.02194
+Epoch 17, batch 1500/2379: ab MAE 0.02193
+Epoch 17, batch 1600/2379: ab MAE 0.02192
+Epoch 17, batch 1700/2379: ab MAE 0.02195
+Epoch 17, batch 1800/2379: ab MAE 0.02196
+Epoch 17, batch 1900/2379: ab MAE 0.02194
+Epoch 17, batch 2000/2379: ab MAE 0.02196
+Epoch 17, batch 2100/2379: ab MAE 0.02197
+Epoch 17, batch 2200/2379: ab MAE 0.02197
+Epoch 17, batch 2300/2379: ab MAE 0.02196
+Epoch 17/50: train ab MAE 0.02196; val 0.02191
+Epoch 18, batch 100/2379: ab MAE 0.02194
+Epoch 18, batch 200/2379: ab MAE 0.02195
+Epoch 18, batch 300/2379: ab MAE 0.02185
+Epoch 18, batch 400/2379: ab MAE 0.02183
+Epoch 18, batch 500/2379: ab MAE 0.02177
+Epoch 18, batch 600/2379: ab MAE 0.02180
+Epoch 18, batch 700/2379: ab MAE 0.02185
+Epoch 18, batch 800/2379: ab MAE 0.02186
+Epoch 18, batch 900/2379: ab MAE 0.02188
+Epoch 18, batch 1000/2379: ab MAE 0.02190
+Epoch 18, batch 1100/2379: ab MAE 0.02187
+Epoch 18, batch 1200/2379: ab MAE 0.02182
+Epoch 18, batch 1300/2379: ab MAE 0.02181
+Epoch 18, batch 1400/2379: ab MAE 0.02179
+Epoch 18, batch 1500/2379: ab MAE 0.02180
+Epoch 18, batch 1600/2379: ab MAE 0.02180
+Epoch 18, batch 1700/2379: ab MAE 0.02181
+Epoch 18, batch 1800/2379: ab MAE 0.02178
+Epoch 18, batch 1900/2379: ab MAE 0.02179
+Epoch 18, batch 2000/2379: ab MAE 0.02178
+Epoch 18, batch 2100/2379: ab MAE 0.02176
+Epoch 18, batch 2200/2379: ab MAE 0.02174
+Epoch 18, batch 2300/2379: ab MAE 0.02175
+Epoch 18/50: train ab MAE 0.02175; val 0.02172
+Epoch 19, batch 100/2379: ab MAE 0.02139
+Epoch 19, batch 200/2379: ab MAE 0.02132
+Epoch 19, batch 300/2379: ab MAE 0.02141
+Epoch 19, batch 400/2379: ab MAE 0.02158
+Epoch 19, batch 500/2379: ab MAE 0.02152
+Epoch 19, batch 600/2379: ab MAE 0.02157
+Epoch 19, batch 700/2379: ab MAE 0.02155
+Epoch 19, batch 800/2379: ab MAE 0.02153
+Epoch 19, batch 900/2379: ab MAE 0.02155
+Epoch 19, batch 1000/2379: ab MAE 0.02157
+Epoch 19, batch 1100/2379: ab MAE 0.02160
+Epoch 19, batch 1200/2379: ab MAE 0.02159
+Epoch 19, batch 1300/2379: ab MAE 0.02161
+Epoch 19, batch 1400/2379: ab MAE 0.02162
+Epoch 19, batch 1500/2379: ab MAE 0.02161
+Epoch 19, batch 1600/2379: ab MAE 0.02162
+Epoch 19, batch 1700/2379: ab MAE 0.02162
+Epoch 19, batch 1800/2379: ab MAE 0.02162
+Epoch 19, batch 1900/2379: ab MAE 0.02160
+Epoch 19, batch 2000/2379: ab MAE 0.02159
+Epoch 19, batch 2100/2379: ab MAE 0.02158
+Epoch 19, batch 2200/2379: ab MAE 0.02156
+Epoch 19, batch 2300/2379: ab MAE 0.02156
+Epoch 19/50: train ab MAE 0.02157; val 0.02149
+Epoch 20, batch 100/2379: ab MAE 0.02166
+Epoch 20, batch 200/2379: ab MAE 0.02138
+Epoch 20, batch 300/2379: ab MAE 0.02143
+Epoch 20, batch 400/2379: ab MAE 0.02157
+Epoch 20, batch 500/2379: ab MAE 0.02170
+Epoch 20, batch 600/2379: ab MAE 0.02160
+Epoch 20, batch 700/2379: ab MAE 0.02160
+Epoch 20, batch 800/2379: ab MAE 0.02154
+Epoch 20, batch 900/2379: ab MAE 0.02154
+Epoch 20, batch 1000/2379: ab MAE 0.02155
+Epoch 20, batch 1100/2379: ab MAE 0.02150
+Epoch 20, batch 1200/2379: ab MAE 0.02150
+Epoch 20, batch 1300/2379: ab MAE 0.02150
+Epoch 20, batch 1400/2379: ab MAE 0.02149
+Epoch 20, batch 1500/2379: ab MAE 0.02146
+Epoch 20, batch 1600/2379: ab MAE 0.02147
+Epoch 20, batch 1700/2379: ab MAE 0.02147
+Epoch 20, batch 1800/2379: ab MAE 0.02146
+Epoch 20, batch 1900/2379: ab MAE 0.02145
+Epoch 20, batch 2000/2379: ab MAE 0.02144
+Epoch 20, batch 2100/2379: ab MAE 0.02144
+Epoch 20, batch 2200/2379: ab MAE 0.02142
+Epoch 20, batch 2300/2379: ab MAE 0.02141
+Epoch 20/50: train ab MAE 0.02140; val 0.02156
+Epoch 21, batch 100/2379: ab MAE 0.02183
+Epoch 21, batch 200/2379: ab MAE 0.02141
+Epoch 21, batch 300/2379: ab MAE 0.02131
+Epoch 21, batch 400/2379: ab MAE 0.02130
+Epoch 21, batch 500/2379: ab MAE 0.02132
+Epoch 21, batch 600/2379: ab MAE 0.02136
+Epoch 21, batch 700/2379: ab MAE 0.02139
+Epoch 21, batch 800/2379: ab MAE 0.02136
+Epoch 21, batch 900/2379: ab MAE 0.02138
+Epoch 21, batch 1000/2379: ab MAE 0.02143
+Epoch 21, batch 1100/2379: ab MAE 0.02143
+Epoch 21, batch 1200/2379: ab MAE 0.02141
+Epoch 21, batch 1300/2379: ab MAE 0.02140
+Epoch 21, batch 1400/2379: ab MAE 0.02136
+Epoch 21, batch 1500/2379: ab MAE 0.02135
+Epoch 21, batch 1600/2379: ab MAE 0.02134
+Epoch 21, batch 1700/2379: ab MAE 0.02133
+Epoch 21, batch 1800/2379: ab MAE 0.02132
+Epoch 21, batch 1900/2379: ab MAE 0.02131
+Epoch 21, batch 2000/2379: ab MAE 0.02131
+Epoch 21, batch 2100/2379: ab MAE 0.02136
+Epoch 21, batch 2200/2379: ab MAE 0.02135
+Epoch 21, batch 2300/2379: ab MAE 0.02133
+Epoch 21/50: train ab MAE 0.02133; val 0.02168
+Epoch 22, batch 100/2379: ab MAE 0.02136
+Epoch 22, batch 200/2379: ab MAE 0.02149
+Epoch 22, batch 300/2379: ab MAE 0.02142
+Epoch 22, batch 400/2379: ab MAE 0.02138
+Epoch 22, batch 500/2379: ab MAE 0.02135
+Epoch 22, batch 600/2379: ab MAE 0.02132
+Epoch 22, batch 700/2379: ab MAE 0.02131
+Epoch 22, batch 800/2379: ab MAE 0.02132
+Epoch 22, batch 900/2379: ab MAE 0.02129
+Epoch 22, batch 1000/2379: ab MAE 0.02128
+Epoch 22, batch 1100/2379: ab MAE 0.02128
+Epoch 22, batch 1200/2379: ab MAE 0.02125
+Epoch 22, batch 1300/2379: ab MAE 0.02125
+Epoch 22, batch 1400/2379: ab MAE 0.02123
+Epoch 22, batch 1500/2379: ab MAE 0.02124
+Epoch 22, batch 1600/2379: ab MAE 0.02121
+Epoch 22, batch 1700/2379: ab MAE 0.02120
+Epoch 22, batch 1800/2379: ab MAE 0.02119
+Epoch 22, batch 1900/2379: ab MAE 0.02119
+Epoch 22, batch 2000/2379: ab MAE 0.02117
+Epoch 22, batch 2100/2379: ab MAE 0.02117
+Epoch 22, batch 2200/2379: ab MAE 0.02117
+Epoch 22, batch 2300/2379: ab MAE 0.02118
+Epoch 22/50: train ab MAE 0.02117; val 0.02122
+Epoch 23, batch 100/2379: ab MAE 0.02076
+Epoch 23, batch 200/2379: ab MAE 0.02090
+Epoch 23, batch 300/2379: ab MAE 0.02096
+Epoch 23, batch 400/2379: ab MAE 0.02101
+Epoch 23, batch 500/2379: ab MAE 0.02092
+Epoch 23, batch 600/2379: ab MAE 0.02100
+Epoch 23, batch 700/2379: ab MAE 0.02097
+Epoch 23, batch 800/2379: ab MAE 0.02101
+Epoch 23, batch 900/2379: ab MAE 0.02098
+Epoch 23, batch 1000/2379: ab MAE 0.02098
+Epoch 23, batch 1100/2379: ab MAE 0.02101
+Epoch 23, batch 1200/2379: ab MAE 0.02102
+Epoch 23, batch 1300/2379: ab MAE 0.02105
+Epoch 23, batch 1400/2379: ab MAE 0.02104
+Epoch 23, batch 1500/2379: ab MAE 0.02105
+Epoch 23, batch 1600/2379: ab MAE 0.02104
+Epoch 23, batch 1700/2379: ab MAE 0.02105
+Epoch 23, batch 1800/2379: ab MAE 0.02105
+Epoch 23, batch 1900/2379: ab MAE 0.02105
+Epoch 23, batch 2000/2379: ab MAE 0.02104
+Epoch 23, batch 2100/2379: ab MAE 0.02103
+Epoch 23, batch 2200/2379: ab MAE 0.02103
+Epoch 23, batch 2300/2379: ab MAE 0.02104
+Epoch 23/50: train ab MAE 0.02102; val 0.02097
+Epoch 24, batch 100/2379: ab MAE 0.02115
+Epoch 24, batch 200/2379: ab MAE 0.02106
+Epoch 24, batch 300/2379: ab MAE 0.02091
+Epoch 24, batch 400/2379: ab MAE 0.02092
+Epoch 24, batch 500/2379: ab MAE 0.02102
+Epoch 24, batch 600/2379: ab MAE 0.02099
+Epoch 24, batch 700/2379: ab MAE 0.02107
+Epoch 24, batch 800/2379: ab MAE 0.02107
+Epoch 24, batch 900/2379: ab MAE 0.02108
+Epoch 24, batch 1000/2379: ab MAE 0.02106
+Epoch 24, batch 1100/2379: ab MAE 0.02106
+Epoch 24, batch 1200/2379: ab MAE 0.02101
+Epoch 24, batch 1300/2379: ab MAE 0.02100
+Epoch 24, batch 1400/2379: ab MAE 0.02101
+Epoch 24, batch 1500/2379: ab MAE 0.02100
+Epoch 24, batch 1600/2379: ab MAE 0.02099
+Epoch 24, batch 1700/2379: ab MAE 0.02099
+Epoch 24, batch 1800/2379: ab MAE 0.02098
+Epoch 24, batch 1900/2379: ab MAE 0.02099
+Epoch 24, batch 2000/2379: ab MAE 0.02096
+Epoch 24, batch 2100/2379: ab MAE 0.02097
+Epoch 24, batch 2200/2379: ab MAE 0.02098
+Epoch 24, batch 2300/2379: ab MAE 0.02097
+Epoch 24/50: train ab MAE 0.02098; val 0.02088
+Epoch 25, batch 100/2379: ab MAE 0.02048
+Epoch 25, batch 200/2379: ab MAE 0.02059
+Epoch 25, batch 300/2379: ab MAE 0.02060
+Epoch 25, batch 400/2379: ab MAE 0.02070
+Epoch 25, batch 500/2379: ab MAE 0.02074
+Epoch 25, batch 600/2379: ab MAE 0.02076
+Epoch 25, batch 700/2379: ab MAE 0.02073
+Epoch 25, batch 800/2379: ab MAE 0.02071
+Epoch 25, batch 900/2379: ab MAE 0.02071
+Epoch 25, batch 1000/2379: ab MAE 0.02075
+Epoch 25, batch 1100/2379: ab MAE 0.02073
+Epoch 25, batch 1200/2379: ab MAE 0.02076
+Epoch 25, batch 1300/2379: ab MAE 0.02076
+Epoch 25, batch 1400/2379: ab MAE 0.02078
+Epoch 25, batch 1500/2379: ab MAE 0.02078
+Epoch 25, batch 1600/2379: ab MAE 0.02075
+Epoch 25, batch 1700/2379: ab MAE 0.02074
+Epoch 25, batch 1800/2379: ab MAE 0.02073
+Epoch 25, batch 1900/2379: ab MAE 0.02073
+Epoch 25, batch 2000/2379: ab MAE 0.02074
+Epoch 25, batch 2100/2379: ab MAE 0.02074
+Epoch 25, batch 2200/2379: ab MAE 0.02074
+Epoch 25, batch 2300/2379: ab MAE 0.02074
+Epoch 25/50: train ab MAE 0.02074; val 0.02103
+Epoch 26, batch 100/2379: ab MAE 0.02068
+Epoch 26, batch 200/2379: ab MAE 0.02076
+Epoch 26, batch 300/2379: ab MAE 0.02065
+Epoch 26, batch 400/2379: ab MAE 0.02062
+Epoch 26, batch 500/2379: ab MAE 0.02054
+Epoch 26, batch 600/2379: ab MAE 0.02059
+Epoch 26, batch 700/2379: ab MAE 0.02058
+Epoch 26, batch 800/2379: ab MAE 0.02060

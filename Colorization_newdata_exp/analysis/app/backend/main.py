@@ -14,7 +14,7 @@ from pydantic import BaseModel, ConfigDict, Field
 
 from . import store
 from .imaging import MAX_BYTES, bounds, candidate_mask, decode, digest, preview, save_png
-from .worker import CHECKPOINT, run
+from .worker import CHECKPOINT, SAM_CHECKPOINT, MODEL_ID, run
 
 
 @asynccontextmanager
@@ -54,7 +54,9 @@ async def value_error(request, exc):
 def health():
     worker = getattr(app.state, 'worker', None)
     return dict(ready=CHECKPOINT.is_file() and bool(worker and worker.is_alive()),
-                model='Knife X-ray U-Net', style='knife_xray', local=True)
+                model='Region-trained knife U-Net', model_id=MODEL_ID,
+                checkpoint_sha256=digest(CHECKPOINT) if CHECKPOINT.is_file() else None,
+                style='region_knife', requires_mask=True, sam_ready=SAM_CHECKPOINT.is_file(), local=True)
 
 
 @app.post('/api/assets')
@@ -79,13 +81,14 @@ def upload(role: Literal['threat', 'baggage'] = Form(...), file: UploadFile = Fi
 
 
 def make_mask(source_id, mask):
+    mask = np.where(mask >= 128, 255, 0).astype(np.uint8)
     bbox = bounds(mask)
     identifier = store.new_id()
     folder = store.directory(identifier)
     folder.mkdir()
     save_png(folder / 'mask.png', mask)
     metadata = dict(id=identifier, role='mask', source_id=source_id, bounds=bbox,
-                    width=mask.shape[1], height=mask.shape[0])
+                    width=mask.shape[1], height=mask.shape[0], mask_sha256=digest(folder / 'mask.png'))
     store.put_asset(identifier, metadata)
     return metadata
 
@@ -102,7 +105,7 @@ def update_mask(source_id: str = Form(...), method: str = Form('auto'), file: Up
             raise ValueError('Cutout dimensions must match the threat image.')
         mask = rgb[..., 0]
     else:
-        if method not in ('auto', 'white', 'black', 'grabcut', 'full'):
+        if method not in ('auto', 'white', 'black', 'grabcut'):
             raise ValueError('Unknown cutout method.')
         rgb = np.asarray(Image.open(store.directory(source_id) / 'normalized.png').convert('RGB'))
         mask = candidate_mask(rgb, method)
@@ -111,6 +114,7 @@ def update_mask(source_id: str = Form(...), method: str = Form('auto'), file: Up
 
 class ColorRequest(BaseModel):
     asset_id: str
+    mask_id: str
 
 
 @app.post('/api/colorizations', status_code=202)
@@ -118,14 +122,42 @@ def colorize(body: ColorRequest):
     source = store.asset(body.asset_id)
     if source['role'] != 'threat':
         raise ValueError('Choose a threat image to colorize.')
+    mask = store.asset(body.mask_id)
+    if mask['role'] != 'mask' or mask['source_id'] != source['id']:
+        raise ValueError('Select a threat mask belonging to this uploaded image.')
+    mask_path = store.directory(mask['id']) / 'mask.png'
+    values = np.asarray(Image.open(mask_path).convert('L'))
+    if not np.any(values >= 128) or np.all(values >= 128):
+        raise ValueError('Select just the threat using Refine cutout. The region model cannot use a full-image mask.')
+    mask_digest = digest(mask_path)
     # Reuse successful output, including across reloads, without loading the model again.
     with store.connection() as db:
         import json
         for row in db.execute("SELECT id,data FROM assets WHERE json_extract(data,'$.role')='colorized'"):
             cached = json.loads(row['data'])
-            if cached['source_id'] == source['id'] and cached['checkpoint_sha256'] == digest(CHECKPOINT):
+            if (cached['source_id'] == source['id'] and cached['checkpoint_sha256'] == digest(CHECKPOINT)
+                    and cached.get('mask_sha256') == mask_digest):
                 return store.get_job(cached['id'])
     return store.new_job('colorize', body.model_dump())
+
+
+class SegmentRequest(BaseModel):
+    model_config = ConfigDict(allow_inf_nan=False, extra='forbid')
+    asset_id: str
+    box: tuple[float, float, float, float]
+
+
+@app.post('/api/segmentations', status_code=202)
+def segmentation(body: SegmentRequest):
+    source = store.asset(body.asset_id)
+    if source['role'] != 'threat':
+        raise ValueError('Select a threat upload for segmentation.')
+    x0, y0, x1, y1 = body.box
+    if not (0 <= x0 < x1 <= source['width'] and 0 <= y0 < y1 <= source['height']):
+        raise ValueError('Draw a nonempty box within the uploaded image.')
+    if not SAM_CHECKPOINT.is_file():
+        raise ValueError('SAM annotation weights are unavailable. Use the correction brushes.')
+    return store.new_job('segment', body.model_dump())
 
 
 class Transform(BaseModel):
@@ -157,6 +189,8 @@ def render(body: RenderRequest):
         raise ValueError('Invalid source types for this composition.')
     if color['source_id'] != mask['source_id']:
         raise ValueError('The cutout belongs to a different threat image.')
+    if color.get('mask_sha256') != digest(store.directory(mask['id']) / 'mask.png'):
+        raise ValueError('The threat mask changed. Colorize this region again before compositing.')
     return store.new_job('render', body.model_dump())
 
 
@@ -172,12 +206,14 @@ def content(identifier: str, filename: str):
         {'mask.png'} if asset['role'] == 'mask' else {'preview.png', 'image.png'})
     if asset['role'] == 'render':
         allowed |= {'mask.png', 'cutout.png', 'recipe.json', 'project.zip'}
+    if asset['role'] == 'colorized':
+        allowed |= {'rgba.png', 'input.png'}
     if filename not in allowed:
         raise HTTPException(404, 'Artifact not found.')
     path = store.directory(identifier) / filename
     if not path.is_file():
         raise HTTPException(404, 'Artifact not ready.')
-    download = filename in ('project.zip', 'recipe.json', 'image.png')
+    download = filename in ('project.zip', 'recipe.json', 'image.png', 'rgba.png')
     return FileResponse(path, filename=f'baggage-{identifier[:8]}.{filename.split(".")[-1]}' if download else None)
 
 
