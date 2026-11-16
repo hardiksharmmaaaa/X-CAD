@@ -1,0 +1,16 @@
+# Local datasets, model weights, generated outputs and test dependencies.
+/CT_Volumes/
+/paired_data/
+/projections/
+/masks/
+/models/
+/outputs/
+/data/
+/*.htm
+/*.html
+/*.png
+/*.zip
+__pycache__/
+*.py[cod]
+.venv/
+.env

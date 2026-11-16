@@ -1,0 +1,9 @@
+# Training; use the existing CUDA PyTorch environment.
+torch>=2.5,<3
+numpy>=1.23
+Pillow>=9
+SimpleITK>=2.2
+
+# For mask annotation (optional)
+segment-anything==1.0
+opencv-python>=4.8
