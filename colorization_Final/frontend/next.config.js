@@ -1,7 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
-  output: 'standalone',
   images: {
     remotePatterns: [
       {
@@ -29,8 +28,16 @@ const nextConfig = {
   },
 }
 
-const { PHASE_DEVELOPMENT_SERVER } = require('next/constants')
-module.exports = phase => ({
+const isVercel = process.env.VERCEL === '1'
+
+// Vercel manages the output directory and serverless runtime on its own.
+// Locally (Docker / start-local.ps1), use standalone output in .next-production.
+module.exports = {
   ...nextConfig,
-  distDir: phase === PHASE_DEVELOPMENT_SERVER ? '.next' : '.next-production',
-})
+  ...(isVercel
+    ? {}
+    : {
+        output: 'standalone',
+        distDir: '.next-production',
+      }),
+}
