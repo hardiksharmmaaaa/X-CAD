@@ -1,4 +1,0 @@
-dataset,role,release_id,source,access_date,license_or_terms,archive_sha256,official_split_verified,instance_masks_verified,status,notes
-internal_ct,source_domain,pending,pending,pending,pending,pending,false,false,pending,"Need volumes, physical object IDs, classes, intensity semantics, and aligned 3-D masks"
-stcray,target_domain_a,pending,https://github.com/Divs1159/STING-BEE,pending,pending,pending,false,false,pending,"Use one exact release; verify downloaded masks and split metadata"
-pidray,target_domain_b,pending,https://github.com/bywang2018/security-dataset,pending,"academic use only; verify actual terms",pending,false,false,pending,"Do not mix the 47,677-image and 124,486-image public variants"

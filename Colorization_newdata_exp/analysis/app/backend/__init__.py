@@ -1,1 +1,0 @@
-"""Local baggage insertion service."""

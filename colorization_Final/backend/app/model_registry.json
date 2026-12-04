@@ -1,0 +1,26 @@
+{
+  "pocket_knife_fresh_42": {
+    "name": "pocket_knife_fresh_42 - knife scratch",
+    "description": "Audited knife specialist; RegionUNet, seed 42, validation-selected epoch 87. Reproduces the saved gallery.",
+    "checkpoint": "models/pocket_knife_fresh_42.pt",
+    "sha256": "145d81f35ea7ead9cf9477471f94c26b60f88405e7d9630361b83573834b330c",
+    "threat": "knife",
+    "recommended": true,
+    "seed": 42,
+    "best_epoch": 87,
+    "source_checkpoint": "experiments/UNET_exp/runs/stcray_v1/models/pocket_knife_fresh_42/best.pt",
+    "selection": "Existing gallery seed 42; checkpoint selected by validation. Not a new test-selected winner."
+  },
+  "wrench_transfer_42": {
+    "name": "wrench_transfer_42 - STCray + wrench fine-tuning",
+    "description": "Audited wrench specialist; RegionUNet, seed 42, validation-selected epoch 17. Reproduces the saved gallery.",
+    "checkpoint": "models/wrench_transfer_42.pt",
+    "sha256": "0798955e2e8f4342cd3170cf584a9c55266507939733b7ce9fe1399567260721",
+    "threat": "wrench",
+    "recommended": true,
+    "seed": 42,
+    "best_epoch": 17,
+    "source_checkpoint": "experiments/UNET_exp/runs/stcray_v1/models/wrench_transfer_42/best.pt",
+    "selection": "Existing gallery seed 42; checkpoint selected by validation. Not a new test-selected winner."
+  }
+}

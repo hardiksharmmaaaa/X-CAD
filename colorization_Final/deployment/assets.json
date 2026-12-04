@@ -1,0 +1,287 @@
+[
+  {
+    "path": "models/pocket_knife_fresh_42.pt",
+    "bytes": 94271287,
+    "sha256": "145d81f35ea7ead9cf9477471f94c26b60f88405e7d9630361b83573834b330c"
+  },
+  {
+    "path": "models/stcray_pretrain_best.pt",
+    "bytes": 94268087,
+    "sha256": "43a2de66831fcacd05cf621083e647f1a21a6c65c4e4ee1f52828c05800973aa"
+  },
+  {
+    "path": "models/wrench_transfer_42.pt",
+    "bytes": 94262967,
+    "sha256": "0798955e2e8f4342cd3170cf584a9c55266507939733b7ce9fe1399567260721"
+  },
+  {
+    "path": "outputs/knife_finetune/best.pt",
+    "bytes": 94258243,
+    "sha256": "b39fd373a3f3fd008a9a76b604c2097e6493157720efd7da2053cc7bc92bf384"
+  },
+  {
+    "path": "paired_data/projections/PocketKnife2 20.png",
+    "bytes": 190748,
+    "sha256": "6ab9dab117182e652a3c88d40c9cf061af2506ae9e8833c849ae1dd2a4f4308c"
+  },
+  {
+    "path": "paired_data/masks/PocketKnife2 20.png",
+    "bytes": 1305,
+    "sha256": "8b6f124c31a703d603b31dcf80966d1762df3f4a4400bdc2a86f5bd66a35a4cd"
+  },
+  {
+    "path": "paired_data/projections/PocketKnife2 3.png",
+    "bytes": 183096,
+    "sha256": "da482fb1f197acb8d3823ffa0597f40b2d8a4c33c821f146844f3d6467a9e373"
+  },
+  {
+    "path": "paired_data/masks/PocketKnife2 3.png",
+    "bytes": 1243,
+    "sha256": "955c4b647a34e305e25ee54500c0f87abae3c3157b89e67c590dba6562ebe36d"
+  },
+  {
+    "path": "paired_data/projections/PocketKnife2 19.png",
+    "bytes": 116594,
+    "sha256": "15dfccee0c063eab9817ab9b1ffbe3a345f6f2cc9f96fd4af271e169d4491444"
+  },
+  {
+    "path": "paired_data/masks/PocketKnife2 19.png",
+    "bytes": 1467,
+    "sha256": "8eeef3a022137559b4237d33579b444d4aceef52fbcd7954921e1c0f91f7c1a5"
+  },
+  {
+    "path": "paired_data/projections/PocketKnife2 42.png",
+    "bytes": 148783,
+    "sha256": "ab3aedb6ff00299c6459da22dc766123d2b4b9c1cc97cc6507ef04f0c8e6ea43"
+  },
+  {
+    "path": "paired_data/masks/PocketKnife2 42.png",
+    "bytes": 1281,
+    "sha256": "cce43402c2519996c6baf7db5ac2f26f4a7e85c1a0ce638a9fb3ae6c7bb0673a"
+  },
+  {
+    "path": "paired_data/projections/PocketKnife2 47.png",
+    "bytes": 173027,
+    "sha256": "9d30d6d32f9ea805a483366b9c108a4b0d348937c0a6829a6b04d13d74647e34"
+  },
+  {
+    "path": "paired_data/masks/PocketKnife2 47.png",
+    "bytes": 1373,
+    "sha256": "b0b1fd3347a235bdc375561b0ac2f99125eeadf56560b18848f34937b70cdac0"
+  },
+  {
+    "path": "CT_Volumes/wrench-images/Spanner 10.png",
+    "bytes": 286974,
+    "sha256": "da6004fa9d067fb5ca8a661c91947986d768a78790b74136e8b05b604af26355"
+  },
+  {
+    "path": "CT_Volumes/wrench-images/Spanner 21.png",
+    "bytes": 219471,
+    "sha256": "221be48dfdaa30d13a18510bebd8d0d4ca66571ff27fc6adbbe91f0b0d45aec7"
+  },
+  {
+    "path": "CT_Volumes/wrench-images/Spanner 22.png",
+    "bytes": 267292,
+    "sha256": "061d89d2561ea86f2b49316155625b461c1530716b48a20d39fb348003709823"
+  },
+  {
+    "path": "CT_Volumes/wrench-images/Spanner 33.png",
+    "bytes": 229874,
+    "sha256": "4b6efc3a58b9e8d05a4f2062f5bfd5e1f049f24ecf59410af10dfa68b6689979"
+  },
+  {
+    "path": "CT_Volumes/wrench-images/Spanner 32.png",
+    "bytes": 191220,
+    "sha256": "4ad23df606b0d1290f63ae634a7d6881aa5012bfcd7acf6d265f88a4b670a80b"
+  },
+  {
+    "path": "paired_data/xrays/PocketKnife2 1.png",
+    "bytes": 264202,
+    "sha256": "708f6bf05299248abfd787664c1cbd5ebedbe928f21ccfffad407c7eb9963fda"
+  },
+  {
+    "path": "paired_data/masks/PocketKnife2 1.png",
+    "bytes": 1306,
+    "sha256": "2728b64e0499b2b20adb2477bb7cf40cf5cff77212b58dde6f6b7a54db7d3d84"
+  },
+  {
+    "path": "paired_data/xrays/PocketKnife2 10.png",
+    "bytes": 184658,
+    "sha256": "be548893221ea96f67813f5c2a42290fd5d1e5cc48e80f29a66090cba7d10922"
+  },
+  {
+    "path": "paired_data/masks/PocketKnife2 10.png",
+    "bytes": 1011,
+    "sha256": "80e5e23bc402c1050c556ff294062bed9fcaeed60ea7d8c195b0326875d42f0e"
+  },
+  {
+    "path": "paired_data/xrays/PocketKnife2 11.png",
+    "bytes": 159865,
+    "sha256": "2dedcd13fabca4dbd3175c03932efe58b9fd700083b387e66576cb65f715f42a"
+  },
+  {
+    "path": "paired_data/masks/PocketKnife2 11.png",
+    "bytes": 1206,
+    "sha256": "73031e254ab777a9f88d578edf2e320585c0eba6c57439fff24f70cb2b75867a"
+  },
+  {
+    "path": "paired_data/xrays/PocketKnife2 12.png",
+    "bytes": 179857,
+    "sha256": "e47e1b76b525b34adf289d814de0b7eebab3728cb1524ad21c80fd650c7ec2b9"
+  },
+  {
+    "path": "paired_data/masks/PocketKnife2 12.png",
+    "bytes": 1130,
+    "sha256": "92486a131c37369aa7fb4a8ec3f24704dbad594766e1435f26df0df90db85108"
+  },
+  {
+    "path": "paired_data/xrays/PocketKnife2 13.png",
+    "bytes": 183342,
+    "sha256": "f3a21f2780aa2bbee3eff7456d08b9ec748e4aa99d93d463d955efd070a1f76b"
+  },
+  {
+    "path": "paired_data/masks/PocketKnife2 13.png",
+    "bytes": 1087,
+    "sha256": "d759b58ca7760d960dddefe89a361b6899c46146e1806ec0088137baad777a0c"
+  },
+  {
+    "path": "paired_data/xrays/PocketKnife2 14.png",
+    "bytes": 335130,
+    "sha256": "e4bd9d096bb95c8c9fb0e53eab661dcf2dbe41f5b766b2db63d2b0c7685bbc51"
+  },
+  {
+    "path": "paired_data/masks/PocketKnife2 14.png",
+    "bytes": 1382,
+    "sha256": "1d59e2a9eb738035155935b95cc1a27c512110fe374b4bec1412fd8d08d6e7cd"
+  },
+  {
+    "path": "paired_data/xrays/PocketKnife2 15.png",
+    "bytes": 337931,
+    "sha256": "f7e73691753125de6617234659777d7702634428ad97f519cf03804150b87010"
+  },
+  {
+    "path": "paired_data/masks/PocketKnife2 15.png",
+    "bytes": 1223,
+    "sha256": "5fc716ffbac39cc031cbb1acbf6ee2a2608808dabcc6a97e6b53438ab6f0ff6f"
+  },
+  {
+    "path": "paired_data/xrays/PocketKnife2 16.png",
+    "bytes": 333811,
+    "sha256": "b4ed839a91e0cc3ace311dae6571879bcfe35e120c033f57eee1f596c21b3356"
+  },
+  {
+    "path": "paired_data/masks/PocketKnife2 16.png",
+    "bytes": 1123,
+    "sha256": "7fd6e5184cecb4069c406910139ed61823d9179f121399b44ab40f8d47adfe83"
+  },
+  {
+    "path": "paired_data/xrays/PocketKnife2 17.png",
+    "bytes": 334539,
+    "sha256": "517d44384f5f7bca5da181f20f8adcd43192d9cce89d86b5f15fd0e526a45ec9"
+  },
+  {
+    "path": "paired_data/masks/PocketKnife2 17.png",
+    "bytes": 960,
+    "sha256": "a728e79532d9ce73cc7dd39aa0868f7a100b76cff7700ea24f94495390501f3a"
+  },
+  {
+    "path": "paired_data/xrays/PocketKnife2 18.png",
+    "bytes": 353956,
+    "sha256": "1d569096bae38952915254c4b2127e4c1db19df3e892e531d0740d87f2f48035"
+  },
+  {
+    "path": "paired_data/masks/PocketKnife2 18.png",
+    "bytes": 1243,
+    "sha256": "f002cbf19b435b3e25eab6bd1c653cf9c2c000d95d767967d64546d53e405759"
+  },
+  {
+    "path": "paired_data/xrays/PocketKnife2 19.png",
+    "bytes": 338787,
+    "sha256": "3958d3f3c426f220dc497e0d3839cbbd858f516edda313ecca12b0a53370826a"
+  },
+  {
+    "path": "paired_data/xrays/PocketKnife2 2.png",
+    "bytes": 259013,
+    "sha256": "743250037e0330c9101ab1c1545ce51f9865932ba6c2a13549f4456870e37d5b"
+  },
+  {
+    "path": "paired_data/masks/PocketKnife2 2.png",
+    "bytes": 939,
+    "sha256": "f83cd92cbf3e8dcdba1a4928318a2c7f816f580b50077b9a295e8929f5d35cb8"
+  },
+  {
+    "path": "paired_data/xrays/PocketKnife2 20.png",
+    "bytes": 345734,
+    "sha256": "2fb3f28503bdfbbf5cd63fa513fea85e5a6a51a069b073802ac8914026ebf9a7"
+  },
+  {
+    "path": "paired_data/xrays/PocketKnife2 21.png",
+    "bytes": 332868,
+    "sha256": "0efbd50652a411861eccf4f4ca48933c90c8dd0767ffac470fd64d2ba8af808d"
+  },
+  {
+    "path": "paired_data/masks/PocketKnife2 21.png",
+    "bytes": 1269,
+    "sha256": "4759505601e84973b4c10cabd5b55d6b5320c78b51821937a4810e5c137decd7"
+  },
+  {
+    "path": "paired_data/xrays/PocketKnife2 22.png",
+    "bytes": 336286,
+    "sha256": "eec5458671a60ad0934bc2f1f620d9be4f5fa6d02235627934646b227c6b8811"
+  },
+  {
+    "path": "paired_data/masks/PocketKnife2 22.png",
+    "bytes": 957,
+    "sha256": "47ed9e34420629852bd7e224a17b7ef18c740823c42e92fe506f3869818e2442"
+  },
+  {
+    "path": "paired_data/xrays/PocketKnife2 23.png",
+    "bytes": 331625,
+    "sha256": "672257b11b324919605a3effd80f53c270b700ad69cdc825abb6e7095ddbbb5d"
+  },
+  {
+    "path": "paired_data/masks/PocketKnife2 23.png",
+    "bytes": 986,
+    "sha256": "024a05864002ab62a6b40a171971e99bbda3cb31ae2bf6c0bcc2d179153c8aef"
+  },
+  {
+    "path": "paired_data/xrays/PocketKnife2 24.png",
+    "bytes": 292286,
+    "sha256": "2bcd854a25a49e4364c43743e9dccb488e4d6884f1ca927119fd67d014480607"
+  },
+  {
+    "path": "paired_data/masks/PocketKnife2 24.png",
+    "bytes": 825,
+    "sha256": "49b02bbef4287b4df76d0c32dd8b912a101badd34b2360f11ae1d821823e14b6"
+  },
+  {
+    "path": "paired_data/xrays/PocketKnife2 25.png",
+    "bytes": 352004,
+    "sha256": "2442257504a78b2976e71e63519074d5716e1280e8163f81b2f9e573d0332e4a"
+  },
+  {
+    "path": "paired_data/masks/PocketKnife2 25.png",
+    "bytes": 1374,
+    "sha256": "f9a2c13784da6453c5cc674bfb03914f047dc20bfd846059f5b1a480b463ee57"
+  },
+  {
+    "path": "paired_data/xrays/PocketKnife2 26.png",
+    "bytes": 343453,
+    "sha256": "efb817d43bdf6e5eaba870208c7656827b9c55803d1beaf147bcaf849104490b"
+  },
+  {
+    "path": "paired_data/masks/PocketKnife2 26.png",
+    "bytes": 1286,
+    "sha256": "f39439ad7e334e9cfc389f1069d5f9eb390c2ff2a24f6a2288a88fbe69927c0d"
+  },
+  {
+    "path": "paired_data/xrays/PocketKnife2 27.png",
+    "bytes": 340067,
+    "sha256": "b484b05f67d359c926cf994da9468c8fa1fb59e16fe00dcc2f023dde933397c3"
+  },
+  {
+    "path": "paired_data/masks/PocketKnife2 27.png",
+    "bytes": 1111,
+    "sha256": "03896cac95456ef8b9d7b81346f2cb2573781226d50ac66992847d723cb566b1"
+  }
+]

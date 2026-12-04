@@ -1,0 +1,29 @@
+{
+  "purpose": "Curated visual demonstration: clear blue pocketknife blades with recognizable geometry; not an all-angle evaluation.",
+  "model": "pocket_knife_fresh_42",
+  "checkpoint_sha256": "145d81f35ea7ead9cf9477471f94c26b60f88405e7d9630361b83573834b330c",
+  "source_report": "experiments/UNET_exp/runs/stcray_v1/report/result.html",
+  "reviewed_views": 50,
+  "samples": [
+    {
+      "filename": "PocketKnife2 20.png",
+      "report_view_id": "012"
+    },
+    {
+      "filename": "PocketKnife2 3.png",
+      "report_view_id": "022"
+    },
+    {
+      "filename": "PocketKnife2 19.png",
+      "report_view_id": "010"
+    },
+    {
+      "filename": "PocketKnife2 42.png",
+      "report_view_id": "036"
+    },
+    {
+      "filename": "PocketKnife2 47.png",
+      "report_view_id": "041"
+    }
+  ]
+}

@@ -1,56 +1,14 @@
-__pycache__/
-*.py[cod]
-
-# Project 4 datasets and generated training artifacts are local-only.
-# Keep documentation and manifest schemas in Git, but never raw/restricted data.
-project4_pseudo_colorization/data/raw/**
-project4_pseudo_colorization/data/interim/**
-project4_pseudo_colorization/data/processed/**
-project4_pseudo_colorization/artifacts/**
-
-# Consolidated local artifacts
-archive/
-.project_deps/
-.mplconfig/
-Colorization_newdata_exp/knife-xray/
-Colorization_newdata_exp/outputs/
-Colorization_newdata_exp/temp/
-2D_colorization/STCray_data/
-threat_colorization/outputs/
-threat_colorization/weights/
-threat_colorization/test_inputs/*
-
-# Preserve the publication checkout's local-artifact exclusions.
-.publish-*/
 **/node_modules/
-**/.npm-cache/
-**/pydeps/
-**/.hyperframes/
-**/.thumbnails/
-**/renders/
-*.vol
-*.vgl
-*.pt
-*.pth
-*.whl
-Colorization_newdata_exp/analysis/pocketknife_test_*/
-pocketknife-images/
-
-# STCray rerun caches, checkpoints, local manifests and generated reports.
-UNET_exp/runs/
-
-# Local datasets, experiment artifacts, and maintenance scratch files.
-/STCray_Dataset/
-/CT_Volumes/
-/UNET_exp/data/
-/UNET_exp/wrench_Xray/
-/UNET_exp/outputs/
-/experiment-blur/outputs/
-/.tmp_*
-/.codex-publish-*
+**/.next/
+**/.next-production/
+**/out/
+**/__pycache__/
 **/.pytest_cache/
 **/.venv/
+**/.web-logs/
+**/*.pyc
+**/*.tsbuildinfo
 **/.env
 **/.env.local
-*.pem
-*.key
+**/.env.*.local
+*.log
