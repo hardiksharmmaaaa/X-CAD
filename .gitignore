@@ -8,6 +8,7 @@
 **/.web-logs/
 **/*.pyc
 **/*.tsbuildinfo
+**/.DS_Store
 **/.env
 **/.env.local
 **/.env.*.local

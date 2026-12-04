@@ -1,17 +1,58 @@
-# X-CAD application
+# X-CAD final application
 
-Start with the [repository README](../README.md) for local setup and verification.
-See [deployment/README.md](deployment/README.md) for the Docker backend and Vercel frontend.
+This is the self-contained application branch, `demo-deploy`. Research and full
+training datasets remain on the original branches and in the original checkout.
+The four trained checkpoints and the displayed gallery assets are included here.
 
-The application includes the audited seed-42 pocketknife scratch and wrench
-transfer models, the generic STCray model and the earlier knife comparison model.
-`backend/app/model_registry.json` pins the specialist checkpoint hashes.
-`deployment/assets.json` pins every packaged model and gallery asset.
+## Run locally
 
-The gallery contains five curated knife CT views, five curated wrench CT views,
-and up to twenty X-ray images with the corresponding available masks. The original
-full datasets, reports and experiments remain in the original checkout/branches.
+Install Python and Node.js 22, then from this repository:
 
-Use `start.bat` on Windows after dependency installation, or the explicit commands
-in the repository README. The existing `docker-compose.yml` mounts this folder;
-the deployment compose file instead builds a portable backend with its assets baked in.
+```powershell
+python -m pip install -r requirements.txt
+cd colorization_Final/frontend
+npm ci
+cd ..
+.\start-local.ps1 -Python 'C:/path/to/python.exe' -Build
+```
+
+Open http://localhost:3000. Python must have the backend requirements installed.
+For a CPU-only installation, install the PyTorch CPU wheels first as shown in the
+deployment Dockerfile. No experiments or external training datasets are needed.
+
+## Deployment
+
+See [the deployment guide](colorization_Final/deployment/README.md).
+The recommended layout is a Vercel frontend and a separately hosted Docker backend.
+This branch prepares both; it does not create a hosting account or publish a service.
+
+| Path | Purpose |
+| --- | --- |
+| `colorization_Final/frontend/` | Next.js website; Vercel root directory |
+| `colorization_Final/backend/` | FastAPI service and regression tests |
+| `colorization_Final/src/` | Model architecture and inference/preprocessing code |
+| `colorization_Final/models/` | Three model checkpoints |
+| `colorization_Final/outputs/knife_finetune/best.pt` | Earlier knife comparison checkpoint |
+| `colorization_Final/paired_data/` | Displayed knife CT/X-ray samples and masks |
+| `colorization_Final/CT_Volumes/` | Five displayed wrench CT images |
+| `colorization_Final/deployment/` | Portable backend image, asset checksums, instructions |
+
+The gallery is a curated research demonstration. It is not an all-angle evaluation
+or a validated security screening system. Training and reproducing the experiments
+requires the original research branch and datasets.
+
+## Verify
+
+```powershell
+python colorization_Final/deployment/verify_assets.py
+cd colorization_Final/backend
+python -m pip install httpx
+python -m unittest discover -s tests -v
+cd ../frontend
+npm ci
+npm run build
+```
+
+The checkpoint files are deliberately tracked as ordinary Git files (each below
+100 MiB), so a fresh clone includes the models without Git LFS setup. This adds
+about 360 MiB of checkpoint data to the branch. Existing Git history remains.
