@@ -1,0 +1,11 @@
+services:
+  backend:
+    build:
+      context: ..
+      dockerfile: deployment/Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      PORT: "8000"
+      CORS_ORIGINS: "${CORS_ORIGINS:-http://localhost:3000}"
+    restart: unless-stopped

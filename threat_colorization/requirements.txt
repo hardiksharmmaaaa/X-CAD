@@ -1,7 +1,0 @@
-# Training; use the existing CUDA PyTorch environment.
-torch>=2.5,<3
-numpy>=1.23
-Pillow>=9
-# Annotation only; already installed in the detected Python 3.14 environment.
-segment-anything==1.0
-opencv-python>=4.8

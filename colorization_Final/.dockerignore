@@ -1,0 +1,9 @@
+frontend
+**/__pycache__
+**/*.pyc
+**/.env
+**/.env.local
+.web-logs
+.venv
+backend/tests
+scripts

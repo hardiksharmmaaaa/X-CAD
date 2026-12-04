@@ -1,2 +1,0 @@
-# Shared image and CT dependencies.
--r ../2D_colorization/requirements.txt

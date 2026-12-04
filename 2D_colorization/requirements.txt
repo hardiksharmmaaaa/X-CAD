@@ -1,5 +1,0 @@
-numpy>=1.23
-scipy>=1.9
-Pillow>=9
-tifffile>=2024.8.30
-matplotlib>=3.6

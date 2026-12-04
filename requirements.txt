@@ -1,2 +1,1 @@
-# Active mask-guided threat colorization dependencies.
--r threat_colorization/requirements.txt
+-r colorization_Final/backend/requirements.txt

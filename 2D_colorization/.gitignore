@@ -1,8 +1,0 @@
-.project_deps/
-.mplconfig/
-__pycache__/
-*.whl
-outputs/
-Data/
-.venv/
-venv/

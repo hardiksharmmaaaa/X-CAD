@@ -1,0 +1,29 @@
+{
+  "purpose": "Curated visual demonstration: predominantly blue wrench appearances, not an all-angle evaluation.",
+  "model": "wrench_transfer_42",
+  "checkpoint_sha256": "0798955e2e8f4342cd3170cf584a9c55266507939733b7ce9fe1399567260721",
+  "source_report": "experiments/UNET_exp/runs/stcray_v1/report/result.html",
+  "reviewed_views": 24,
+  "samples": [
+    {
+      "filename": "Spanner 10.png",
+      "report_view_id": "001"
+    },
+    {
+      "filename": "Spanner 21.png",
+      "report_view_id": "013"
+    },
+    {
+      "filename": "Spanner 22.png",
+      "report_view_id": "014"
+    },
+    {
+      "filename": "Spanner 33.png",
+      "report_view_id": "026"
+    },
+    {
+      "filename": "Spanner 32.png",
+      "report_view_id": "025"
+    }
+  ]
+}

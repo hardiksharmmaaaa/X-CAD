@@ -1,5 +1,0 @@
-{
-  "training_images": 1,
-  "training_reconstruction_roi_ab_mae_after_rgb_conversion": 0.05855073407292366,
-  "note": "Training-only reconstruction at original ROI resolution; not validation/test accuracy."
-}

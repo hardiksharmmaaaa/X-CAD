@@ -1,9 +1,0 @@
-node_modules/
-dist/
-storage/
-__pycache__/
-*.pyc
-.env
-.logs/
-verification/
-.npm-cache/
